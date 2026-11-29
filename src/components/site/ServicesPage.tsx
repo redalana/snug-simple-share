@@ -1,4 +1,6 @@
-import { useEffect, useMemo, useState, type FormEvent } from "react";
+import { useEffect, useMemo, useRef, useState, type FormEvent } from "react";
+import { defaultCountries, parseCountry } from "react-international-phone";
+import { geoService } from "@/lib/services/geoService";
 import { Link } from "@tanstack/react-router";
 import {
   ArrowRight,
@@ -44,6 +46,10 @@ import {
 import { PhoneField } from "./PhoneField";
 import { COUNTRIES as AFRICA_COUNTRIES, MAP_W, MAP_H } from "./africaMapData";
 import { cn } from "@/lib/utils";
+
+const SERVICE_COUNTRIES = defaultCountries
+  .map(parseCountry)
+  .sort((a, b) => a.name.localeCompare(b.name));
 
 import heroImg from "@/assets/hero-cathlab.jpg";
 import mriImg from "@/assets/sol-mri.jpg";
@@ -824,6 +830,20 @@ function Coverage() {
   const [submitted, setSubmitted] = useState(false);
   const [submitting, setSubmitting] = useState(false);
   const [phone, setPhone] = useState("");
+  const [countryIso, setCountryIso] = useState("");
+  const countryPicked = useRef(false);
+
+  // Prefill Country from the shared IP lookup; never override a manual pick.
+  useEffect(() => {
+    let cancelled = false;
+    geoService.detectCountry().then(({ iso2 }) => {
+      if (cancelled || countryPicked.current || !iso2) return;
+      if (SERVICE_COUNTRIES.some((c) => c.iso2 === iso2)) setCountryIso((prev) => prev || iso2);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
   const [botField, setBotField] = useState("");
   const [error, setError] = useState<string | null>(null);
 
@@ -846,7 +866,7 @@ function Coverage() {
           email: get("email"),
           phone,
           organization: get("facility"),
-          country: get("country"),
+          country: SERVICE_COUNTRIES.find((c) => c.iso2 === countryIso)?.name ?? "",
           interest: get("serviceType"),
           product: get("equipmentType"),
           message: [
@@ -952,26 +972,26 @@ function Coverage() {
                 <input name="email" type="email" autoComplete="email" required maxLength={255} className={inputCls} />
               </Field>
               <Field label="Phone Number" required>
-                <PhoneField value={phone} onChange={setPhone} />
+                <PhoneField value={phone} onChange={setPhone} country={countryIso || undefined} />
               </Field>
               <Field label="Country" required>
-                <select name="country" required className={inputCls} defaultValue="">
+                <select
+                  name="country"
+                  required
+                  className={inputCls}
+                  value={countryIso}
+                  onChange={(e) => {
+                    countryPicked.current = true;
+                    setCountryIso(e.target.value);
+                  }}
+                >
                   <option value="" disabled>
                     Select Country
                   </option>
-                  {[
-                    "Jordan",
-                    "Saudi Arabia",
-                    "UAE",
-                    "Egypt",
-                    "Iraq",
-                    "Libya",
-                    "Sudan",
-                    "Kenya",
-                    "Ethiopia",
-                    "Nigeria",
-                  ].map((c) => (
-                    <option key={c}>{c}</option>
+                  {SERVICE_COUNTRIES.map((c) => (
+                    <option key={c.iso2} value={c.iso2}>
+                      {c.name}
+                    </option>
                   ))}
                 </select>
               </Field>

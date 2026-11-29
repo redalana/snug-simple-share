@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { motion, AnimatePresence, useReducedMotion } from "framer-motion";
-import { Check, ChevronDown, Search } from "lucide-react";
+import { Check, ChevronDown, Globe, Search } from "lucide-react";
 
 import {
   usePhoneInput,
@@ -43,9 +43,12 @@ export function PhoneField({ id, value, onChange, className, hasError, defaultCo
   const [activeIndex, setActiveIndex] = useState(0);
   const searchRef = useRef<HTMLInputElement>(null);
   const listRef = useRef<HTMLDivElement>(null);
-  const detected = useRef(false);
   const userPicked = useRef(false);
 
+  // Neutral until the real country is known — no guessed dial code is ever shown.
+  const [status, setStatus] = useState<"detecting" | "ready" | "unknown">(() =>
+    !detect || linkedCountry ? "ready" : "detecting",
+  );
   const { inputValue, country, setCountry, handlePhoneValueChange, inputRef } = usePhoneInput({
     defaultCountry,
     value,
@@ -57,13 +60,16 @@ export function PhoneField({ id, value, onChange, className, hasError, defaultCo
   // Auto-detect visitor country once, unless the form links a Country field
   // or the visitor already picked a dial code.
   useEffect(() => {
-    if (detected.current || !detect || linkedCountry !== undefined) return;
-    detected.current = true;
+    if (!detect || linkedCountry !== undefined) return;
     let cancelled = false;
     geoService.detectCountry().then(({ iso2 }) => {
-      if (cancelled || userPicked.current || !iso2) return;
-      if (!COUNTRIES.some((c) => c.iso2 === iso2)) return;
+      if (cancelled || userPicked.current) return;
+      if (!iso2 || !COUNTRIES.some((c) => c.iso2 === iso2)) {
+        setStatus((s) => (s === "ready" ? s : "unknown"));
+        return;
+      }
       if (iso2 !== country.iso2) setCountry(iso2);
+      setStatus("ready");
     });
     return () => {
       cancelled = true;
@@ -75,6 +81,7 @@ export function PhoneField({ id, value, onChange, className, hasError, defaultCo
   useEffect(() => {
     if (!linkedCountry || !COUNTRIES.some((c) => c.iso2 === linkedCountry)) return;
     if (linkedCountry !== country.iso2) setCountry(linkedCountry);
+    setStatus("ready");
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [linkedCountry]);
 
@@ -120,6 +127,7 @@ export function PhoneField({ id, value, onChange, className, hasError, defaultCo
   const selectCountry = (iso: string) => {
     userPicked.current = true;
     setCountry(iso);
+    setStatus("ready");
     setOpen(false);
     setTimeout(() => inputRef.current?.focus(), 40);
   };
@@ -149,6 +157,7 @@ export function PhoneField({ id, value, onChange, className, hasError, defaultCo
   };
 
   const dialCode = country.dialCode;
+  const ready = status === "ready";
 
   return (
     <Popover open={open} onOpenChange={setOpen}>
@@ -164,14 +173,32 @@ export function PhoneField({ id, value, onChange, className, hasError, defaultCo
           <PopoverTrigger asChild>
             <button
               type="button"
-              aria-label={`Selected country: ${country.name} (+${dialCode}). Change country`}
+              aria-label={
+                ready
+                  ? `Selected country: ${country.name} (+${dialCode}). Change country`
+                  : status === "detecting"
+                    ? "Detecting your country. Choose country code"
+                    : "Choose country code"
+              }
               className="flex shrink-0 items-center gap-2 border-r border-border/80 px-3 text-sm font-medium text-ink transition-colors duration-200 hover:bg-secondary/60 focus-visible:outline-none focus-visible:bg-secondary/70"
             >
-              <FlagImage
-                iso2={country.iso2}
-                className="h-4 w-6 rounded-[calc(3*var(--desktop-px-unit))] object-cover shadow-sm"
-              />
-              <span className="tabular-nums text-muted-foreground">+{dialCode}</span>
+              {ready ? (
+                <>
+                  <FlagImage
+                    iso2={country.iso2}
+                    className="h-4 w-6 rounded-[calc(3*var(--desktop-px-unit))] object-cover shadow-sm"
+                  />
+                  <span className="tabular-nums text-muted-foreground">+{dialCode}</span>
+                </>
+              ) : (
+                <>
+                  <Globe
+                    className={cn("h-4 w-4 text-muted-foreground", status === "detecting" && "animate-pulse")}
+                    aria-hidden
+                  />
+                  <span className="text-muted-foreground">{status === "detecting" ? "…" : "Code"}</span>
+                </>
+              )}
               <ChevronDown
                 className={cn(
                   "h-3.5 w-3.5 text-muted-foreground transition-transform duration-300",
@@ -267,7 +294,18 @@ export function PhoneField({ id, value, onChange, className, hasError, defaultCo
             aria-label="Phone number"
             value={inputValue}
             onChange={handlePhoneValueChange}
-            placeholder={formatExample(country.iso2, dialCode)}
+            readOnly={!ready}
+            aria-busy={status === "detecting" || undefined}
+            onFocus={() => {
+              if (status === "unknown") setOpen(true);
+            }}
+            placeholder={
+              ready
+                ? formatExample(country.iso2, dialCode)
+                : status === "detecting"
+                  ? "Detecting country…"
+                  : "Choose a country code first"
+            }
             className="w-full min-w-0 bg-transparent px-3.5 text-sm text-ink outline-none placeholder:text-muted-foreground/70"
           />
         </div>

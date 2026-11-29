@@ -15,4 +15,4 @@
 - Product PDFs flow into the Catalog Library automatically, keyed by document URL (never title) and linked back to every listing that attaches them; hand-added entries stay in MANUAL_CATALOGS and win on URL clashes — keeps one PDF one entry without manual sync.
 - JSON-LD script bodies are serialised with safeJsonLd (src/lib/seo.ts), never raw JSON.stringify — URL-derived text could otherwise close the script tag.
 - Contact details, site URL and company name are read from COMPANY / telHref / whatsappUrl in src/config/companyFacts.ts; SITE_URL falls back to COMPANY.website — copies had already drifted apart.
-- Visitor country comes only from geoService.detectCountry() (src/lib/services/geoService.ts, api.country.is, session-cached); forms pass their Country field to PhoneField via the country prop — one detector, dial code always follows the chosen country.
+- Visitor country comes only from geoService.detectCountry() (src/lib/services/geoService.ts, api.country.is, session-cached); forms pass their Country field to PhoneField via the country prop, and PhoneField shows a neutral state (no dial code) until a country is known — one detector, never a guessed code.
