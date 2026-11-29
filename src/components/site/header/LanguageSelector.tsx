@@ -1,10 +1,13 @@
 import { useEffect, useRef, useState } from "react";
+import { switchLocale, useLocale, useT } from "@/lib/i18n";
 import { motion, AnimatePresence } from "framer-motion";
 import { ChevronDown, Check } from "lucide-react";
 import { LANGUAGES } from "./nav-data";
 
 export function LanguageSelector() {
-  const [lang, setLang] = useState<(typeof LANGUAGES)[number]>(LANGUAGES[0]);
+  const locale = useLocale();
+  const t = useT();
+  const lang = LANGUAGES.find((l) => l.code === locale) ?? LANGUAGES[0];
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
 
@@ -19,6 +22,10 @@ export function LanguageSelector() {
   return (
     <div ref={ref} className="relative">
       <button
+        type="button"
+        aria-haspopup="true"
+        aria-expanded={open}
+        aria-label={`${t.language.choose}: ${lang.label}`}
         onClick={() => setOpen((v) => !v)}
         className="flex items-center gap-1.5 text-[calc(15*var(--desktop-px-unit))] font-medium text-foreground/75 transition-colors hover:text-primary"
       >
@@ -39,9 +46,12 @@ export function LanguageSelector() {
             {LANGUAGES.map((l) => (
               <button
                 key={l.code}
+                type="button"
+                lang={l.code}
+                aria-current={l.code === lang.code ? "true" : undefined}
                 onClick={() => {
-                  setLang(l);
                   setOpen(false);
+                  switchLocale(l.code);
                 }}
                 className={`flex w-full items-center gap-2.5 rounded-[calc(10*var(--desktop-px-unit))] px-3 py-2.5 text-left text-sm font-medium transition-colors duration-200 hover:bg-muted ${
                   l.code === lang.code ? "text-foreground" : "text-foreground/70"

@@ -1,3 +1,4 @@
+import { useT } from "@/lib/i18n";
 import { useEffect, useRef, useState } from "react";
 import { useRouterState } from "@tanstack/react-router";
 import { FileText } from "lucide-react";
@@ -9,6 +10,7 @@ import { openQuoteModal, onQuoteModalState } from "@/lib/quote-modal";
  * WA base + WA button height + a 12px gap.
  */
 export function FloatingQuoteButton() {
+  const t = useT();
   const [footerLift, setFooterLift] = useState(0);
   const [modalOpen, setModalOpen] = useState(false);
   // Each page renders its own <footer>; re-bind the footer watcher per route.
@@ -53,7 +55,7 @@ export function FloatingQuoteButton() {
         @media (min-width: 1024px) { .af-quote-wrap { --af-quote-base: 100px; } }
       `}</style>
       <aside
-        aria-label="Request a quote"
+        aria-label={t.common.requestQuote}
         className={`af-quote-wrap fixed right-4 z-[90] transition-all duration-300 ease-out sm:right-6 ${modalOpen ? "pointer-events-none opacity-0 translate-y-2" : "opacity-100"}`}
         aria-hidden={modalOpen}
         style={{
@@ -63,12 +65,12 @@ export function FloatingQuoteButton() {
         <button
           type="button"
           onClick={() => openQuoteModal({ source: "floating" })}
-          aria-label="Request a quote"
+          aria-label={t.common.requestQuote}
           className="group inline-flex items-center gap-2 rounded-full bg-primary px-4 py-3 text-sm font-semibold text-primary-foreground shadow-[0_8px_20px_-8px_rgba(15,23,42,0.35)] transition-all duration-[220ms] ease-out hover:scale-[1.04] hover:shadow-[0_12px_28px_-10px_rgba(15,23,42,0.4)] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-primary/30 sm:px-5 sm:py-3.5"
         >
           <FileText className="h-4 w-4 sm:h-[18px] sm:w-[18px]" />
-          <span className="hidden sm:inline">Request a Quote</span>
-          <span className="sm:hidden">Quote</span>
+          <span className="hidden sm:inline">{t.common.requestQuote}</span>
+          <span className="sm:hidden">{t.common.quoteShort}</span>
         </button>
       </aside>
     </>

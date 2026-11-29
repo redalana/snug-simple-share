@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { useLocalizeHref, useT } from "@/lib/i18n";
 import { ArrowRight } from "lucide-react";
 import { BRANDS_LIST, type BrandEntry } from "@/lib/brands-data";
 
@@ -43,6 +44,8 @@ function RowMark({ item }: { item: BrandEntry }) {
 }
 
 export function BrandsMegaDropdown() {
+  const t = useT();
+  const lh = useLocalizeHref();
   const [closed, setClosed] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
 
@@ -73,7 +76,7 @@ export function BrandsMegaDropdown() {
   return (
     <div
       ref={ref}
-      aria-label="Brands"
+      aria-label={t.nav.brands}
       onMouseEnter={() => setClosed(false)}
       className={`pointer-events-none absolute left-1/2 top-full z-10 w-[calc(260*var(--desktop-px-unit))] -translate-x-1/2 pt-1 transition-all duration-200 ${closedClass}`}
     >
@@ -82,7 +85,7 @@ export function BrandsMegaDropdown() {
           {BRANDS_LIST.map((b) => (
             <li key={b.name}>
               <a
-                href={b.href}
+                href={lh(b.href)}
                 onClick={(e) => {
                   setClosed(true);
                   (e.currentTarget as HTMLElement).blur();
@@ -111,14 +114,14 @@ export function BrandsMegaDropdown() {
         </ul>
         <div className="mt-1 border-t border-border/60 pt-1">
           <a
-            href="/brands"
+            href={lh("/brands")}
             onClick={(e) => {
               setClosed(true);
               (e.currentTarget as HTMLElement).blur();
             }}
             className="group/cta flex items-center justify-between rounded-lg px-2.5 py-2 text-[calc(13*var(--desktop-px-unit))] font-semibold text-foreground transition-colors hover:text-primary focus-visible:text-primary focus-visible:outline-none"
           >
-            <span>View All Brands</span>
+            <span>{t.header.viewAllBrands}</span>
             <ArrowRight
               className="h-4 w-4 text-primary transition-transform duration-200 group-hover/cta:translate-x-1"
               strokeWidth={2.25}

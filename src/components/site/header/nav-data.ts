@@ -14,28 +14,33 @@ import {
   Layers3,
 } from "lucide-react";
 
+import type { Messages } from "@/lib/i18n";
+
 export type NavItem = {
+  /** Key into the interface text (messages.nav) — also used for styling rules. */
+  id: keyof Messages["nav"];
   label: string;
   href: string;
   dropdown?: { label: string; href: string }[];
 };
 
 export const NAV: NavItem[] = [
-  { label: "Home", href: "/" },
-  { label: "All Products", href: "/products", dropdown: [] },
-  { label: "Services", href: "/services" },
-  { label: "Turnkey", href: "/turnkey" },
-  { label: "After Sales", href: "/after-sales" },
+  { id: "home", label: "Home", href: "/" },
+  { id: "products", label: "All Products", href: "/products", dropdown: [] },
+  { id: "services", label: "Services", href: "/services" },
+  { id: "turnkey", label: "Turnkey", href: "/turnkey" },
+  { id: "afterSales", label: "After Sales", href: "/after-sales" },
   {
+    id: "brands",
     label: "Brands",
     href: "/brands",
     dropdown: [{ label: "All Brands", href: "/brands" }],
   },
-  { label: "About Us", href: "/about" },
+  { id: "about", label: "About Us", href: "/about" },
 
-  { label: "Knowledge Center", href: "/blog" },
-  { label: "Catalog Library", href: "/catalog-library" },
-  { label: "Contact Us", href: "/contact" },
+  { id: "knowledge", label: "Knowledge Center", href: "/blog" },
+  { id: "catalog", label: "Catalog Library", href: "/catalog-library" },
+  { id: "contact", label: "Contact Us", href: "/contact" },
 ];
 
 export type ProductCategory = {
@@ -46,6 +51,11 @@ export type ProductCategory = {
   seoPath: string;
   Icon: ComponentType<SVGProps<SVGSVGElement>>;
 };
+
+/** "/products/cath-lab" → "cath-lab", the key into messages.categories. */
+export function categoryKey(seoPath: string): keyof Messages["categories"] {
+  return (seoPath.split("/").pop() ?? "others") as keyof Messages["categories"];
+}
 
 export const PRODUCT_CATEGORIES: ProductCategory[] = [
   {
@@ -124,6 +134,7 @@ export const SOCIALS: {
 export const LANGUAGES = [
   { code: "en", label: "English" },
   { code: "fr", label: "Français" },
+  { code: "es", label: "Español" },
 ] as const;
 
 // Brand roster lives in a single source of truth: src/lib/brands-data.ts

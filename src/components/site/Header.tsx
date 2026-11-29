@@ -13,6 +13,7 @@ import { BrandMark, BrandsMegaDropdown } from "./header/BrandsMegaDropdown";
 import { ProductsMegaDropdown } from "./header/ProductsMegaDropdown";
 import { MobileProductsAccordion } from "./header/MobileProductsAccordion";
 import { SearchField } from "./header/SearchField";
+import { switchLocale, useLocale, useLocalizeHref, useT } from "@/lib/i18n";
 
 // Same rule as the footer: only WhatsApp has a verified official destination.
 // LinkedIn / Facebook pointed at the generic network homepages, so they are
@@ -27,6 +28,9 @@ export function Header() {
   const [mobileSearch, setMobileSearch] = useState(false);
   const [mobileBrandsOpen, setMobileBrandsOpen] = useState(false);
   const pathname = useRouterState({ select: (s) => s.location.pathname });
+  const t = useT();
+  const locale = useLocale();
+  const lh = useLocalizeHref();
 
   const isHome = pathname === "/";
 
@@ -68,7 +72,7 @@ export function Header() {
           {/* Left branding panel — spans utility + nav + search rows */}
           <Link
             to="/"
-            aria-label="AbuFarha Medical Supplies — home"
+            aria-label={t.header.homeAria}
             className="flex w-[calc(148*var(--desktop-px-unit))] shrink-0 items-center justify-center self-stretch px-2 md:w-[calc(190*var(--desktop-px-unit))] md:px-3 xl:w-[calc(232*var(--desktop-px-unit))] xl:px-4"
           >
             {/* The logo always sits directly on the navigation surface — no card,
@@ -108,7 +112,7 @@ export function Header() {
               <div className="ml-auto flex items-center gap-1.5 xl:hidden">
                 {!isHome && (
                   <button
-                    aria-label="Search"
+                    aria-label={t.common.search}
                     onClick={() => setMobileSearch((v) => !v)}
                     className="flex h-11 w-11 items-center justify-center rounded-full border border-border text-foreground/70 transition-colors hover:border-primary hover:text-primary md:hidden"
                   >
@@ -116,7 +120,7 @@ export function Header() {
                   </button>
                 )}
                 <button
-                  aria-label="Menu"
+                  aria-label={t.header.menu}
                   onClick={() => setOpen((v) => !v)}
                   className="flex h-11 w-11 items-center justify-center rounded-full border border-border"
                 >
@@ -130,8 +134,8 @@ export function Header() {
               <div className="flex h-[calc(58*var(--desktop-px-unit))] items-center pl-[calc(18*var(--desktop-px-unit))] pr-8 min-[1440px]:gap-[calc(4*var(--desktop-px-unit))]">
                 {NAV.map((item) => {
                   const active = isActive(item.href);
-                  const isContact = item.label === "Contact Us";
-                  const isCatalog = item.label === "Catalog Library";
+                  const isContact = item.id === "contact";
+                  const isCatalog = item.id === "catalog";
                   const baseColor = isContact
                     ? "text-primary hover:text-primary-dark"
                     : isCatalog
@@ -141,13 +145,13 @@ export function Header() {
                       : "text-foreground/80 hover:text-primary";
                   const weight = isContact ? "font-bold" : "font-semibold";
                   return (
-                    <div key={item.label} className="group relative flex items-center">
+                    <div key={item.id} className="group relative flex items-center">
                       <a
-                        href={item.href}
+                        href={lh(item.href)}
                         className={`flex items-center gap-1 whitespace-nowrap px-[calc(7*var(--desktop-px-unit))] py-2 text-[calc(15*var(--desktop-px-unit))] min-[1440px]:px-[calc(13*var(--desktop-px-unit))] leading-6 tracking-[0.0125em] transition-colors ${weight} ${baseColor}`}
                         aria-current={active ? "page" : undefined}
                       >
-                        {item.label}
+                        {t.nav[item.id]}
 
                         {item.dropdown && (
                           <ChevronDown className="h-3.5 w-3.5 opacity-50 transition-transform group-hover:rotate-180" />
@@ -159,18 +163,18 @@ export function Header() {
                         />
                       </a>
 
-                      {item.dropdown && item.label === "Brands" && <BrandsMegaDropdown />}
-                      {item.label === "All Products" && <ProductsMegaDropdown />}
+                      {item.dropdown && item.id === "brands" && <BrandsMegaDropdown />}
+                      {item.id === "products" && <ProductsMegaDropdown />}
 
                       {item.dropdown &&
-                        item.label !== "Brands" &&
-                        item.label !== "All Products" && (
+                        item.id !== "brands" &&
+                        item.id !== "products" && (
                           <div className="pointer-events-none absolute left-1/2 top-full z-10 w-56 -translate-x-1/2 pt-1 opacity-0 transition-all duration-200 group-hover:pointer-events-auto group-hover:translate-y-0 group-hover:opacity-100">
                             <div className="translate-y-1 rounded-2xl border border-border/70 bg-white p-2 shadow-[0_20px_50px_-20px_rgba(0,0,0,0.25)] transition-transform duration-200 group-hover:translate-y-0">
                               {item.dropdown.map((sub) => (
                                 <a
                                   key={sub.label}
-                                  href={sub.href}
+                                  href={lh(sub.href)}
                                   className="block rounded-xl px-3.5 py-2.5 text-sm font-medium text-foreground/75 transition-colors hover:bg-accent hover:text-primary"
                                 >
                                   {sub.label}
@@ -234,12 +238,12 @@ export function Header() {
             className="overflow-hidden border-t border-border bg-white xl:hidden"
           >
             <div className="mx-auto max-w-[100rem] px-6 py-2 lg:px-10">
-              {NAV.filter((item) => item.label !== "Brands").map((item) => {
+              {NAV.filter((item) => item.id !== "brands").map((item) => {
                 const active = isActive(item.href);
-                if (item.label === "All Products") {
+                if (item.id === "products") {
                   return (
                     <MobileProductsAccordion
-                      key={item.label}
+                      key={item.id}
                       active={active}
                       onNavigate={() => setOpen(false)}
                     />
@@ -247,19 +251,19 @@ export function Header() {
                 }
                 return (
                   <a
-                    key={item.label}
-                    href={item.href}
+                    key={item.id}
+                    href={lh(item.href)}
                     onClick={() => setOpen(false)}
                     aria-current={active ? "page" : undefined}
                     className={`block border-b border-border/60 py-2.5 text-[calc(16*var(--desktop-px-unit))] transition-colors last:border-0 ${
-                      item.label === "Contact Us"
+                      item.id === "contact"
                         ? "font-bold text-primary hover:text-primary-dark"
-                        : item.label === "Catalog Library"
+                        : item.id === "catalog"
                           ? "font-medium text-nav-catalog hover:text-nav-catalog-hover"
                           : `font-medium ${active ? "text-primary" : "text-foreground/80 hover:text-primary"}`
                     }`}
                   >
-                    {item.label}
+                    {t.nav[item.id]}
                   </a>
                 );
               })}
@@ -275,7 +279,7 @@ export function Header() {
                 >
                   <span className="flex items-center gap-2">
                     <Star className="h-4 w-4 text-primary" fill="currentColor" strokeWidth={2.25} />
-                    All Brands
+                    {t.header.allBrands}
                   </span>
                   <ChevronRight
                     className={`h-4 w-4 opacity-60 transition-transform ${mobileBrandsOpen ? "rotate-90" : ""}`}
@@ -292,7 +296,7 @@ export function Header() {
                     >
                       <div className="grid grid-cols-2 gap-2 pb-3 pt-1">
                         <a
-                          href="/brands"
+                          href={lh("/brands")}
                           onClick={() => setOpen(false)}
                           className="col-span-2 flex items-center gap-2 rounded-lg border border-border/60 px-3 py-2 text-[calc(13*var(--desktop-px-unit))] font-semibold text-foreground/80 transition-colors hover:border-primary/60 hover:text-primary"
                         >
@@ -301,12 +305,12 @@ export function Header() {
                             fill="currentColor"
                             strokeWidth={2.25}
                           />
-                          View All Brands
+                          {t.header.viewAllBrands}
                         </a>
                         {BRANDS_LIST.map((b) => (
                           <a
                             key={b.name}
-                            href={b.href}
+                            href={lh(b.href)}
                             onClick={() => setOpen(false)}
                             className="flex items-center gap-2 rounded-lg border border-border/60 px-3 py-2 transition-colors hover:border-primary/60"
                           >
@@ -333,14 +337,19 @@ export function Header() {
               {/* Mobile language selector */}
               <div className="mt-4 border-t border-border/60 pt-4">
                 <div className="mb-2 text-[calc(11*var(--desktop-px-unit))] font-semibold uppercase tracking-[0.18em] text-muted-foreground">
-                  Language
+                  {t.language.label}
                 </div>
-                <div className="flex flex-wrap gap-2">
+                <div className="flex flex-wrap gap-2" role="group" aria-label={t.language.choose}>
                   {LANGUAGES.map((l) => (
                     <button
                       key={l.code}
                       type="button"
-                      className="inline-flex min-h-[calc(48*var(--desktop-px-unit))] items-center gap-2 rounded-full border border-border px-4 text-sm font-medium text-foreground/80 transition-colors hover:border-primary hover:text-primary"
+                      lang={l.code}
+                      aria-pressed={l.code === locale}
+                      onClick={() => switchLocale(l.code)}
+                      className={`inline-flex min-h-[calc(48*var(--desktop-px-unit))] items-center gap-2 rounded-full border px-4 text-sm font-medium transition-colors hover:border-primary hover:text-primary ${
+                        l.code === locale ? "border-primary text-primary" : "border-border text-foreground/80"
+                      }`}
                     >
                       {l.label}
                     </button>
@@ -369,7 +378,7 @@ export function Header() {
                   onClick={() => setOpen(false)}
                   className="inline-flex min-h-[calc(48*var(--desktop-px-unit))] items-center rounded-full bg-primary px-6 text-sm font-semibold text-primary-foreground"
                 >
-                  Request a Quote
+                  {t.common.requestQuote}
                 </Link>
               </div>
             </div>

@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { useNavigate, useRouterState } from "@tanstack/react-router";
 import { Users, Mail, type LucideIcon } from "lucide-react";
 import { onQuoteModalState } from "@/lib/quote-modal";
+import { useT } from "@/lib/i18n";
 
 /**
  * Site-wide floating pill (mounted once in __root) stacked above the floating
@@ -10,11 +11,13 @@ import { onQuoteModalState } from "@/lib/quote-modal";
  */
 export function FloatingTeamButton({
   targetId = "our-people",
-  label = "Meet Our Team",
-  shortLabel = "Team",
+  variant = "team",
   Icon = Users,
   extraOffset = 0,
-}: { targetId?: string; label?: string; shortLabel?: string; Icon?: LucideIcon; extraOffset?: number } = {}) {
+}: { targetId?: string; variant?: "team" | "newsletter"; Icon?: LucideIcon; extraOffset?: number } = {}) {
+  const t = useT();
+  const label = variant === "team" ? t.floating.team : t.floating.newsletter;
+  const shortLabel = variant === "team" ? t.floating.teamShort : t.floating.newsletterShort;
   const [footerLift, setFooterLift] = useState(0);
   const [modalOpen, setModalOpen] = useState(false);
   const navigate = useNavigate();
@@ -107,5 +110,5 @@ export function FloatingTeamButton({
 
 /** Floating pill stacked above the team pill; scrolls to #newsletter. */
 export function FloatingNewsletterButton() {
-  return <FloatingTeamButton targetId="newsletter" label="Newsletter" shortLabel="News" Icon={Mail} extraOffset={60} />;
+  return <FloatingTeamButton targetId="newsletter" variant="newsletter" Icon={Mail} extraOffset={60} />;
 }

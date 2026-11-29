@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Link } from "@tanstack/react-router";
 import { Cookie, Settings2, X } from "lucide-react";
+import { useT } from "@/lib/i18n";
 
 const STORAGE_KEY = "af_cookie_consent_v1";
 type Prefs = { necessary: true; analytics: boolean; marketing: boolean; functional: boolean };
@@ -35,6 +36,7 @@ function savePrefs(p: Prefs) {
 }
 
 export function CookieConsent() {
+  const t = useT();
   const [visible, setVisible] = useState(false);
   const [showCustom, setShowCustom] = useState(false);
   const [prefs, setPrefs] = useState<Prefs>({
@@ -104,7 +106,7 @@ export function CookieConsent() {
     <div
       ref={barRef}
       role="region"
-      aria-label="Cookie consent"
+      aria-label={t.cookie.region}
       className="fixed inset-x-0 bottom-0 z-[95] p-3 sm:p-4"
     >
       <div className="mx-auto max-w-3xl rounded-2xl border border-border/70 bg-white/92 p-3.5 shadow-[0_10px_30px_-16px_rgba(15,23,42,0.25)] backdrop-blur-md sm:p-4">
@@ -116,12 +118,12 @@ export function CookieConsent() {
               </div>
               <div className="min-w-0 flex-1 text-sm text-foreground/90">
                 <div className="font-display text-sm font-semibold text-foreground">
-                  We value your privacy
+                  {t.cookie.title}
                 </div>
                 <p className="mt-0.5 text-xs text-muted-foreground">
-                  We use cookies to improve your experience.{" "}
+                  {t.cookie.body}{" "}
                   <Link to="/privacy-policy" className="font-semibold text-primary hover:underline">
-                    Privacy Policy
+                    {t.cookie.privacy}
                   </Link>
                   .
                 </p>
@@ -132,19 +134,19 @@ export function CookieConsent() {
                 onClick={() => setShowCustom(true)}
                 className="inline-flex items-center gap-1.5 rounded-full border border-border bg-card px-3 py-1.5 text-xs font-semibold text-foreground hover:border-primary"
               >
-                <Settings2 className="h-3.5 w-3.5" /> Customize
+                <Settings2 className="h-3.5 w-3.5" /> {t.cookie.customize}
               </button>
               <button
                 onClick={rejectNonEssential}
                 className="rounded-full border border-border bg-card px-3 py-1.5 text-xs font-semibold text-foreground hover:border-primary"
               >
-                Reject
+                {t.cookie.reject}
               </button>
               <button
                 onClick={acceptAll}
                 className="rounded-full bg-primary px-4 py-1.5 text-xs font-semibold text-primary-foreground hover:bg-primary-dark"
               >
-                Accept All
+                {t.cookie.acceptAll}
               </button>
             </div>
           </div>
@@ -153,15 +155,15 @@ export function CookieConsent() {
             <div className="flex items-start justify-between gap-3">
               <div>
                 <div className="font-display text-lg font-bold text-foreground">
-                  Cookie preferences
+                  {t.cookie.prefsTitle}
                 </div>
                 <p className="mt-1 text-xs text-muted-foreground">
-                  Choose which categories of cookies to allow. You can change this at any time.
+                  {t.cookie.prefsBody}
                 </p>
               </div>
               <button
                 onClick={() => setShowCustom(false)}
-                aria-label="Close preferences"
+                aria-label={t.cookie.closePrefs}
                 className="grid h-7 w-7 place-items-center rounded-full text-muted-foreground hover:bg-secondary"
               >
                 <X className="h-4 w-4" />
@@ -173,26 +175,26 @@ export function CookieConsent() {
                 [
                   {
                     k: "necessary",
-                    label: "Necessary",
-                    desc: "Required for the site to function.",
+                    label: t.cookie.necessary,
+                    desc: t.cookie.necessaryDesc,
                     locked: true,
                   },
                   {
                     k: "analytics",
-                    label: "Analytics",
-                    desc: "Help us measure and improve.",
+                    label: t.cookie.analytics,
+                    desc: t.cookie.analyticsDesc,
                     locked: false,
                   },
                   {
                     k: "marketing",
-                    label: "Marketing",
-                    desc: "Personalized content and campaigns.",
+                    label: t.cookie.marketing,
+                    desc: t.cookie.marketingDesc,
                     locked: false,
                   },
                   {
                     k: "functional",
-                    label: "Functional",
-                    desc: "Enhanced features and preferences.",
+                    label: t.cookie.functional,
+                    desc: t.cookie.functionalDesc,
                     locked: false,
                   },
                 ] as const
@@ -226,19 +228,19 @@ export function CookieConsent() {
                 to="/privacy-policy"
                 className="mr-auto text-xs font-semibold text-primary hover:underline"
               >
-                Privacy Policy
+                {t.cookie.privacy}
               </Link>
               <button
                 onClick={rejectNonEssential}
                 className="rounded-full border border-border bg-card px-4 py-2 text-xs font-semibold text-foreground hover:border-primary"
               >
-                Reject Non-Essential
+                {t.cookie.rejectNonEssential}
               </button>
               <button
                 onClick={savePreferences}
                 className="rounded-full bg-primary px-5 py-2 text-xs font-semibold text-primary-foreground hover:bg-primary-dark"
               >
-                Save Preferences
+                {t.cookie.save}
               </button>
             </div>
           </div>

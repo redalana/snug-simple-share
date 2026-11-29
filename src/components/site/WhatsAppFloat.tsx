@@ -1,3 +1,4 @@
+import { useT } from "@/lib/i18n";
 import { whatsappUrl } from "@/config/companyFacts";
 import { useEffect, useRef, useState } from "react";
 import { useRouterState } from "@tanstack/react-router";
@@ -10,6 +11,7 @@ const WA_URL =
 const TOOLTIP_STORAGE_KEY = "af_wa_tooltip_dismissed";
 
 export function WhatsAppFloat() {
+  const t = useT();
   const [showTooltip, setShowTooltip] = useState(false);
   const footerObserver = useRef<IntersectionObserver | null>(null);
   const [footerLift, setFooterLift] = useState(0);
@@ -89,7 +91,7 @@ export function WhatsAppFloat() {
         }
       `}</style>
       <aside
-        aria-label="WhatsApp contact"
+        aria-label={t.floating.waRegion}
         className={`af-wa-wrap fixed right-4 z-[90] flex flex-row-reverse items-center gap-3 transition-all duration-300 ease-out sm:right-6 ${modalOpen ? "pointer-events-none opacity-0 translate-y-2" : "opacity-100"}`}
         aria-hidden={modalOpen}
         style={{
@@ -105,7 +107,7 @@ export function WhatsAppFloat() {
           href={WA_URL}
           target="_blank"
           rel="noopener noreferrer"
-          aria-label="Chat with AbuFarha Medical Supplies on WhatsApp"
+          aria-label={t.floating.waAria}
           onClick={dismissTooltip}
           className="af-wa-btn group grid h-14 w-14 place-items-center rounded-full bg-[#25D366] text-white shadow-[0_10px_30px_rgba(0,0,0,0.18)] transition-transform duration-[250ms] ease-out hover:scale-[1.08] hover:shadow-[0_14px_36px_rgba(0,0,0,0.22)] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#25D366]/30 sm:h-[60px] sm:w-[60px]"
           style={{ animation: "af-wa-pulse 6s ease-in-out infinite" }}
@@ -119,13 +121,13 @@ export function WhatsAppFloat() {
             className="hidden animate-fade-in items-start gap-3 rounded-2xl border border-border bg-white px-4 py-3 shadow-[0_20px_45px_-20px_rgba(15,23,42,0.35)] lg:flex"
           >
             <div className="min-w-0">
-              <div className="text-sm font-semibold text-foreground">Need Help?</div>
-              <div className="text-xs text-muted-foreground">Chat with us on WhatsApp</div>
+              <div className="text-sm font-semibold text-foreground">{t.floating.waNeedHelp}</div>
+              <div className="text-xs text-muted-foreground">{t.floating.waChat}</div>
             </div>
             <button
               type="button"
               onClick={dismissTooltip}
-              aria-label="Dismiss WhatsApp tooltip"
+              aria-label={t.floating.waDismiss}
               className="grid h-6 w-6 shrink-0 place-items-center rounded-full text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground"
             >
               <X className="h-3.5 w-3.5" />

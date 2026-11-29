@@ -1,3 +1,4 @@
+import { useT } from "@/lib/i18n";
 import { useEffect, useId, useRef, useState } from "react";
 import { useRouter } from "@tanstack/react-router";
 import { Search, Loader2 } from "lucide-react";
@@ -21,6 +22,7 @@ export function SearchField({
   floating?: boolean;
   onNavigate?: () => void;
 } = {}) {
+  const t = useT();
   const router = useRouter();
   const uid = useId();
   const listId = `${uid}-results`;
@@ -129,13 +131,13 @@ export function SearchField({
         aria-controls={listId}
         aria-autocomplete="list"
         aria-activedescendant={activeId}
-        placeholder="Search products, brands or categories..."
-        aria-label="Search products, brands or categories"
+        placeholder={t.search.placeholder}
+        aria-label={t.search.aria}
         className="h-12 w-full rounded-full border-[calc(1.5*var(--desktop-px-unit))] border-primary/45 bg-white pl-10 pr-14 text-[calc(13*var(--desktop-px-unit))] text-foreground shadow-[0_4px_20px_-10px_rgba(229,57,53,0.18)] outline-none transition-all placeholder:text-muted-foreground/80 hover:border-primary/70 focus:border-primary focus:shadow-[0_0_0_4px_rgba(229,57,53,0.12)] [&::-webkit-search-cancel-button]:hidden"
       />
       <button
         type="submit"
-        aria-label="Search"
+        aria-label={t.common.search}
         className="absolute right-1.5 top-1/2 flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full bg-primary text-primary-foreground transition-colors hover:bg-primary-dark focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-primary/30"
       >
         {loading ? <Loader2 className="h-4 w-4 animate-spin" /> : <Search className="h-4 w-4" />}
@@ -146,7 +148,7 @@ export function SearchField({
           className={`${floating ? "absolute inset-x-0 top-full z-[60] mt-2" : "mt-2"} overflow-hidden rounded-2xl border border-border bg-white shadow-[0_20px_50px_-20px_rgba(0,0,0,0.3)]`}
         >
           {results.length > 0 ? (
-            <ul id={listId} role="listbox" aria-label="Search results" className="max-h-[min(26rem,60vh)] overflow-y-auto py-1.5">
+            <ul id={listId} role="listbox" aria-label={t.search.results} className="max-h-[min(26rem,60vh)] overflow-y-auto py-1.5">
               {results.map((r, i) => (
                 <li
                   key={`${r.kind}-${r.href}`}
@@ -179,7 +181,7 @@ export function SearchField({
                       )}
                     </span>
                     <span className="shrink-0 rounded-full bg-secondary px-2 py-0.5 text-xs font-medium text-foreground/70">
-                      {r.kind}
+                      {t.search.kinds[r.kind]}
                     </span>
                   </a>
                 </li>
@@ -188,12 +190,12 @@ export function SearchField({
           ) : (
             <div id={listId} role="status" className="px-4 py-4 text-sm">
               {loading || searched !== query.trim() ? (
-                <span className="text-muted-foreground">Searching…</span>
+                <span className="text-muted-foreground">{t.search.searching}</span>
               ) : (
                 <>
-                  <p className="font-semibold text-foreground">No results for “{searched}”</p>
+                  <p className="font-semibold text-foreground">{t.search.noResults(searched)}</p>
                   <p className="mt-1 text-muted-foreground">
-                    Try a product name, manufacturer or model, such as “MRI”, “Philips” or “FD20”.
+                    {t.search.hint}
                   </p>
                 </>
               )}

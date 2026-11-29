@@ -2,7 +2,8 @@ import { useState } from "react";
 import { Link, useRouterState } from "@tanstack/react-router";
 import { motion, AnimatePresence } from "framer-motion";
 import { ChevronDown, ArrowRight } from "lucide-react";
-import { PRODUCT_CATEGORIES } from "./nav-data";
+import { PRODUCT_CATEGORIES, categoryKey } from "./nav-data";
+import { useT } from "@/lib/i18n";
 
 export function MobileProductsAccordion({
   active,
@@ -13,6 +14,7 @@ export function MobileProductsAccordion({
 }) {
   const [expanded, setExpanded] = useState(false);
   const pathname = useRouterState({ select: (s) => s.location.pathname });
+  const t = useT();
   const searchStr = useRouterState({ select: (s) => s.location.searchStr });
   const activeCategory = new URLSearchParams(searchStr).get("category");
 
@@ -26,12 +28,12 @@ export function MobileProductsAccordion({
             active ? "text-primary" : "text-foreground/80 hover:text-primary"
           }`}
         >
-          All Products
+          {t.nav.products}
         </Link>
         <button
           type="button"
           aria-expanded={expanded}
-          aria-label={expanded ? "Collapse product categories" : "Expand product categories"}
+          aria-label={expanded ? t.header.collapseCategories : t.header.expandCategories}
           onClick={() => setExpanded((v) => !v)}
           className="ml-2 flex h-12 w-12 items-center justify-center rounded-full text-foreground/60 transition-colors hover:bg-muted hover:text-primary"
         >
@@ -51,10 +53,10 @@ export function MobileProductsAccordion({
           >
             <div className="mt-3 border-t border-border/60 pt-2">
               <span className="mb-1 block px-2 text-[calc(11*var(--desktop-px-unit))] font-semibold uppercase tracking-[0.18em] text-muted-foreground">
-                Product Categories
+                {t.header.productCategories}
               </span>
               <ul className="flex flex-col">
-                {PRODUCT_CATEGORIES.map(({ label, category, Icon }) => {
+                {PRODUCT_CATEGORIES.map(({ label, category, seoPath, Icon }) => {
                   const isActive =
                     pathname === "/products" && !!category && activeCategory === category;
                   return (
@@ -72,7 +74,7 @@ export function MobileProductsAccordion({
                           className={`h-5 w-5 ${isActive ? "text-primary" : "text-foreground/55"}`}
                           strokeWidth={1.75}
                         />
-                        <span className="flex-1">{label}</span>
+                        <span className="flex-1">{t.categories[categoryKey(seoPath)]}</span>
                       </Link>
                     </li>
                   );
@@ -84,7 +86,7 @@ export function MobileProductsAccordion({
                 onClick={onNavigate}
                 className="mt-1 flex items-center justify-between border-t border-border/60 px-2 pt-3 text-[calc(13*var(--desktop-px-unit))] font-semibold text-foreground hover:text-primary"
               >
-                <span>View All Products</span>
+                <span>{t.header.viewAllProducts}</span>
                 <ArrowRight className="h-4 w-4 text-primary" strokeWidth={2.25} />
               </Link>
             </div>

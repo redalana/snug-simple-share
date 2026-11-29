@@ -1,3 +1,4 @@
+import { useT } from "@/lib/i18n";
 import { useEffect, useState } from "react";
 import { Link } from "@tanstack/react-router";
 import { AnimatePresence, motion } from "framer-motion";
@@ -7,6 +8,7 @@ import { clearCompare, removeCompare, useCompare } from "@/lib/compare-store";
 import { onQuoteModalState } from "@/lib/quote-modal";
 
 export function CompareBar() {
+  const t = useT();
   const slugs = useCompare();
   const [expanded, setExpanded] = useState(false);
   const [nearFooter, setNearFooter] = useState(false);
@@ -37,7 +39,7 @@ export function CompareBar() {
           : "bottom-[calc(env(safe-area-inset-bottom,0px)+96px)]"
       }`}
       role="region"
-      aria-label="Product comparison"
+      aria-label={t.compare.region}
     >
       <AnimatePresence mode="popLayout" initial={false}>
         {expanded ? (
@@ -52,12 +54,12 @@ export function CompareBar() {
             <div className="flex items-center justify-between border-b border-border/70 px-4 py-3">
               <div className="inline-flex items-center gap-2 text-sm font-bold text-foreground">
                 <GitCompare className="h-4 w-4 text-primary" />
-                Compare ({items.length}/4)
+                {t.compare.title(items.length)}
               </div>
               <button
                 type="button"
                 onClick={() => setExpanded(false)}
-                aria-label="Collapse comparison"
+                aria-label={t.compare.collapse}
                 className="grid h-8 w-8 place-items-center rounded-full text-muted-foreground hover:bg-secondary hover:text-foreground"
               >
                 <ChevronDown className="h-4 w-4" />
@@ -80,7 +82,7 @@ export function CompareBar() {
                   <button
                     type="button"
                     onClick={() => removeCompare(p.slug)}
-                    aria-label={`Remove ${p.name}`}
+                    aria-label={t.compare.remove(p.name)}
                     className="grid h-8 w-8 place-items-center rounded-full text-muted-foreground hover:bg-secondary hover:text-foreground"
                   >
                     <X className="h-4 w-4" />
@@ -94,14 +96,14 @@ export function CompareBar() {
                 onClick={clearCompare}
                 className="inline-flex items-center gap-1.5 rounded-full border border-border bg-white px-3 py-2 text-xs font-semibold text-foreground/70 hover:text-foreground"
               >
-                <Trash2 className="h-3.5 w-3.5" /> Clear All
+                <Trash2 className="h-3.5 w-3.5" /> {t.compare.clearAll}
               </button>
               <Link
                 to="/compare"
                 onClick={() => setExpanded(false)}
                 className="ml-auto inline-flex items-center gap-1.5 rounded-full bg-primary px-4 py-2 text-xs font-bold text-primary-foreground shadow-[0_10px_20px_-10px_var(--primary)] hover:bg-primary-dark"
               >
-                Compare Now <ArrowRight className="h-3.5 w-3.5" />
+                {t.compare.compareNow} <ArrowRight className="h-3.5 w-3.5" />
               </Link>
             </div>
           </motion.div>
@@ -114,7 +116,7 @@ export function CompareBar() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: 8 }}
             transition={{ duration: 0.2 }}
-            aria-label={`Open comparison with ${items.length} products`}
+            aria-label={t.compare.open(items.length)}
             className="inline-flex items-center gap-2.5 rounded-full border border-border bg-white/98 py-2.5 pl-2.5 pr-4 text-sm font-semibold text-foreground shadow-[0_20px_40px_-16px_rgba(15,23,42,0.28)] backdrop-blur transition-transform hover:-translate-y-0.5"
           >
             <span className="relative grid h-9 w-9 place-items-center rounded-full bg-primary text-primary-foreground">
@@ -123,7 +125,7 @@ export function CompareBar() {
                 {items.length}
               </span>
             </span>
-            Compare
+            {t.compare.label}
             <ChevronUp className="h-4 w-4 text-muted-foreground" />
           </motion.button>
         )}

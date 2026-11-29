@@ -1,5 +1,6 @@
 import { createFileRoute, notFound } from "@tanstack/react-router";
 import { NotFoundPage } from "@/components/site/NotFoundPage";
+import { MESSAGES, localeFromPath } from "@/lib/i18n";
 
 /**
  * Catch-all route for unmatched URLs.
@@ -10,23 +11,18 @@ import { NotFoundPage } from "@/components/site/NotFoundPage";
  * metadata in the initial HTML response, and throwing `notFound()` from the
  * loader keeps the HTTP 404 status code intact.
  */
-const notFoundHead = () => ({
-  meta: [
-    { title: "Page Not Found (404) | AbuFarha Medical Supplies" },
-    {
-      name: "description",
-      content:
-        "This page could not be found. Search the AbuFarha Medical equipment catalog or return to the homepage.",
-    },
-    { name: "robots", content: "noindex, follow" },
-    { property: "og:title", content: "Page Not Found (404) | AbuFarha Medical Supplies" },
-    {
-      property: "og:description",
-      content:
-        "This page could not be found. Search the AbuFarha Medical equipment catalog or return to the homepage.",
-    },
-  ],
-});
+const notFoundHead = ({ match }: { match: { context: { locale?: string } } }) => {
+  const t = MESSAGES[localeFromPath(`/${match.context.locale ?? "en"}`)].notFound;
+  return {
+    meta: [
+      { title: t.metaTitle },
+      { name: "description", content: t.metaDescription },
+      { name: "robots", content: "noindex, follow" },
+      { property: "og:title", content: t.metaTitle },
+      { property: "og:description", content: t.metaDescription },
+    ],
+  };
+};
 
 export const Route = createFileRoute("/$")({
   loader: () => {

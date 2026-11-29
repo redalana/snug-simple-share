@@ -5,54 +5,56 @@ import { Phone, Smartphone, Mail, MapPin, Globe } from "lucide-react";
 import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
 import { Logo } from "./Logo";
+import { useT, type Messages } from "@/lib/i18n";
 import { WhatsAppIcon } from "./icons/WhatsAppIcon";
 import cathLabBg from "@/assets/footer-cathlab.jpg";
 import vascularBg from "@/assets/footer-vascular.jpg";
 
-type FooterLink = { label: string; to: string };
+type FooterLinkKey = keyof Messages["footer"]["links"];
+type FooterLink = { key: FooterLinkKey; to: string };
 
-const COLS: { title: string; links: FooterLink[] }[] = [
+const COLS: { title: keyof Messages["footer"]["cols"]; links: FooterLink[] }[] = [
   {
-    title: "Products",
+    title: "products",
     links: [
-      { label: "Cath Lab Systems", to: "/products/cath-lab" },
-      { label: "MRI Systems", to: "/products/mri-scanners" },
-      { label: "CT Scanners", to: "/products/ct-scanners" },
-      { label: "PET/CT", to: "/products/pet-ct-scanners" },
-      { label: "C-Arms", to: "/products/c-arm-systems" },
-      { label: "X-Ray Systems", to: "/products/x-ray-systems" },
-      { label: "Mammography", to: "/products/mammography-systems" },
-      { label: "View All Products", to: "/products" },
+      { key: "cathLab", to: "/products/cath-lab" },
+      { key: "mri", to: "/products/mri-scanners" },
+      { key: "ct", to: "/products/ct-scanners" },
+      { key: "petct", to: "/products/pet-ct-scanners" },
+      { key: "carm", to: "/products/c-arm-systems" },
+      { key: "xray", to: "/products/x-ray-systems" },
+      { key: "mammo", to: "/products/mammography-systems" },
+      { key: "allProducts", to: "/products" },
     ],
   },
   {
-    title: "Services",
+    title: "services",
     links: [
-      { label: "Installation & Commissioning", to: "/services" },
-      { label: "Biomedical Engineering", to: "/services" },
-      { label: "Clinical Training", to: "/services" },
-      { label: "Preventive Maintenance", to: "/after-sales" },
-      { label: "Spare Parts", to: "/after-sales" },
-      { label: "Technical Support", to: "/after-sales" },
+      { key: "installation", to: "/services" },
+      { key: "biomedical", to: "/services" },
+      { key: "training", to: "/services" },
+      { key: "maintenance", to: "/after-sales" },
+      { key: "spareParts", to: "/after-sales" },
+      { key: "techSupport", to: "/after-sales" },
     ],
   },
   {
-    title: "Company",
+    title: "company",
     links: [
-      { label: "About Us", to: "/about" },
-      { label: "Turnkey", to: "/turnkey" },
-      { label: "Brands", to: "/brands" },
-      { label: "Knowledge Center", to: "/blog" },
-      { label: "Catalog Library", to: "/catalog-library" },
-      { label: "Contact", to: "/contact" },
+      { key: "about", to: "/about" },
+      { key: "turnkey", to: "/turnkey" },
+      { key: "brands", to: "/brands" },
+      { key: "knowledge", to: "/blog" },
+      { key: "catalog", to: "/catalog-library" },
+      { key: "contact", to: "/contact" },
     ],
   },
   {
-    title: "Support",
+    title: "support",
     links: [
-      { label: "Warranty", to: "/after-sales" },
-      { label: "After Sales", to: "/after-sales" },
-      { label: "Service Contracts", to: "/after-sales" },
+      { key: "warranty", to: "/after-sales" },
+      { key: "afterSales", to: "/after-sales" },
+      { key: "contracts", to: "/after-sales" },
     ],
   },
 ];
@@ -70,38 +72,44 @@ const SOCIALS: SocialItem[] = [
   { label: "WhatsApp", Icon: WhatsAppIcon, color: "#25D366", href: whatsappUrl() },
 ];
 
-const CONTACTS = [
-  { Icon: Phone, label: "Landline", value: COMPANY.phone, href: telHref(COMPANY.phone) },
+const CONTACTS: {
+  Icon: typeof Phone;
+  label: keyof Messages["footer"]["contact"];
+  value: string;
+  href?: string;
+}[] = [
+  { Icon: Phone, label: "landline", value: COMPANY.phone, href: telHref(COMPANY.phone) },
   {
     Icon: Smartphone,
-    label: "WhatsApp & Mobile",
+    label: "mobile",
     value: COMPANY.mobile,
     href: telHref(COMPANY.mobile),
   },
-  { Icon: MapPin, label: "Location", value: `${COMPANY.headquarters.city}, ${COMPANY.headquarters.country}` },
+  { Icon: MapPin, label: "location", value: `${COMPANY.headquarters.city}, ${COMPANY.headquarters.country}` },
   {
     Icon: Mail,
-    label: "Email",
+    label: "email",
     value: COMPANY.email,
     href: `mailto:${COMPANY.email}`,
   },
   {
     Icon: Globe,
-    label: "Website",
+    label: "website",
     value: COMPANY.websiteDisplay,
     href: COMPANY.website,
   },
 ];
 
-const LEGAL: FooterLink[] = [
-  { label: "Privacy Policy", to: "/privacy-policy" },
-  { label: "Terms & Conditions", to: "/terms" },
-  { label: "FAQs", to: "/faqs" },
-  { label: "Sitemap", to: "/sitemap" },
+const LEGAL: { key: Exclude<keyof Messages["footer"]["legal"], "aria">; to: string }[] = [
+  { key: "privacy", to: "/privacy-policy" },
+  { key: "terms", to: "/terms" },
+  { key: "faqs", to: "/faqs" },
+  { key: "sitemap", to: "/sitemap" },
 ];
 
 export function Footer() {
   const vesselsRef = useRef<HTMLDivElement>(null);
+  const t = useT();
 
   useGSAP(() => {
     const el = vesselsRef.current;
@@ -199,9 +207,7 @@ export function Footer() {
           <div className="py-8">
             <Logo light size="default" />
             <p className="mt-4 max-w-prose text-[15px] leading-relaxed text-white/55">
-              Delivering advanced medical technologies, turnkey project delivery, biomedical
-              engineering and long-term support for healthcare providers across Africa, the Middle
-              East and emerging healthcare markets.
+              {t.footer.tagline}
             </p>
             <div className="mt-5 flex items-center gap-4">
               {SOCIALS.map(({ label, Icon, color, href }) => (
@@ -231,7 +237,7 @@ export function Footer() {
                   </span>
                   <span className="min-w-0">
                     <span className="block text-[11px] font-medium uppercase tracking-[0.16em] text-white/40">
-                      {label}
+                      {t.footer.contact[label]}
                     </span>
                     <span className="mt-0.5 block text-[15px] leading-snug text-white/85 [overflow-wrap:anywhere]">
                       {value}
@@ -257,18 +263,18 @@ export function Footer() {
           <div className="h-px w-full bg-white/10" />
           <div className="grid grid-cols-2 gap-x-6 gap-y-8 py-8">
             {COLS.map((col) => (
-              <nav key={col.title} aria-label={col.title} className="min-w-0">
+              <nav key={col.title} aria-label={t.footer.cols[col.title]} className="min-w-0">
                 <h2 className="font-display text-[11px] font-semibold uppercase tracking-[0.2em] text-white/85">
-                  {col.title}
+                  {t.footer.cols[col.title]}
                 </h2>
                 <ul className="mt-3 space-y-2.5 text-[14px]">
                   {col.links.map((l) => (
-                    <li key={l.label}>
+                    <li key={l.key}>
                       <Link
                         to={l.to}
                         className="block leading-snug text-white/55 [overflow-wrap:anywhere]"
                       >
-                        {l.label}
+                        {t.footer.links[l.key]}
                       </Link>
                     </li>
                   ))}
@@ -279,7 +285,7 @@ export function Footer() {
 
           {/* Legal links, then a clear separation before the copyright */}
           <div className="h-px w-full bg-white/10" />
-          <nav aria-label="Legal" className="grid grid-cols-2 gap-x-6 gap-y-1 py-4 text-[14px]">
+          <nav aria-label={t.footer.legal.aria} className="grid grid-cols-2 gap-x-6 gap-y-1 py-4 text-[14px]">
             {LEGAL.map((l) => (
               <Link
                 key={l.to}
@@ -287,15 +293,15 @@ export function Footer() {
                 activeProps={{ className: "text-primary font-semibold" }}
                 className="flex min-h-[44px] items-center text-white/60"
               >
-                {l.label}
+                {t.footer.legal[l.key]}
               </Link>
             ))}
           </nav>
           <div className="h-px w-full bg-white/10" />
           <div className="py-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] text-center text-[12.5px] leading-relaxed text-white/40">
-            © 2026 AbuFarha Medical Supplies.
+            {t.footer.copyright}
             <br />
-            All Rights Reserved.
+            {t.footer.rights}
           </div>
         </div>
 
@@ -305,9 +311,7 @@ export function Footer() {
             <div className="min-w-0">
               <Logo light size="lg" />
               <p className="mt-4 max-w-sm text-[calc(13.5*var(--desktop-px-unit))] leading-[1.7] text-white/50">
-                Delivering advanced medical technologies, turnkey project delivery, biomedical
-                engineering and long-term support for healthcare providers across Africa, the Middle
-                East and emerging healthcare markets.
+                {t.footer.tagline}
               </p>
               <div className="mt-5 flex items-center gap-6">
                 {SOCIALS.map(({ label, Icon, color, href }) => (
@@ -329,16 +333,16 @@ export function Footer() {
             {COLS.map((col) => (
               <div key={col.title} className="min-w-0">
                 <h2 className="font-display text-[calc(12*var(--desktop-px-unit))] font-semibold uppercase tracking-[0.2em] text-white/85">
-                  {col.title}
+                  {t.footer.cols[col.title]}
                 </h2>
                 <ul className="mt-4 space-y-2.5 text-[calc(13.5*var(--desktop-px-unit))]">
                   {col.links.map((l) => (
-                    <li key={l.label}>
+                    <li key={l.key}>
                       <Link
                         to={l.to}
                         className="inline-block text-white/50 transition-all duration-200 hover:translate-x-1 hover:text-white"
                       >
-                        {l.label}
+                        {t.footer.links[l.key]}
                       </Link>
                     </li>
                   ))}
@@ -360,7 +364,7 @@ export function Footer() {
                     />
                     <div className="min-w-0">
                       <div className="text-[calc(10.5*var(--desktop-px-unit))] font-medium uppercase tracking-[0.16em] text-white/35">
-                        {label}
+                        {t.footer.contact[label]}
                       </div>
                       <div className="mt-1 truncate text-[calc(13.5*var(--desktop-px-unit))] text-white/75">
                         {value}
@@ -383,10 +387,10 @@ export function Footer() {
           <div className="h-px w-full bg-gradient-to-r from-transparent via-white/12 to-transparent" />
           <div className="flex flex-col items-center justify-between gap-3 py-4 sm:flex-row lg:py-5">
             <div className="text-[calc(12.5*var(--desktop-px-unit))] text-white/40">
-              © 2026 AbuFarha Medical Supplies. All Rights Reserved.
+              {t.footer.copyright} {t.footer.rights}
             </div>
             <nav
-              aria-label="Legal"
+              aria-label={t.footer.legal.aria}
               className="flex flex-wrap items-center justify-center gap-x-2 gap-y-1 text-[calc(12.5*var(--desktop-px-unit))]"
             >
               {LEGAL.map((l, i, arr) => (
@@ -396,7 +400,7 @@ export function Footer() {
                     activeProps={{ className: "text-primary font-semibold" }}
                     className="text-white/50 transition-colors hover:text-white"
                   >
-                    {l.label}
+                    {t.footer.legal[l.key]}
                   </Link>
                   {i < arr.length - 1 ? <span className="text-white/20">|</span> : null}
                 </span>

@@ -19,3 +19,7 @@
 - Header search (header/SearchField.tsx) builds its index on demand from the existing data modules via src/lib/site-search.ts, loaded with a dynamic import on first use — no separate search store, results always link to existing pages, and other pages don't pay the bundle cost.
 - Floating actions hide while the mobile menu is open via html.af-menu-open (toggled by Header.tsx, styled in styles.css) — they sit above the header's stacking layer and covered the menu.
 - Fade-in images rendered on the server must also check img.complete on mount, not only onLoad — the load event fires before hydration and the image stays invisible.
+- Languages: English at existing URLs, French/Spanish under /fr and /es via the router rewrite in src/lib/i18n/router-rewrite.ts (no route files moved) — English SEO and links stay unchanged.
+- Interface text lives in src/lib/i18n/messages/{en,fr,es}.ts; fr/es are typed as en's shape and i18n.test.ts checks completeness — an English change can't silently break the other languages. Plain <a href> internal links use useLocalizeHref(); <Link> is prefixed automatically.
+- Language choice order: saved manual choice (localStorage af-lang) → country (geoService, FRENCH/SPANISH_COUNTRIES in src/lib/i18n/detect.ts) → browser → English; a URL already under /fr or /es is never overridden.
+- /fr and /es pages carry robots noindex (root head) until their page content is translated; remove per page when it is, and add hreflang then — avoids indexing mixed-language pages.

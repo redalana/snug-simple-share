@@ -23,6 +23,8 @@ import { CookieConsent } from "@/components/site/CookieConsent";
 import { CompareBar } from "@/components/site/CompareBar";
 import { NotFoundPage } from "@/components/site/NotFoundPage";
 import { COMPANY, COPY, ORGANIZATION_JSONLD, WEBSITE_JSONLD } from "@/config/companyFacts";
+import { LanguageBootstrap } from "@/components/site/LanguageBootstrap";
+import { DEFAULT_LOCALE, localeFromPath, useLocale, useT } from "@/lib/i18n";
 
 function NotFoundComponent() {
   return <NotFoundPage />;
@@ -31,6 +33,7 @@ function NotFoundComponent() {
 function ErrorComponent({ error, reset }: ErrorComponentProps) {
   console.error(error);
   const router = useRouter();
+  const t = useT();
   useEffect(() => {
     reportLovableError(error, { boundary: "tanstack_root_error_component" });
   }, [error]);
@@ -39,11 +42,9 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
     <div className="flex min-h-screen items-center justify-center bg-background px-4">
       <div className="max-w-md text-center">
         <h1 className="text-xl font-semibold tracking-tight text-foreground">
-          This page didn't load
+          {t.error.title}
         </h1>
-        <p className="mt-2 text-sm text-muted-foreground">
-          Something went wrong on our end. You can try refreshing or head back home.
-        </p>
+        <p className="mt-2 text-sm text-muted-foreground">{t.error.body}</p>
         <div className="mt-6 flex flex-wrap justify-center gap-2">
           <button
             onClick={() => {
@@ -52,13 +53,13 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
             }}
             className="inline-flex items-center justify-center rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90"
           >
-            Try again
+            {t.error.retry}
           </button>
           <a
             href="/"
             className="inline-flex items-center justify-center rounded-md border border-input bg-background px-4 py-2 text-sm font-medium text-foreground transition-colors hover:bg-accent"
           >
-            Go home
+            {t.error.home}
           </a>
         </div>
       </div>
@@ -70,7 +71,8 @@ const GA_ID = (import.meta.env.VITE_GA_MEASUREMENT_ID as string | undefined) ?? 
 const GSC_TOKEN = (import.meta.env.VITE_GSC_VERIFICATION as string | undefined) ?? "";
 
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
-  head: () => ({
+  beforeLoad: ({ location }) => ({ locale: localeFromPath(location.publicHref) }),
+  head: ({ match }) => ({
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
@@ -91,6 +93,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "twitter:card", content: "summary_large_image" },
       // Google Search Console — verification meta (rendered only when set).
       ...(GSC_TOKEN ? [{ name: "google-site-verification", content: GSC_TOKEN }] : []),
+      // French and Spanish pages stay out of search results until their page
+      // content is translated (their canonical still names the English page).
+      ...(match.context.locale !== DEFAULT_LOCALE
+        ? [{ name: "robots", content: "noindex, follow" }]
+        : []),
     ],
     links: [
       {
@@ -143,8 +150,9 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 });
 
 function RootShell({ children }: { children: ReactNode }) {
+  const locale = useLocale();
   return (
-    <html lang="en">
+    <html lang={locale}>
       <head>
         <HeadContent />
       </head>
@@ -158,6 +166,7 @@ function RootShell({ children }: { children: ReactNode }) {
 
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
+  const t = useT();
 
   // Editor-only: when the app is loaded inside the Lovable Preview iframe,
   // the host injects a top toolbar that can visually clip our fixed header's
@@ -194,10 +203,11 @@ function RootComponent() {
           href="#main-content"
           className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-md focus:bg-primary focus:px-4 focus:py-2 focus:text-primary-foreground focus:shadow-lg focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2"
         >
-          Skip to main content
+          {t.common.skipToContent}
         </a>
         {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
         <Outlet />
+        <LanguageBootstrap />
         <QuoteModal />
         {/* Global floating actions — mounted once here so every page shows them. */}
         <FloatingNewsletterButton />

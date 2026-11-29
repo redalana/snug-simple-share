@@ -3,11 +3,13 @@ import { useState } from "react";
 import { ArrowRight, Home, Mail, Search, ShoppingBag } from "lucide-react";
 import { Header } from "@/components/site/Header";
 import { Footer } from "@/components/site/Footer";
+import { useT } from "@/lib/i18n";
 
 // 404 metadata (unique title/description + robots noindex) is server-rendered
 // by the catch-all route in src/routes/$.tsx — see that file.
 export function NotFoundPage() {
   const navigate = useNavigate();
+  const t = useT();
   const [q, setQ] = useState("");
 
 
@@ -32,11 +34,10 @@ export function NotFoundPage() {
             </div>
           </div>
           <h1 className="mt-4 font-display text-3xl font-extrabold text-foreground sm:text-4xl">
-            Page not found
+            {t.notFound.title}
           </h1>
           <p className="mx-auto mt-3 max-w-xl text-sm text-muted-foreground sm:text-base">
-            The page you're looking for doesn't exist, has been moved, or is temporarily
-            unavailable. Try searching our catalog or head back home.
+            {t.notFound.body}
           </p>
 
           <form
@@ -49,15 +50,15 @@ export function NotFoundPage() {
             <input
               value={q}
               onChange={(e) => setQ(e.target.value)}
-              placeholder="Search medical equipment…"
-              aria-label="Search medical equipment"
+              placeholder={t.notFound.placeholder}
+              aria-label={t.notFound.aria}
               className="h-10 min-w-0 flex-1 bg-transparent text-sm outline-none"
             />
             <button
               type="submit"
               className="shrink-0 rounded-full bg-primary px-5 py-2 text-sm font-semibold text-primary-foreground hover:bg-primary-dark"
             >
-              Search
+              {t.common.search}
             </button>
           </form>
 
@@ -66,19 +67,19 @@ export function NotFoundPage() {
               to="/"
               className="inline-flex items-center gap-2 rounded-full bg-primary px-5 py-2.5 text-sm font-semibold text-primary-foreground hover:bg-primary-dark"
             >
-              <Home className="h-4 w-4" /> Go Home
+              <Home className="h-4 w-4" /> {t.notFound.goHome}
             </Link>
             <Link
               to="/products"
               className="inline-flex items-center gap-2 rounded-full border border-border bg-card px-5 py-2.5 text-sm font-semibold text-foreground hover:border-primary"
             >
-              <ShoppingBag className="h-4 w-4" /> Browse Products
+              <ShoppingBag className="h-4 w-4" /> {t.notFound.browse}
             </Link>
             <Link
               to="/contact"
               className="inline-flex items-center gap-2 rounded-full border border-border bg-card px-5 py-2.5 text-sm font-semibold text-foreground hover:border-primary"
             >
-              <Mail className="h-4 w-4" /> Contact Us <ArrowRight className="h-4 w-4" />
+              <Mail className="h-4 w-4" /> {t.notFound.contact} <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
         </div>

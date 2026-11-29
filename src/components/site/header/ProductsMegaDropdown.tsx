@@ -1,10 +1,12 @@
 import { useEffect, useRef, useState } from "react";
 import { Link, useRouterState } from "@tanstack/react-router";
 import { ChevronRight, ArrowRight } from "lucide-react";
-import { PRODUCT_CATEGORIES } from "./nav-data";
+import { PRODUCT_CATEGORIES, categoryKey } from "./nav-data";
+import { useT } from "@/lib/i18n";
 
 export function ProductsMegaDropdown() {
   const pathname = useRouterState({ select: (s) => s.location.pathname });
+  const t = useT();
   const searchStr = useRouterState({ select: (s) => s.location.searchStr });
   const activeCategory = new URLSearchParams(searchStr).get("category");
 
@@ -25,18 +27,18 @@ export function ProductsMegaDropdown() {
 
   return (
     <div
-      aria-label="Product categories"
+      aria-label={t.header.productCategories}
       onMouseLeave={() => setClosed(false)}
       className={`pointer-events-none absolute left-1/2 top-full z-10 w-[calc(336*var(--desktop-px-unit))] -translate-x-1/2 pt-1 transition-all duration-200 ${closedClass}`}
     >
       <div className="translate-y-1 rounded-2xl bg-white p-5 shadow-[0_24px_60px_-24px_rgba(0,0,0,0.28)] ring-1 ring-black/5 transition-transform duration-200 group-hover:translate-y-0 group-focus-within:translate-y-0">
         <div className="mb-2 border-b border-border/60 pb-2">
           <span className="block px-2 text-[calc(11*var(--desktop-px-unit))] font-semibold uppercase tracking-[0.18em] text-muted-foreground">
-            Product Categories
+            {t.header.productCategories}
           </span>
         </div>
         <ul className="flex flex-col gap-0.5">
-          {PRODUCT_CATEGORIES.map(({ label, category, Icon }) => {
+          {PRODUCT_CATEGORIES.map(({ label, category, seoPath, Icon }) => {
             const isActive =
               pathname === "/products" &&
               ((category && activeCategory === category) ||
@@ -68,7 +70,7 @@ export function ProductsMegaDropdown() {
                     }`}
                     strokeWidth={1.75}
                   />
-                  <span className="flex-1">{label}</span>
+                  <span className="flex-1">{t.categories[categoryKey(seoPath)]}</span>
                   <ChevronRight
                     className={`h-4 w-4 transition-all duration-200 ${
                       isActive
@@ -91,7 +93,7 @@ export function ProductsMegaDropdown() {
             }}
             className="group/cta flex items-center justify-between rounded-[calc(4*var(--desktop-px-unit))] px-3 py-2 text-[calc(13*var(--desktop-px-unit))] font-semibold text-foreground transition-colors hover:text-primary focus-visible:text-primary focus-visible:outline-none"
           >
-            <span>View All Products</span>
+            <span>{t.header.viewAllProducts}</span>
             <ArrowRight
               className="h-4 w-4 text-primary transition-transform duration-200 group-hover/cta:translate-x-1"
               strokeWidth={2.25}
