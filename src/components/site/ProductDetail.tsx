@@ -384,6 +384,12 @@ export function ProductDetail({ product, slug }: { product: Product; slug: strin
                     loading="eager"
                     decoding="async"
                     onLoad={() => markLoaded(active)}
+                    // The server-rendered image often finishes loading before
+                    // React hydrates, so its load event is missed and the photo
+                    // would stay at opacity 0. Mark it loaded when already complete.
+                    ref={(el: HTMLImageElement | null) => {
+                      if (el?.complete && el.naturalWidth > 0) markLoaded(active);
+                    }}
                     style={{
                       transformOrigin: `${zoomPos.x}% ${zoomPos.y}%`,
                       transform: zoomHover ? "scale(1.75)" : "scale(1)",

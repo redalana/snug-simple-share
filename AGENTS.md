@@ -16,3 +16,6 @@
 - JSON-LD script bodies are serialised with safeJsonLd (src/lib/seo.ts), never raw JSON.stringify — URL-derived text could otherwise close the script tag.
 - Contact details, site URL and company name are read from COMPANY / telHref / whatsappUrl in src/config/companyFacts.ts; SITE_URL falls back to COMPANY.website — copies had already drifted apart.
 - Visitor country comes only from geoService.detectCountry() (src/lib/services/geoService.ts, api.country.is, session-cached); forms pass their Country field to PhoneField via the country prop, and PhoneField shows a neutral state (no dial code) until a country is known — one detector, never a guessed code.
+- Header search (header/SearchField.tsx) builds its index on demand from the existing data modules via src/lib/site-search.ts, loaded with a dynamic import on first use — no separate search store, results always link to existing pages, and other pages don't pay the bundle cost.
+- Floating actions hide while the mobile menu is open via html.af-menu-open (toggled by Header.tsx, styled in styles.css) — they sit above the header's stacking layer and covered the menu.
+- Fade-in images rendered on the server must also check img.complete on mount, not only onLoad — the load event fires before hydration and the image stays invisible.

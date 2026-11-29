@@ -48,6 +48,8 @@ export function FloatingQuoteButton() {
     <>
       <style>{`
         .af-quote-wrap { --af-quote-base: 84px; }
+        /* Phones: sit beside WhatsApp in one row instead of stacking above it. */
+        @media (max-width: 639px) { .af-quote-wrap { --af-quote-base: 22px; right: 84px; } }
         @media (min-width: 1024px) { .af-quote-wrap { --af-quote-base: 100px; } }
       `}</style>
       <aside

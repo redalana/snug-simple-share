@@ -76,6 +76,9 @@ export function FloatingTeamButton({
     <>
       <style>{`
         .af-team-wrap { --af-team-base: 140px; }
+        /* Phones: the Team and Newsletter shortcuts covered page content; both
+           sections stay reachable on the homepage itself. */
+        @media (max-width: 639px) { .af-team-wrap { display: none; } }
         @media (min-width: 640px) { .af-team-wrap { --af-team-base: 148px; } }
         @media (min-width: 1024px) { .af-team-wrap { --af-team-base: 164px; } }
       `}</style>

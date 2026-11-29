@@ -40,6 +40,13 @@ export function Header() {
   // at the same right padding as the utility row (language + social icons),
   // so no fixed width is used anywhere.
 
+  // Global floating actions (mounted in __root) sit above the header's
+  // stacking layer, so they hide themselves while the mobile menu is open.
+  useEffect(() => {
+    document.documentElement.classList.toggle("af-menu-open", open);
+    return () => document.documentElement.classList.remove("af-menu-open");
+  }, [open]);
+
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 12);
     onScroll();
@@ -120,7 +127,7 @@ export function Header() {
 
             {/* Row 2 — navigation, aligned to the panel edge */}
             <nav className="hidden xl:block">
-              <div className="flex h-[calc(58*var(--desktop-px-unit))] items-center gap-[calc(4*var(--desktop-px-unit))] pl-[calc(18*var(--desktop-px-unit))] pr-8">
+              <div className="flex h-[calc(58*var(--desktop-px-unit))] items-center pl-[calc(18*var(--desktop-px-unit))] pr-8 min-[1440px]:gap-[calc(4*var(--desktop-px-unit))]">
                 {NAV.map((item) => {
                   const active = isActive(item.href);
                   const isContact = item.label === "Contact Us";
@@ -137,7 +144,7 @@ export function Header() {
                     <div key={item.label} className="group relative flex items-center">
                       <a
                         href={item.href}
-                        className={`flex items-center gap-1 px-[calc(13*var(--desktop-px-unit))] py-2 text-[calc(15*var(--desktop-px-unit))] leading-6 tracking-[0.0125em] transition-colors ${weight} ${baseColor}`}
+                        className={`flex items-center gap-1 whitespace-nowrap px-[calc(7*var(--desktop-px-unit))] py-2 text-[calc(15*var(--desktop-px-unit))] min-[1440px]:px-[calc(13*var(--desktop-px-unit))] leading-6 tracking-[0.0125em] transition-colors ${weight} ${baseColor}`}
                         aria-current={active ? "page" : undefined}
                       >
                         {item.label}
@@ -146,7 +153,7 @@ export function Header() {
                           <ChevronDown className="h-3.5 w-3.5 opacity-50 transition-transform group-hover:rotate-180" />
                         )}
                         <span
-                          className={`absolute inset-x-4 bottom-1 h-0.5 rounded-full bg-primary transition-transform duration-300 ${
+                          className={`absolute inset-x-2 bottom-1 h-0.5 min-[1440px]:inset-x-4 rounded-full bg-primary transition-transform duration-300 ${
                             active ? "scale-x-100" : "origin-left scale-x-0 group-hover:scale-x-100"
                           }`}
                         />
@@ -211,7 +218,7 @@ export function Header() {
             className="overflow-hidden border-t border-border bg-white md:hidden"
           >
             <div className="mx-auto max-w-[100rem] px-6 py-3">
-              <SearchField />
+              <SearchField floating={false} onNavigate={() => setMobileSearch(false)} />
             </div>
           </motion.div>
         )}

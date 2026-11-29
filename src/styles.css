@@ -219,3 +219,11 @@
    pixel-identical rendering.
    ========================================================================== */
 :root { --lovable-toolbar-offset: 0px; }
+
+/* Global floating actions hide while the mobile menu is open (Header toggles
+   html.af-menu-open) so they never sit on top of the navigation. */
+html.af-menu-open :is(.af-quote-wrap, .af-team-wrap, .af-wa-wrap) {
+  opacity: 0 !important;
+  visibility: hidden;
+  pointer-events: none !important;
+}
