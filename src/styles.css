@@ -222,7 +222,7 @@
 
 /* Global floating actions hide while the mobile menu is open (Header toggles
    html.af-menu-open) so they never sit on top of the navigation. */
-html.af-menu-open :is(.af-quote-wrap, .af-team-wrap, .af-wa-wrap) {
+html.af-menu-open :is(.af-quote-wrap, .af-team-wrap, .af-wa-wrap, .af-compare-wrap, .af-backtop) {
   opacity: 0 !important;
   visibility: hidden;
   pointer-events: none !important;

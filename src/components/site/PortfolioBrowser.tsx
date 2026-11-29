@@ -356,6 +356,12 @@ export function PortfolioBrowser() {
     } else if (!cat) {
       setActiveCat("All Categories");
     }
+    // ?q=<text> (sent by the 404 page search) pre-fills the free-text search.
+    const q = params.get("q");
+    if (q) {
+      setQuery(q);
+      setPage(1);
+    }
   }, [searchStr]);
 
   const toggleSection = (key: string) => {

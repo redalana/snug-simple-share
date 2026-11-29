@@ -31,7 +31,7 @@ export function CompareBar() {
 
   return (
     <div
-      className={`fixed right-4 z-[80] transition-[bottom] duration-300 sm:right-6 ${
+      className={`af-compare-wrap fixed right-4 z-[80] transition-[bottom] duration-300 sm:right-6 ${
         nearFooter
           ? "bottom-[calc(env(safe-area-inset-bottom,0px)+180px)]"
           : "bottom-[calc(env(safe-area-inset-bottom,0px)+96px)]"
