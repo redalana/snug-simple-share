@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { useNavigate } from "@tanstack/react-router";
 import { toast } from "sonner";
 import { AnimatePresence, motion } from "framer-motion";
@@ -22,6 +22,7 @@ import { PhoneField } from "@/components/site/PhoneField";
 import { PRODUCTS } from "@/lib/products";
 import { onOpenQuoteModal, emitQuoteModalState, type QuoteContext } from "@/lib/quote-modal";
 import { submitLead } from "@/lib/leads.functions";
+import { geoService } from "@/lib/services/geoService";
 
 const COUNTRIES = defaultCountries.map(parseCountry).sort((a, b) => a.name.localeCompare(b.name));
 
@@ -76,7 +77,8 @@ export function QuoteModal() {
   const [name, setName] = useState("");
   const [profile, setProfile] = useState<string>("");
   const [org, setOrg] = useState("");
-  const [country, setCountry] = useState("eg");
+  const [country, setCountry] = useState("");
+  const countryPicked = useRef(false);
   const [city, setCity] = useState("");
   const [department, setDepartment] = useState("");
   const [phone, setPhone] = useState("");
@@ -109,6 +111,19 @@ export function QuoteModal() {
       setOpen(true);
     });
   }, []);
+
+  // Prefill Country from the shared IP lookup; never override a manual pick.
+  useEffect(() => {
+    if (!open) return;
+    let cancelled = false;
+    geoService.detectCountry().then(({ iso2 }) => {
+      if (cancelled || countryPicked.current || !iso2) return;
+      if (COUNTRIES.some((c) => c.iso2 === iso2)) setCountry((prev) => prev || iso2);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [open]);
 
   // Broadcast state so floating chrome hides while modal is open.
   useEffect(() => {
@@ -145,7 +160,7 @@ export function QuoteModal() {
       .slice(0, 8);
   }, [product, productPool]);
 
-  const activeCountry = COUNTRIES.find((c) => c.iso2 === country) ?? COUNTRIES[0];
+  const activeCountry = COUNTRIES.find((c) => c.iso2 === country);
 
   const emailValid = EMAIL_RE.test(email.trim());
   const phoneValid = phone.replace(/\D/g, "").length >= 7;
@@ -159,7 +174,7 @@ export function QuoteModal() {
     name.trim().length >= 2 &&
     !!profile &&
     org.trim().length >= 2 &&
-    !!country &&
+    !!activeCountry &&
     phoneValid &&
     emailValid &&
     !!interest &&
@@ -181,7 +196,7 @@ export function QuoteModal() {
           phone,
           customerProfile: profile,
           organization: org.trim(),
-          country: activeCountry?.name ?? country,
+          country: activeCountry?.name ?? "",
           city,
           department,
           interest,
@@ -378,13 +393,21 @@ export function QuoteModal() {
                           aria-label="Select country"
                         >
                           <span className="flex min-w-0 items-center gap-2">
-                            <FlagImage
-                              iso2={activeCountry.iso2}
-                              style={{ width: 22, height: 22 }}
-                            />
-                            <span className="truncate text-sm font-medium">
-                              {activeCountry.name}
-                            </span>
+                            {activeCountry ? (
+                              <>
+                                <FlagImage
+                                  iso2={activeCountry.iso2}
+                                  style={{ width: 22, height: 22 }}
+                                />
+                                <span className="truncate text-sm font-medium">
+                                  {activeCountry.name}
+                                </span>
+                              </>
+                            ) : (
+                              <span className="truncate text-sm text-muted-foreground">
+                                Select country
+                              </span>
+                            )}
                           </span>
                           <ChevronDown className="h-4 w-4 shrink-0 text-muted-foreground" />
                         </button>
@@ -410,6 +433,7 @@ export function QuoteModal() {
                               <button
                                 type="button"
                                 onClick={() => {
+                                  countryPicked.current = true;
                                   setCountry(c.iso2);
                                   setCountryOpen(false);
                                   setCountryQuery("");
@@ -586,6 +610,7 @@ export function QuoteModal() {
                   <span className={fieldLabel}>Phone / WhatsApp *</span>
                   <PhoneField
                     value={phone}
+                    country={country || undefined}
                     onChange={(v) => {
                       setPhone(v);
                       if (!touched.phone) markTouched("phone");

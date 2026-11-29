@@ -14,6 +14,7 @@ import type { CountryCode } from "libphonenumber-js";
 import { Popover, PopoverContent, PopoverTrigger, PopoverAnchor } from "@/components/ui/popover";
 import { Input } from "@/components/ui/input";
 import { cn } from "@/lib/utils";
+import { geoService } from "@/lib/services/geoService";
 
 type ParsedCountry = ReturnType<typeof parseCountry>;
 
@@ -21,35 +22,21 @@ const COUNTRIES: ParsedCountry[] = defaultCountries
   .map(parseCountry)
   .sort((a, b) => a.name.localeCompare(b.name));
 
-function detectCountry(): string {
-  try {
-    const locales = navigator.languages ?? [navigator.language];
-    for (const loc of locales) {
-      const region = loc.split("-")[1];
-      if (region) {
-        const iso = region.toLowerCase();
-        if (COUNTRIES.some((c) => c.iso2 === iso)) return iso;
-      }
-    }
-  } catch {
-    /* noop */
-  }
-  return "eg";
-}
-
 interface PhoneFieldProps {
   id?: string;
   value: string;
   onChange: (value: string) => void;
   className?: string;
   hasError?: boolean;
-  /** Starting country (ISO2). */
+  /** Starting country (ISO2) shown until detection resolves. */
   defaultCountry?: string;
-  /** true = guess from browser language; "ip" = look up via api.country.is (only the request IP is sent). */
+  /** Detect the visitor's country (shared geoService IP lookup). "ip" kept as an alias of true. */
   detect?: boolean | "ip";
+  /** Country (ISO2) chosen in the form's Country field; the dial code follows it whenever it changes. */
+  country?: string;
 }
 
-export function PhoneField({ id, value, onChange, className, hasError, defaultCountry = "eg", detect = true }: PhoneFieldProps) {
+export function PhoneField({ id, value, onChange, className, hasError, defaultCountry = "jo", detect = true, country: linkedCountry }: PhoneFieldProps) {
   const reduceMotion = useReducedMotion();
   const [open, setOpen] = useState(false);
   const [query, setQuery] = useState("");
@@ -67,40 +54,29 @@ export function PhoneField({ id, value, onChange, className, hasError, defaultCo
     onChange: (data) => onChange(data.phone),
   });
 
-  // Auto-detect visitor country on first mount (only if no value yet)
+  // Auto-detect visitor country once, unless the form links a Country field
+  // or the visitor already picked a dial code.
   useEffect(() => {
-    if (detected.current || !detect) return;
+    if (detected.current || !detect || linkedCountry !== undefined) return;
     detected.current = true;
-    if (detect === "ip") {
-      const apply = (iso: string) => {
-        if (userPicked.current || !COUNTRIES.some((c) => c.iso2 === iso)) return;
-        setCountry(iso);
-      };
-      const cached = sessionStorage.getItem("af-ip-country");
-      if (cached) return apply(cached);
-      const ctrl = new AbortController();
-      const t = setTimeout(() => ctrl.abort(), 4000);
-      // No form data is sent — a bare GET; the provider sees only the IP.
-      fetch("https://api.country.is/", { signal: ctrl.signal, credentials: "omit" })
-        .then((r) => (r.ok ? r.json() : null))
-        .then((d: { country?: string } | null) => {
-          const iso = d?.country?.toLowerCase();
-          if (!iso) return;
-          sessionStorage.setItem("af-ip-country", iso);
-          apply(iso);
-        })
-        .catch(() => {
-          /* keep default; manual selection still works */
-        })
-        .finally(() => clearTimeout(t));
-      return;
-    }
-    if (!value) {
-      const iso = detectCountry();
-      if (iso !== country.iso2) setCountry(iso);
-    }
+    let cancelled = false;
+    geoService.detectCountry().then(({ iso2 }) => {
+      if (cancelled || userPicked.current || !iso2) return;
+      if (!COUNTRIES.some((c) => c.iso2 === iso2)) return;
+      if (iso2 !== country.iso2) setCountry(iso2);
+    });
+    return () => {
+      cancelled = true;
+    };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
+
+  // Follow the form's Country field when it changes (detected or manual).
+  useEffect(() => {
+    if (!linkedCountry || !COUNTRIES.some((c) => c.iso2 === linkedCountry)) return;
+    if (linkedCountry !== country.iso2) setCountry(linkedCountry);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [linkedCountry]);
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();

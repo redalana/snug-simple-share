@@ -1023,8 +1023,7 @@ function QuoteSection({ product, whatsappQuote }: { product: Product; whatsappQu
     message: `I would like to request a quotation for the ${product.name}. Please send pricing, availability and delivery information.`,
   });
 
-  // Auto-detect the visitor's country and prefill the selector (frontend
-  // placeholder via geoService; backend IP geolocation swaps in later).
+  // Prefill Country from the shared IP lookup; a manual pick is never overwritten.
   useEffect(() => {
     let cancelled = false;
     geoService.detectCountry().then(({ iso2 }) => {
@@ -1195,6 +1194,7 @@ function QuoteSection({ product, whatsappQuote }: { product: Product; whatsappQu
               <label className={labelClass}>Phone Number</label>
               <PhoneField
                 value={form.phone}
+                country={QUOTE_COUNTRIES.find((c) => c.name === form.country)?.iso2}
                 onChange={(v) => setForm((prev) => ({ ...prev, phone: v }))}
                 className="h-14"
               />
