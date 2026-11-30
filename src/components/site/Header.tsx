@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Link, useRouterState } from "@tanstack/react-router";
 import { motion, AnimatePresence } from "framer-motion";
 import { Search, ChevronDown, Menu, X, Star, ChevronRight } from "lucide-react";
@@ -25,6 +25,7 @@ const HEADER_SOCIALS = [
 export function Header() {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
+  const menuButtonRef = useRef<HTMLButtonElement>(null);
   const [mobileSearch, setMobileSearch] = useState(false);
   const [mobileBrandsOpen, setMobileBrandsOpen] = useState(false);
   const pathname = useRouterState({ select: (s) => s.location.pathname });
@@ -33,6 +34,19 @@ export function Header() {
   const lh = useLocalizeHref();
 
   const isHome = pathname === "/";
+
+  // Keyboard users close the mobile menu with Escape; focus goes back to the
+  // menu button so they are not dropped at the top of the page.
+  useEffect(() => {
+    if (!open) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== "Escape") return;
+      setOpen(false);
+      menuButtonRef.current?.focus();
+    };
+    document.addEventListener("keydown", onKey);
+    return () => document.removeEventListener("keydown", onKey);
+  }, [open]);
 
   const isActive = (href: string) => {
     if (!href.startsWith("/")) return false;
@@ -120,7 +134,11 @@ export function Header() {
                   </button>
                 )}
                 <button
+                  ref={menuButtonRef}
+                  type="button"
                   aria-label={t.header.menu}
+                  aria-expanded={open}
+                  aria-controls="mobile-menu"
                   onClick={() => setOpen((v) => !v)}
                   className="flex h-11 w-11 items-center justify-center rounded-full border border-border"
                 >
@@ -169,7 +187,7 @@ export function Header() {
                       {item.dropdown &&
                         item.id !== "brands" &&
                         item.id !== "products" && (
-                          <div className="pointer-events-none absolute left-1/2 top-full z-10 w-56 -translate-x-1/2 pt-1 opacity-0 transition-all duration-200 group-hover:pointer-events-auto group-hover:translate-y-0 group-hover:opacity-100">
+                          <div className="pointer-events-none absolute left-1/2 top-full z-10 w-56 -translate-x-1/2 pt-1 opacity-0 transition-all duration-200 group-hover:pointer-events-auto group-hover:translate-y-0 group-hover:opacity-100 group-focus-within:pointer-events-auto group-focus-within:translate-y-0 group-focus-within:opacity-100">
                             <div className="translate-y-1 rounded-2xl border border-border/70 bg-white p-2 shadow-[0_20px_50px_-20px_rgba(0,0,0,0.25)] transition-transform duration-200 group-hover:translate-y-0">
                               {item.dropdown.map((sub) => (
                                 <a
@@ -232,6 +250,8 @@ export function Header() {
       <AnimatePresence>
         {open && (
           <motion.nav
+            id="mobile-menu"
+            aria-label={t.header.menu}
             initial={{ height: 0, opacity: 0 }}
             animate={{ height: "auto", opacity: 1 }}
             exit={{ height: 0, opacity: 0 }}

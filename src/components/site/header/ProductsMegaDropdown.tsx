@@ -91,7 +91,7 @@ export function ProductsMegaDropdown() {
               setClosed(true);
               (e.currentTarget as HTMLElement).blur();
             }}
-            className="group/cta flex items-center justify-between rounded-[calc(4*var(--desktop-px-unit))] px-3 py-2 text-[calc(13*var(--desktop-px-unit))] font-semibold text-foreground transition-colors hover:text-primary focus-visible:text-primary focus-visible:outline-none"
+            className="group/cta flex items-center justify-between rounded-[calc(4*var(--desktop-px-unit))] px-3 py-2 text-[calc(13*var(--desktop-px-unit))] font-semibold text-foreground transition-colors hover:text-primary focus-visible:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/30"
           >
             <span>{t.header.viewAllProducts}</span>
             <ArrowRight

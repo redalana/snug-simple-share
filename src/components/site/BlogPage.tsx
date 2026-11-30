@@ -215,7 +215,7 @@ function CategoryTabs({
                 {tab.label}
                 <span
                   className={`text-[calc(11*var(--desktop-px-unit))] font-bold ${
-                    isActive ? "text-primary-foreground/80" : "text-muted-foreground"
+                    isActive ? "text-primary-foreground" : "text-muted-foreground"
                   }`}
                 >
                   ({tab.count})
@@ -369,7 +369,7 @@ function HeroSlider() {
           onMouseEnter={() => setPaused(true)}
           onMouseLeave={() => setPaused(false)}
         >
-          <AnimatePresence mode="sync">
+          <AnimatePresence mode="sync" initial={false}>
             <motion.img
               key={active}
               src={slide.coverImage}
@@ -386,7 +386,7 @@ function HeroSlider() {
           <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-ink/70 via-ink/35 to-transparent" />
 
           <div className="relative z-10 flex h-full max-w-2xl flex-col justify-center px-8 py-16 sm:px-14 sm:py-20 lg:px-16 lg:py-20">
-            <AnimatePresence mode="wait">
+            <AnimatePresence mode="wait" initial={false}>
               <motion.div
                 key={active}
                 initial={{ opacity: 0, y: 14 }}
@@ -450,7 +450,7 @@ function HeroSlider() {
                 onClick={() => setActive(i)}
                 /* 24x24 hit area (WCAG 2.2 target-size) with negative margins so
                    the visible dot size and spacing stay identical. */
-                className="-mx-1 -my-2 grid h-6 place-items-center px-1 py-2"
+                className="-mx-1 -my-2 grid h-6 min-w-6 place-items-center px-1 py-2"
               >
                 <span
                   aria-hidden

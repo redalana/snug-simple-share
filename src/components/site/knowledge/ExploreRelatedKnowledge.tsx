@@ -72,7 +72,7 @@ export function ExploreRelatedKnowledge({
   return (
     <section
       ref={containerRef}
-      aria-labelledby="explore-related-knowledge"
+      aria-labelledby={sections.length > 0 ? "explore-related-knowledge" : undefined}
       className={className ?? "bg-white pt-4 pb-14 lg:pb-20"}
     >
       {sections.length > 0 ? (

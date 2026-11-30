@@ -104,13 +104,21 @@ export function Hero() {
                   {HERO_SLIDES.map((_, i) => (
                     <button
                       key={i}
+                      type="button"
                       aria-label={t.goToSlide.replace("{n}", String(i + 1))}
+                      aria-current={i === slide}
                       onClick={() => setSlide(i)}
-                      className={cn(
-                        "h-1.5 rounded-full transition-all duration-300",
-                        i === slide ? "w-8 bg-primary" : "w-3 bg-foreground/25",
-                      )}
-                    />
+                      /* 24x24 hit area (WCAG 2.2 target-size) around the visible pill. */
+                      className="-mx-1 -my-2 grid h-6 min-w-6 place-items-center px-1 py-2"
+                    >
+                      <span
+                        aria-hidden
+                        className={cn(
+                          "block h-1.5 rounded-full transition-all duration-300",
+                          i === slide ? "w-8 bg-primary" : "w-3 bg-foreground/25",
+                        )}
+                      />
+                    </button>
                   ))}
                 </div>
               )}

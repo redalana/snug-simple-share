@@ -90,7 +90,7 @@ export function BrandsMegaDropdown() {
                   setClosed(true);
                   (e.currentTarget as HTMLElement).blur();
                 }}
-                className="group/brand flex cursor-pointer items-center gap-2.5 rounded-lg px-2.5 py-1.5 outline-none transition-colors duration-150 hover:bg-accent focus-visible:bg-accent"
+                className="group/brand flex cursor-pointer items-center gap-2.5 rounded-lg px-2.5 py-1.5 outline-none transition-colors duration-150 hover:bg-accent focus-visible:bg-accent focus-visible:ring-2 focus-visible:ring-primary/30"
               >
                 <span className="flex h-4 w-4 shrink-0 items-center justify-center">
                   <RowMark item={b} />
@@ -119,7 +119,7 @@ export function BrandsMegaDropdown() {
               setClosed(true);
               (e.currentTarget as HTMLElement).blur();
             }}
-            className="group/cta flex items-center justify-between rounded-lg px-2.5 py-2 text-[calc(13*var(--desktop-px-unit))] font-semibold text-foreground transition-colors hover:text-primary focus-visible:text-primary focus-visible:outline-none"
+            className="group/cta flex items-center justify-between rounded-lg px-2.5 py-2 text-[calc(13*var(--desktop-px-unit))] font-semibold text-foreground transition-colors hover:text-primary focus-visible:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/30"
           >
             <span>{t.header.viewAllBrands}</span>
             <ArrowRight

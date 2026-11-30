@@ -109,9 +109,13 @@ export function QuoteModal() {
 
 
   const navigate = useNavigate();
+  const openerRef = useRef<HTMLElement | null>(null);
 
   useEffect(() => {
     return onOpenQuoteModal((c) => {
+      // Remember the control that opened the dialog so focus can return to it
+      // on close (the dialog has no Radix Trigger to restore focus to).
+      openerRef.current = document.activeElement instanceof HTMLElement ? document.activeElement : null;
       setCtx(c);
       setProduct(c.productName ?? "");
       setOpen(true);
@@ -271,7 +275,15 @@ export function QuoteModal() {
 
   return (
     <Dialog open={open} onOpenChange={resetOnClose}>
-      <DialogContent className="flex max-h-[94dvh] w-[calc(100vw-1rem)] max-w-[900px] flex-col overflow-hidden rounded-[16px] border border-border/60 bg-background p-0 shadow-[0_50px_120px_-30px_rgba(15,23,42,0.4)] sm:w-[calc(100vw-2rem)] sm:rounded-[20px]">
+      <DialogContent
+        onCloseAutoFocus={(e) => {
+          const opener = openerRef.current;
+          if (opener && opener.isConnected) {
+            e.preventDefault();
+            opener.focus();
+          }
+        }}
+        className="flex max-h-[94dvh] w-[calc(100vw-1rem)] max-w-[900px] flex-col overflow-hidden rounded-[16px] border border-border/60 bg-background p-0 shadow-[0_50px_120px_-30px_rgba(15,23,42,0.4)] sm:w-[calc(100vw-2rem)] sm:rounded-[20px]">
         {/* HEADER */}
         <div className="relative shrink-0 border-b border-border/60 px-5 pb-4 pt-5 sm:px-9 sm:pb-5 sm:pt-6 sm:[@media(max-height:820px)]:pb-4 sm:[@media(max-height:820px)]:pt-4">
           <div className="inline-flex items-center gap-2 rounded-full bg-primary/10 px-3 py-1.5 text-[10px] font-bold uppercase tracking-[0.22em] text-primary">

@@ -192,10 +192,20 @@ function FilterAccordion({
   );
 }
 
-function ProductCard({ product, view }: { product: Product; view: "grid" | "list" }) {
+function ProductCard({
+  product,
+  view,
+  priority = false,
+}: {
+  product: Product;
+  view: "grid" | "list";
+  priority?: boolean;
+}) {
   return (
     <motion.article
-      initial={{ opacity: 0, y: 16 }}
+      // Cards in the first rows are visible on load: render them without the
+      // fade so they show before hydration (they were the page's LCP element).
+      initial={priority ? false : { opacity: 0, y: 16 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-40px" }}
       transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
@@ -212,7 +222,7 @@ function ProductCard({ product, view }: { product: Product; view: "grid" | "list
           <img
             src={product.image}
             alt={product.name}
-            loading="lazy"
+            loading={priority ? "eager" : "lazy"}
             className="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.06]"
             decoding="async"
           />
@@ -806,8 +816,8 @@ export function PortfolioBrowser() {
                       : "flex flex-col gap-6"
                   }
                 >
-                  {pageItems.map((p) => (
-                    <ProductCard key={productSlug(p)} product={p} view={view} />
+                  {pageItems.map((p, i) => (
+                    <ProductCard key={productSlug(p)} product={p} view={view} priority={i < 3} />
                   ))}
                 </div>
 

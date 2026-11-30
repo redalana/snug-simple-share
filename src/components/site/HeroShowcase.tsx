@@ -60,7 +60,7 @@ export function HeroShowcase() {
   return (
     <div className="relative aspect-[16/11] w-full overflow-hidden rounded-[1.75rem] bg-secondary shadow-[0_40px_90px_-45px_rgba(15,23,42,0.4)] ring-1 ring-black/[0.05]">
       {/* Fade-only image stack */}
-      <AnimatePresence mode="sync">
+      <AnimatePresence mode="sync" initial={false}>
         <motion.img
           key={active}
           src={slide.image}
@@ -85,7 +85,7 @@ export function HeroShowcase() {
 
       {/* Floating glass product card */}
       <div className="absolute bottom-5 left-5 right-5 sm:bottom-6 sm:left-6 sm:right-auto sm:max-w-xs">
-        <AnimatePresence mode="wait">
+        <AnimatePresence mode="wait" initial={false}>
           <motion.div
             key={active}
             initial={{ opacity: 0, y: 10 }}
@@ -111,17 +111,24 @@ export function HeroShowcase() {
       </div>
 
       {/* Dot indicators */}
-      <div className="absolute right-5 top-5 flex gap-1.5">
+      <div className="absolute right-5 top-5 flex">
         {SLIDES.map((s, i) => (
           <button
             key={s.name}
             type="button"
             aria-label={`Show ${s.name}`}
+            aria-current={i === active}
             onClick={() => setActive(i)}
-            className={`h-1.5 rounded-full transition-all duration-300 ${
-              i === active ? "w-6 bg-primary" : "w-1.5 bg-white/80 hover:bg-white"
-            }`}
-          />
+            /* 24x24 hit area (WCAG 2.2 target-size) around the small visible pill. */
+            className="-my-2 grid h-6 min-w-6 place-items-center py-2"
+          >
+            <span
+              aria-hidden
+              className={`block h-1.5 rounded-full transition-all duration-300 ${
+                i === active ? "w-6 bg-primary" : "w-1.5 bg-white/80 hover:bg-white"
+              }`}
+            />
+          </button>
         ))}
       </div>
     </div>

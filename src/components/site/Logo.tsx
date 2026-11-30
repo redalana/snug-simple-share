@@ -28,8 +28,8 @@ export function Logo({
       <img
         src={logoAsset}
         alt="AbuFarha Medical Supplies"
-        width={1421}
-        height={814}
+        width={710}
+        height={407}
         decoding="async"
         className={
           isHeader

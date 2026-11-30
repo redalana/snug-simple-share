@@ -26,3 +26,5 @@
 - Data-module text (products, programs, map pins…) is translated by overlays in the message files keyed by the English item's id or option value, empty in en; components merge them, and submitted form values stay English — data files and lead records stay single-language. overlays.test.ts checks coverage; scripts/i18n-rendered-audit.py checks rendered pages.
 - The related-knowledge block (ExploreRelatedKnowledge) renders only in English until Knowledge Center articles are translated — otherwise /fr and /es pages list English article titles.
 - Page dictionaries may hold position-aligned lists (servicesPage, afterSalesPage) when the component owns only icons/images; overlays.test.ts checks every language has the same lengths — simpler than id-keyed overlays for inline component copy.
+- First-screen content (page heading, header image, first slide, first row of cards) never starts hidden: use `initial={false}` / `<AnimatePresence initial={false}>` — opacity-0 until hydration pushed LCP to 4–6 s.
+- Small slider dots and similar controls keep a 24×24 hit area (inner span carries the visual) — WCAG 2.2 target size.
