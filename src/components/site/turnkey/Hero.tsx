@@ -1,15 +1,20 @@
 import { motion } from "framer-motion";
 import { ArrowRight, Play, Building2, Globe, Headphones, ShieldCheck } from "lucide-react";
 import { turnkeyHero } from "./data";
+import { useLocalizeHref, useT } from "@/lib/i18n";
+
+const STAT_ICONS = [Building2, Globe, null, Headphones] as const;
 
 export function Hero() {
+  const t = useT().turnkeyPage.hero;
+  const lh = useLocalizeHref();
   return (
     <section className="bg-white">
       <div className="mx-auto grid max-w-[100rem] gap-10 px-6 pt-14 pb-14 sm:pt-20 sm:pb-16 lg:min-h-[calc(460*var(--desktop-px-unit))] lg:grid-cols-[1fr_1.25fr] lg:gap-14 lg:px-10 lg:pt-20 lg:pb-16">
         {/* LEFT */}
         <div className="flex flex-col justify-center">
           <p className="text-[calc(11*var(--desktop-px-unit))] font-bold uppercase tracking-[0.28em] text-primary">
-            Turnkey Solutions
+            {t.eyebrow}
           </p>
           <motion.h1
             initial={{ opacity: 0, y: 24 }}
@@ -17,22 +22,21 @@ export function Hero() {
             transition={{ duration: 0.7 }}
             className="mt-5 font-display text-[2.375rem] font-extrabold leading-[1.02] tracking-tight text-foreground sm:text-[calc(54*var(--desktop-px-unit))] lg:text-[calc(56*var(--desktop-px-unit))]"
           >
-            Complete Clinical
+            {t.line1}
             <br />
-            Departments.
+            {t.line2}
             <br />
-            <span className="text-primary">Ready for Life.</span>
+            <span className="text-primary">{t.line3}</span>
           </motion.h1>
           <p className="mt-6 max-w-lg text-[calc(15*var(--desktop-px-unit))] leading-[1.7] text-muted-foreground">
-            From planning and engineering to installation and training, we deliver fully integrated
-            medical departments that perform today and for years to come.
+            {t.desc}
           </p>
           <div className="mt-7 flex flex-wrap items-center gap-3">
             <a
-              href="/contact"
+              href={lh("/contact")}
               className="inline-flex min-h-[48px] items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-bold text-white shadow-[0_20px_40px_-18px_rgba(225,29,46,0.7)] transition-transform hover:-translate-y-0.5 sm:py-3.5"
             >
-              Start Your Project <ArrowRight className="h-4 w-4" />
+              {t.start} <ArrowRight className="h-4 w-4" />
             </a>
             <a
               href="#journey"
@@ -41,18 +45,13 @@ export function Hero() {
               <span className="grid h-6 w-6 place-items-center rounded-full bg-primary/10 text-primary">
                 <Play className="h-3 w-3 fill-current" />
               </span>
-              Watch the Process
+              {t.watch}
             </a>
           </div>
 
           {/* STATS */}
           <div className="mt-12 grid max-w-xl grid-cols-2 gap-x-6 gap-y-6 sm:grid-cols-4">
-            {[
-              { icon: Building2, value: "30+", label: "Major Projects" },
-              { icon: Globe, value: "10+", label: "Countries" },
-              { icon: null, value: "1999", label: "Delivering Excellence", small: "Since" },
-              { icon: Headphones, value: "24/7", label: "Support" },
-            ].map((s, i) => (
+            {t.stats.map((st, i) => ({ ...st, icon: STAT_ICONS[i] ?? null })).map((s, i) => (
               <div key={i} className="flex flex-col">
                 {s.icon ? (
                   <s.icon className="h-5 w-5 text-primary" strokeWidth={1.5} />
@@ -82,7 +81,7 @@ export function Hero() {
           >
             <img
               src={turnkeyHero}
-              alt="Clinical department"
+              alt={t.imageAlt}
               className="h-full w-full object-cover"
               loading="eager"
               fetchPriority="high"
@@ -103,16 +102,16 @@ export function Hero() {
               </div>
               <div>
                 <div className="font-display text-[calc(15*var(--desktop-px-unit))] font-bold text-foreground">
-                  Turnkey. Total Care.
+                  {t.cardTitle}
                 </div>
                 <p className="mt-1 text-[calc(12*var(--desktop-px-unit))] leading-snug text-muted-foreground">
-                  One partner for every step. One standard of excellence.
+                  {t.cardCopy}
                 </p>
                 <a
                   href="#journey"
                   className="mt-2 inline-flex items-center gap-1 text-[calc(12*var(--desktop-px-unit))] font-bold text-primary"
                 >
-                  Explore Our Process <ArrowRight className="h-3 w-3" />
+                  {t.cardLink} <ArrowRight className="h-3 w-3" />
                 </a>
               </div>
             </div>

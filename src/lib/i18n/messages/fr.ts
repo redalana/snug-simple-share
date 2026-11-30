@@ -2,6 +2,7 @@ import type { Messages } from "./en";
 import { aboutFr } from "./pages/about.fr";
 import { servicesFr } from "./pages/services.fr";
 import { afterSalesFr } from "./pages/afterSales.fr";
+import { turnkeyFr } from "./pages/turnkey.fr";
 
 export const fr: Messages = {
   common: {
@@ -812,4 +813,5 @@ export const fr: Messages = {
   aboutPage: aboutFr,
   servicesPage: servicesFr,
   afterSalesPage: afterSalesFr,
+  turnkeyPage: turnkeyFr,
 };

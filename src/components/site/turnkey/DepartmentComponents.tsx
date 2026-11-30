@@ -2,9 +2,12 @@ import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { ArrowRight, Plus, Check } from "lucide-react";
 import { COMPONENTS, HOTSPOTS, heroCath } from "./data";
+import { useT } from "@/lib/i18n";
 
 export function DepartmentComponents() {
-  const [active, setActive] = useState(COMPONENTS[0]);
+  const t = useT().turnkeyPage.inside;
+  const [activeIdx, setActiveIdx] = useState(0);
+  const active = { ...COMPONENTS[activeIdx], ...t.components[activeIdx] };
   return (
     <section className="bg-[#f7f8fa] py-0">
       <div className="mx-auto grid max-w-[100rem] gap-0 lg:grid-cols-2">
@@ -12,7 +15,7 @@ export function DepartmentComponents() {
         <div className="relative aspect-[4/3] w-full overflow-hidden bg-neutral-100 lg:aspect-auto">
           <img
             src={heroCath}
-            alt="Department anatomy"
+            alt={t.imageAlt}
             className="h-full w-full object-cover"
             loading="lazy"
             decoding="async"
@@ -22,7 +25,8 @@ export function DepartmentComponents() {
               key={i}
               style={{ top: h.top, left: h.left }}
               className="absolute -translate-x-1/2 -translate-y-1/2"
-              aria-label={`Hotspot ${i + 1}`}
+              aria-label={t.hotspot(i + 1)}
+              onClick={() => setActiveIdx(Math.min(i, COMPONENTS.length - 1))}
             >
               <span className="relative grid h-8 w-8 place-items-center rounded-full bg-primary text-white shadow-lg">
                 <Plus className="h-4 w-4" />
@@ -35,29 +39,28 @@ export function DepartmentComponents() {
         {/* RIGHT */}
         <div className="flex flex-col justify-center px-6 py-16 lg:px-14 lg:py-20">
           <p className="text-[calc(11*var(--desktop-px-unit))] font-bold uppercase tracking-[0.26em] text-primary">
-            Inside the Department
+            {t.eyebrow}
           </p>
           <h2 className="mt-4 font-display text-[calc(34*var(--desktop-px-unit))] font-extrabold leading-[1.05] sm:text-[calc(40*var(--desktop-px-unit))]">
-            Engineered for
+            {t.line1}
             <br />
-            Precision. Built for
+            {t.line2}
             <br />
-            Performance.
+            {t.line3}
           </h2>
           <p className="mt-4 max-w-md text-[calc(14*var(--desktop-px-unit))] leading-relaxed text-muted-foreground">
-            Every component is carefully selected and integrated to deliver exceptional clinical
-            outcomes.
+            {t.desc}
           </p>
 
           <div className="mt-8 grid gap-8 md:grid-cols-[1fr_1.1fr]">
             {/* Component list */}
             <ul className="divide-y divide-black/5 rounded-2xl bg-white ring-1 ring-black/5">
-              {COMPONENTS.map((c) => {
-                const on = c.id === active.id;
+              {COMPONENTS.map((c, i) => {
+                const on = i === activeIdx;
                 return (
                   <li key={c.id}>
                     <button
-                      onClick={() => setActive(c)}
+                      onClick={() => setActiveIdx(i)}
                       className={`flex w-full items-center justify-between px-4 py-3 text-left text-sm font-medium transition-colors ${
                         on ? "bg-primary/5 text-primary" : "text-foreground hover:bg-black/[0.02]"
                       }`}
@@ -68,7 +71,7 @@ export function DepartmentComponents() {
                         ) : (
                           <Plus className="h-4 w-4 text-muted-foreground" />
                         )}
-                        {c.label}
+                        {t.components[i]?.label}
                       </span>
                       {on && <ArrowRight className="h-4 w-4 text-primary" />}
                     </button>

@@ -1,31 +1,34 @@
 import { useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { Plus, Minus } from "lucide-react";
-import { FAQS, abufarhaHq } from "./data";
+import { abufarhaHq } from "./data";
+import { useT } from "@/lib/i18n";
 
 export function FAQ() {
+  const t = useT().turnkeyPage.faq;
   const [open, setOpen] = useState<number | null>(0);
   return (
     <section className="bg-white py-16 lg:py-20">
       <div className="mx-auto grid max-w-[100rem] gap-12 px-6 lg:grid-cols-[1fr_1.4fr_1fr] lg:items-start lg:gap-14 lg:px-10">
         <div>
           <p className="text-[calc(11*var(--desktop-px-unit))] font-bold uppercase tracking-[0.26em] text-primary">
-            Frequently Asked Questions
+            {t.eyebrow}
           </p>
           <h2 className="mt-4 font-display text-[calc(34*var(--desktop-px-unit))] font-extrabold leading-[1.05] sm:text-[calc(40*var(--desktop-px-unit))]">
-            Everything You Need
+            {t.line1}
             <br />
-            To Know
+            {t.line2}
           </h2>
         </div>
 
         <div className="divide-y divide-black/10">
-          {FAQS.map((f, i) => {
+          {t.items.map((f, i) => {
             const isOpen = open === i;
             return (
-              <div key={f.q}>
+              <div key={i}>
                 <button
                   onClick={() => setOpen(isOpen ? null : i)}
+                  aria-expanded={isOpen}
                   className="flex w-full items-center justify-between gap-4 py-5 text-left"
                 >
                   <span className="font-display text-[calc(15*var(--desktop-px-unit))] font-semibold text-foreground">
@@ -58,7 +61,7 @@ export function FAQ() {
         <div className="relative aspect-[4/5] overflow-hidden rounded-2xl bg-neutral-100 ring-1 ring-black/5">
           <img
             src={abufarhaHq}
-            alt="AbuFarha support engineer"
+            alt={t.imageAlt}
             className="h-full w-full object-cover"
             loading="lazy"
             decoding="async"

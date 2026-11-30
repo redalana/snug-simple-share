@@ -42,90 +42,36 @@ export {
   abufarhaHq,
 };
 
+/** Display names: turnkeyPage.departments.names (same order). */
 export const DEPARTMENTS = [
-  { id: "cath", name: "Cath Lab", icon: Heart },
-  { id: "mri", name: "MRI Center", icon: Scan },
-  { id: "ct", name: "CT Department", icon: CircuitBoard },
-  { id: "or", name: "Hybrid OR", icon: Stethoscope },
-  { id: "icu", name: "ICU", icon: Activity },
-  { id: "pet", name: "PET/CT", icon: Radiation },
-  { id: "more", name: "More", icon: MoreHorizontal },
+  { id: "cath", icon: Heart },
+  { id: "mri", icon: Scan },
+  { id: "ct", icon: CircuitBoard },
+  { id: "or", icon: Stethoscope },
+  { id: "icu", icon: Activity },
+  { id: "pet", icon: Radiation },
+  { id: "more", icon: MoreHorizontal },
 ] as const;
 
+/** Titles and copy: turnkeyPage.journey.phases (same order). */
 export const PHASES = [
-  { n: "01", title: "Planning", copy: "Needs assessment and feasibility studies.", img: project2 },
-  { n: "02", title: "Engineering", copy: "Detailed design and technical planning.", img: heroMri },
-  {
-    n: "03",
-    title: "Procurement",
-    copy: "Global sourcing with quality assurance.",
-    img: beyondCath,
-  },
-  {
-    n: "04",
-    title: "Installation",
-    copy: "Professional installation and integration.",
-    img: heroCt,
-  },
-  { n: "05", title: "Testing", copy: "Rigorous testing and safety verification.", img: heroCath },
-  {
-    n: "06",
-    title: "Training",
-    copy: "Clinical & technical training for your team.",
-    img: project3,
-  },
-  { n: "07", title: "Go Live", copy: "Commissioning and continuous support.", img: heroOr },
+  { n: "01", img: project2 },
+  { n: "02", img: heroMri },
+  { n: "03", img: beyondCath },
+  { n: "04", img: heroCt },
+  { n: "05", img: heroCath },
+  { n: "06", img: project3 },
+  { n: "07", img: heroOr },
 ];
 
+/** Text: turnkeyPage.inside.components (same order). */
 export const COMPONENTS = [
-  {
-    id: "imaging",
-    label: "Imaging System",
-    title: "Advanced Imaging System",
-    copy: "High-resolution imaging with low dose technology for precise diagnosis and intervention.",
-    features: ["Biplane / Single Plane", "High Resolution", "Low Dose", "Advanced Software"],
-    thumb: heroCath,
-  },
-  {
-    id: "table",
-    label: "Patient Table",
-    title: "Patient Table",
-    copy: "Motorized carbon-fiber table for interventional workflows.",
-    features: ["Floating Tabletop", "High Weight Capacity", "Radiolucent", "Precision Motion"],
-    thumb: heroOr,
-  },
-  {
-    id: "injector",
-    label: "Injector System",
-    title: "Contrast Injector",
-    copy: "Precision contrast injection with integrated protocols.",
-    features: ["Dual Head", "Pressure Monitoring", "Preset Protocols", "EMR Integration"],
-    thumb: heroCt,
-  },
-  {
-    id: "monitors",
-    label: "Monitors",
-    title: "Clinical Monitors",
-    copy: "Multi-parameter monitoring for continuous patient safety.",
-    features: ["Hemodynamic", "ECG & SpO2", "Central Station", "Alarm Intelligence"],
-    thumb: icuImg,
-  },
-  {
-    id: "workstation",
-    label: "Workstation",
-    title: "Reporting Workstation",
-    copy: "Post-processing workstation for review and reporting.",
-    features: ["3D Reconstruction", "Advanced Analytics", "PACS Ready", "Multi-user"],
-    thumb: heroMri,
-  },
-  {
-    id: "power",
-    label: "Power & Protection",
-    title: "Power & Radiation Protection",
-    copy: "Redundant power and radiation shielding for staff safety.",
-    features: ["UPS Protected", "Lead Shielding", "Isolated Ground", "Dosimetry"],
-    thumb: petImg,
-  },
+  { id: "imaging", thumb: heroCath },
+  { id: "table", thumb: heroOr },
+  { id: "injector", thumb: heroCt },
+  { id: "monitors", thumb: icuImg },
+  { id: "workstation", thumb: heroMri },
+  { id: "power", thumb: petImg },
 ];
 
 export const HOTSPOTS = [
@@ -137,45 +83,20 @@ export const HOTSPOTS = [
   { top: "80%", left: "68%" },
 ];
 
+/** Scope and tag text: turnkeyPage.projects.items (same order). */
 export const PROJECTS = [
-  {
-    country: "Egypt",
-    title: "National Heart Institute",
-    scope: "Cath Lab Department",
-    tag: "Cath Lab",
-    year: "2024",
-    image: project1,
-  },
-  {
-    country: "Yemen",
-    title: "Al-Thawra General Hospital",
-    scope: "MRI Center",
-    tag: "MRI",
-    year: "2023",
-    image: project2,
-  },
-  {
-    country: "Jordan",
-    title: "Al Bashir Hospital",
-    scope: "CT Department",
-    tag: "CT",
-    year: "2023",
-    image: project3,
-  },
-  {
-    country: "Iraq",
-    title: "Baghdad Teaching Hospital",
-    scope: "Hybrid OR",
-    tag: "Hybrid OR",
-    year: "2024",
-    image: heroOr,
-  },
+  { country: "Egypt", iso: "EG", title: "National Heart Institute", year: "2024", image: project1 },
+  { country: "Yemen", iso: "YE", title: "Al-Thawra General Hospital", year: "2023", image: project2 },
+  { country: "Jordan", iso: "JO", title: "Al Bashir Hospital", year: "2023", image: project3 },
+  { country: "Iraq", iso: "IQ", title: "Baghdad Teaching Hospital", year: "2024", image: heroOr },
 ];
 
 export type Region = {
+  /** English name: the key for translated labels. */
   name: string;
+  /** ISO 3166 code for the translated country name; none for Somaliland. */
+  iso?: string;
   flag: string;
-  note?: string;
   top: string;
   left: string;
   hub?: boolean;
@@ -186,8 +107,8 @@ export type Region = {
 export const REGIONS: Region[] = [
   {
     name: "Jordan",
+    iso: "JO",
     flag: "🇯🇴",
-    note: "Headquarters",
     top: "46%",
     left: "50%",
     hub: true,
@@ -196,6 +117,7 @@ export const REGIONS: Region[] = [
   },
   {
     name: "Syria",
+    iso: "SY",
     flag: "🇸🇾",
     top: "34%",
     left: "48%",
@@ -209,8 +131,8 @@ export const REGIONS: Region[] = [
   },
   {
     name: "Iraq",
+    iso: "IQ",
     flag: "🇮🇶",
-    note: "Including Erbil",
     top: "38%",
     left: "58%",
     img: project2,
@@ -223,6 +145,7 @@ export const REGIONS: Region[] = [
   },
   {
     name: "Yemen",
+    iso: "YE",
     flag: "🇾🇪",
     top: "66%",
     left: "58%",
@@ -236,6 +159,7 @@ export const REGIONS: Region[] = [
   },
   {
     name: "Egypt",
+    iso: "EG",
     flag: "🇪🇬",
     top: "56%",
     left: "42%",
@@ -244,6 +168,7 @@ export const REGIONS: Region[] = [
   },
   {
     name: "Libya",
+    iso: "LY",
     flag: "🇱🇾",
     top: "48%",
     left: "30%",
@@ -268,6 +193,7 @@ export const REGIONS: Region[] = [
   },
   {
     name: "Somalia",
+    iso: "SO",
     flag: "🇸🇴",
     top: "84%",
     left: "60%",
@@ -279,6 +205,7 @@ export const REGIONS: Region[] = [
   },
   {
     name: "Uzbekistan",
+    iso: "UZ",
     flag: "🇺🇿",
     top: "18%",
     left: "72%",
@@ -290,6 +217,7 @@ export const REGIONS: Region[] = [
   },
   {
     name: "Bangladesh",
+    iso: "BD",
     flag: "🇧🇩",
     top: "48%",
     left: "90%",
@@ -298,50 +226,13 @@ export const REGIONS: Region[] = [
   },
 ];
 
+/** Text: turnkeyPage.support.items (same order). */
 export const SUPPORT = [
-  {
-    icon: Wrench,
-    title: "Preventive Maintenance",
-    copy: "Regular maintenance to ensure optimal performance.",
-  },
-  {
-    icon: Headphones,
-    title: "24/7 Technical Support",
-    copy: "Experienced engineers available around the clock.",
-  },
-  { icon: Boxes, title: "Spare Parts Supply", copy: "Genuine parts with fast delivery worldwide." },
-  {
-    icon: GraduationCap,
-    title: "Clinical Training",
-    copy: "Ongoing training for clinical and technical teams.",
-  },
-  {
-    icon: TrendingUp,
-    title: "Upgrades & Modernization",
-    copy: "Technology upgrades to keep your systems future-ready.",
-  },
-  {
-    icon: FileCheck2,
-    title: "Service Contracts",
-    copy: "Flexible service contracts tailored to your needs.",
-  },
+  { icon: Wrench },
+  { icon: Headphones },
+  { icon: Boxes },
+  { icon: GraduationCap },
+  { icon: TrendingUp },
+  { icon: FileCheck2 },
 ];
 
-export const FAQS = [
-  {
-    q: "What is included in a turnkey solution?",
-    a: "A turnkey solution covers everything from needs assessment, engineering and procurement, to installation, commissioning, staff training and ongoing after-sales support — delivered by a single partner.",
-  },
-  {
-    q: "How long does a typical project take?",
-    a: "Timelines depend on department scope and site readiness. Most single-department projects are delivered within 3 to 9 months from contract signature to go-live.",
-  },
-  {
-    q: "Do you provide training for our staff?",
-    a: "Yes. We provide structured clinical and biomedical training programs, on-site and remote, tailored to your team.",
-  },
-  {
-    q: "What kind of after-sales support do you offer?",
-    a: "Preventive maintenance, 24/7 technical support, genuine spare parts and flexible service contracts across the equipment lifecycle.",
-  },
-];

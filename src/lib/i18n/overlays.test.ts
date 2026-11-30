@@ -98,3 +98,31 @@ describe("services and after-sales lists line up in every language", () => {
     expect(a.center.channels.length).toBe(asData.CONTACT_CHANNELS.length);
   });
 });
+
+// Turnkey keeps its text as position-aligned lists next to data.ts.
+describe("turnkey lists line up with the page data in every language", () => {
+  test("list lengths match", async () => {
+    const { en } = await import("./messages/en");
+    const d = await import("@/components/site/turnkey/data");
+    const lengths = (m: typeof en) => {
+      const t = m.turnkeyPage;
+      return [
+        t.hero.stats.length, t.departments.names.length, t.journey.phases.length,
+        t.inside.components.length, ...t.inside.components.map((c) => c.features.length),
+        t.projects.items.length, t.presence.stats.length, t.presence.features.length,
+        t.support.items.length, t.faq.items.length, t.cta.points.length,
+      ];
+    };
+    for (const m of [fr, es]) expect(lengths(m)).toEqual(lengths(en));
+    const t = en.turnkeyPage;
+    expect(t.departments.names.length).toBe(d.DEPARTMENTS.length);
+    expect(t.journey.phases.length).toBe(d.PHASES.length);
+    expect(t.inside.components.length).toBe(d.COMPONENTS.length);
+    expect(t.projects.items.length).toBe(d.PROJECTS.length);
+    expect(t.support.items.length).toBe(d.SUPPORT.length);
+    // every map equipment label has a French and Spanish name
+    const labels = new Set(d.REGIONS.flatMap((r) => r.equipment.map((e) => e.label)));
+    for (const m of [fr, es]) for (const l of labels) expect(Boolean(m.turnkeyPage.presence.equipment[l])).toBe(true);
+  });
+});
+

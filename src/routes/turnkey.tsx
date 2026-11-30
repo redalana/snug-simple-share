@@ -3,13 +3,17 @@ import { Header } from "@/components/site/Header";
 import { Footer } from "@/components/site/Footer";
 import { TurnkeyPage } from "@/components/site/TurnkeyPage";
 import { SITE_URL, OG_IMAGES, safeJsonLd } from "@/lib/seo";
-
-const TITLE = "Turnkey Healthcare Solutions | AbuFarha Medical Supplies";
-const DESC =
-  "AbuFarha delivers complete turnkey hospital projects — planning, equipment supply, installation, commissioning, clinical training and long-term support across the Middle East, Africa and Central Asia.";
+import { MESSAGES, localizePath } from "@/lib/i18n";
+import { OG_LOCALE, translatedPageLinks, translatedPageRobots } from "@/lib/i18n/seo";
 
 export const Route = createFileRoute("/turnkey")({
-  head: () => ({
+  head: ({ match }) => {
+    const locale = match.context.locale;
+    const t = MESSAGES[locale].turnkeyPage;
+    const TITLE = t.seoTitle;
+    const DESC = t.seoDescription;
+    const URL = SITE_URL + localizePath("/turnkey", locale);
+    return {
     meta: [
       { title: TITLE },
       { name: "description", content: DESC },
@@ -18,12 +22,14 @@ export const Route = createFileRoute("/turnkey")({
       { property: "og:type", content: "website" },
       { property: "og:image", content: OG_IMAGES.turnkey },
       { name: "twitter:image", content: OG_IMAGES.turnkey },
-      { property: "og:url", content: SITE_URL + "/turnkey" },
+      { property: "og:url", content: URL },
+      { property: "og:locale", content: OG_LOCALE[locale] },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: TITLE },
       { name: "twitter:description", content: DESC },
+      ...translatedPageRobots(locale),
     ],
-    links: [{ rel: "canonical", href: SITE_URL + "/turnkey" }],
+    links: translatedPageLinks("/turnkey", locale),
     scripts: [
       {
         type: "application/ld+json",
@@ -34,17 +40,18 @@ export const Route = createFileRoute("/turnkey")({
               "@type": "WebPage",
               name: TITLE,
               description: DESC,
-              url: SITE_URL + "/turnkey",
+              url: URL,
+              inLanguage: locale,
             },
             {
               "@type": "BreadcrumbList",
               itemListElement: [
-                { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL + "/" },
+                { "@type": "ListItem", position: 1, name: MESSAGES[locale].nav.home, item: SITE_URL + localizePath("/", locale) },
                 {
                   "@type": "ListItem",
                   position: 2,
-                  name: "Turnkey",
-                  item: SITE_URL + "/turnkey",
+                  name: t.breadcrumb,
+                  item: URL,
                 },
               ],
             },
@@ -69,7 +76,8 @@ export const Route = createFileRoute("/turnkey")({
         }),
       },
     ],
-  }),
+    };
+  },
   component: TurnkeyRoute,
 });
 

@@ -1,6 +1,7 @@
 import { aboutEn } from "./pages/about.en";
 import { servicesEn } from "./pages/services.en";
 import { afterSalesEn } from "./pages/afterSales.en";
+import { turnkeyEn } from "./pages/turnkey.en";
 /**
  * English interface text — the source every other language must match.
  * fr.ts and es.ts are typed as `Messages`, so a key added here fails the
@@ -649,6 +650,7 @@ export const en = {
   aboutPage: aboutEn,
   servicesPage: servicesEn,
   afterSalesPage: afterSalesEn,
+  turnkeyPage: turnkeyEn,
 };
 
 export type Messages = typeof en;

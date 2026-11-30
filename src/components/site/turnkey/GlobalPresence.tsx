@@ -13,6 +13,10 @@ import {
 } from "lucide-react";
 import { COUNTRY_PATHS as WORLD_COUNTRIES, MAP_W, MAP_H, GEO, HIGHLIGHT_NAMES } from "./worldMap";
 import { REGIONS, type Region } from "./data";
+import { countryNameIn, useLocale, useT } from "@/lib/i18n";
+
+const STAT_ICONS = [Globe, Building2, Stethoscope, Heart];
+const FEATURE_ICONS = [Globe, Handshake, ShieldCheck, Cog, Headphones];
 
 const HIGHLIGHT = HIGHLIGHT_NAMES;
 
@@ -37,12 +41,14 @@ function useCountUp(target: number, inView: boolean, dur = 1400) {
 function StatCard({
   icon: Icon,
   value,
+  plus,
   label,
   delay,
   inView,
 }: {
   icon: typeof Globe;
   value: number;
+  plus: boolean;
   label: string;
   delay: number;
   inView: boolean;
@@ -62,7 +68,7 @@ function StatCard({
       </div>
       <div className="mt-4 font-display text-[calc(32*var(--desktop-px-unit))] font-extrabold leading-none text-foreground">
         {n}
-        <span className="ml-0.5 text-primary">+</span>
+        {plus && <span className="ml-0.5 text-primary">+</span>}
       </div>
       <div className="mt-2 text-[calc(12*var(--desktop-px-unit))] font-semibold uppercase tracking-wide text-muted-foreground">
         {label}
@@ -72,6 +78,11 @@ function StatCard({
 }
 
 export function GlobalPresence() {
+  const t = useT().turnkeyPage.presence;
+  const locale = useLocale();
+  const nameOf = (r: Region) =>
+    t.countryNames[r.name] ?? (r.iso ? countryNameIn(locale, r.iso, r.name) : r.name);
+  const equipmentLabel = (label: string) => t.equipment[label] ?? label;
   const spokeNames = [
     "Syria",
     "Iraq",
@@ -99,20 +110,9 @@ export function GlobalPresence() {
     return () => io.disconnect();
   }, []);
 
-  const STATS = [
-    { icon: Globe, value: 10, label: "Countries" },
-    { icon: Building2, value: 100, label: "Projects Delivered" },
-    { icon: Stethoscope, value: 250, label: "Medical Systems" },
-    { icon: Heart, value: 50, label: "Healthcare Facilities" },
-  ];
+  const STATS = t.stats.map((s, i) => ({ ...s, icon: STAT_ICONS[i] ?? Globe }));
 
-  const FEATURES = [
-    { icon: Globe, title: "Three Regions", copy: "Africa, Middle East & Central Asia" },
-    { icon: Handshake, title: "Trusted Partner", copy: "Healthcare providers rely on us" },
-    { icon: ShieldCheck, title: "Proven Track Record", copy: "Projects delivered since 1999" },
-    { icon: Cog, title: "End-to-End Solutions", copy: "From concept to commissioning" },
-    { icon: Headphones, title: "Lifetime Support", copy: "After-sales & technical support 24/7" },
-  ];
+  const FEATURES = t.features.map((f, i) => ({ ...f, icon: FEATURE_ICONS[i] ?? Globe }));
 
   const jc = GEO.Jordan;
 
@@ -173,7 +173,7 @@ export function GlobalPresence() {
               transition={{ duration: 0.5 }}
               className="text-[calc(12*var(--desktop-px-unit))] font-bold uppercase tracking-[0.28em] text-primary"
             >
-              Global Footprint
+              {t.eyebrow}
             </motion.p>
             <motion.h2
               initial={{ opacity: 0, y: 14 }}
@@ -182,9 +182,9 @@ export function GlobalPresence() {
               transition={{ duration: 0.55, delay: 0.05 }}
               className="mt-4 font-display text-[calc(40*var(--desktop-px-unit))] font-extrabold leading-[1.02] tracking-[-0.02em] text-foreground sm:text-[calc(52*var(--desktop-px-unit))]"
             >
-              Delivering Excellence
+              {t.line1}
               <br />
-              Across Regions
+              {t.line2}
             </motion.h2>
             <motion.p
               initial={{ opacity: 0, y: 12 }}
@@ -193,9 +193,9 @@ export function GlobalPresence() {
               transition={{ duration: 0.55, delay: 0.1 }}
               className="mt-5 max-w-md text-[calc(15*var(--desktop-px-unit))] leading-relaxed text-muted-foreground"
             >
-              We deliver <span className="font-semibold text-primary">turnkey</span> medical
-              departments, advanced imaging systems and biomedical engineering solutions across
-              Africa, the Middle East and Central Asia.
+              {t.descBefore}
+              <span className="font-semibold text-primary">{t.descHighlight}</span>
+              {t.descAfter}
             </motion.p>
 
             <div className="mt-10 grid grid-cols-2 gap-4 max-w-md">
@@ -204,6 +204,7 @@ export function GlobalPresence() {
                   key={s.label}
                   icon={s.icon}
                   value={s.value}
+                  plus={s.plus}
                   label={s.label}
                   delay={0.15 + i * 0.08}
                   inView={inView}
@@ -219,7 +220,7 @@ export function GlobalPresence() {
               transition={{ duration: 0.5, delay: 0.55 }}
               className="group mt-10 inline-flex items-center gap-2 rounded-full bg-primary px-7 py-4 text-[calc(15*var(--desktop-px-unit))] font-bold text-primary-foreground shadow-[0_20px_45px_-16px_color-mix(in_oklab,var(--primary)_70%,transparent)] transition-transform hover:-translate-y-0.5"
             >
-              Explore Global Projects
+              {t.explore}
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
             </motion.a>
           </div>
@@ -237,7 +238,7 @@ export function GlobalPresence() {
             <svg
               viewBox={`0 0 ${MAP_W} ${MAP_H}`}
               className="absolute inset-0 h-full w-full"
-              aria-label="Map showing AbuFarha's operations across the Middle East, Africa and Central Asia"
+              aria-label={t.mapAria}
             >
               <defs>
                 <linearGradient id="landGrad" x1="0" y1="0" x2="0" y2="1">
@@ -401,12 +402,12 @@ export function GlobalPresence() {
                     setActive(r);
                   }}
                   onBlur={() => setHovered(null)}
-                  aria-label={r.name}
+                  aria-label={nameOf(r)}
                   className="absolute z-10 -translate-x-1/2 -translate-y-1/2 cursor-pointer"
                   style={{ left: `${(p.x / MAP_W) * 100}%`, top: `${(p.y / MAP_H) * 100}%` }}
                 >
                   <span className="pointer-events-none absolute left-1/2 top-full mt-2 -translate-x-1/2 whitespace-nowrap rounded-md bg-white/90 px-2 py-0.5 text-[calc(11*var(--desktop-px-unit))] font-bold text-foreground shadow-sm ring-1 ring-black/5 backdrop-blur-sm">
-                    {r.name}
+                    {nameOf(r)}
                   </span>
                   {/* invisible hit-area */}
                   <span className="block h-6 w-6" />
@@ -438,12 +439,12 @@ export function GlobalPresence() {
                     Abu<span className="text-primary">Farha</span>
                   </div>
                   <div className="mt-0.5 text-[calc(6.5*var(--desktop-px-unit))] font-bold uppercase tracking-[0.18em] text-muted-foreground">
-                    Medical Equipment
+                    {t.hubTagline}
                   </div>
                 </div>
               </div>
               <div className="pointer-events-none absolute left-full top-1/2 ml-3 -translate-y-1/2 whitespace-nowrap rounded-md bg-white/90 px-2 py-0.5 text-[calc(11*var(--desktop-px-unit))] font-bold text-foreground shadow-sm ring-1 ring-black/5 backdrop-blur-sm">
-                Jordan
+                {countryNameIn(locale, "JO", "Jordan")}
               </div>
             </div>
 
@@ -478,11 +479,11 @@ export function GlobalPresence() {
                   </span>
                   <div className="min-w-0">
                     <div className="font-display text-[calc(16*var(--desktop-px-unit))] font-extrabold text-foreground">
-                      {active.name}
+                      {nameOf(active)}
                     </div>
-                    {active.note && (
+                    {t.notes[active.name] && (
                       <div className="text-[calc(10.5*var(--desktop-px-unit))] font-semibold uppercase tracking-wider text-muted-foreground">
-                        {active.note}
+                        {t.notes[active.name]}
                       </div>
                     )}
                   </div>
@@ -496,7 +497,7 @@ export function GlobalPresence() {
                     >
                       <span className="flex items-center gap-2 text-muted-foreground">
                         <Stethoscope className="h-3.5 w-3.5 text-primary/70" strokeWidth={1.8} />
-                        {e.label}
+                        {equipmentLabel(e.label)}
                       </span>
                       <span className="font-bold text-foreground">{e.qty}</span>
                     </li>
@@ -506,7 +507,7 @@ export function GlobalPresence() {
                 <div className="mt-3 overflow-hidden rounded-lg">
                   <img
                     src={active.img}
-                    alt={active.name}
+                    alt={nameOf(active)}
                     className="h-24 w-full object-cover transition-transform duration-500 hover:scale-105"
                     loading="lazy"
                     decoding="async"
@@ -517,7 +518,7 @@ export function GlobalPresence() {
                   href="#projects"
                   className="mt-3 inline-flex items-center gap-1 text-[calc(12.5*var(--desktop-px-unit))] font-bold text-primary hover:text-primary/80"
                 >
-                  View Projects <ArrowRight className="h-3.5 w-3.5" />
+                  {t.viewProjects} <ArrowRight className="h-3.5 w-3.5" />
                 </a>
               </motion.div>
             </AnimatePresence>
