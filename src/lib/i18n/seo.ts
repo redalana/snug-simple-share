@@ -27,4 +27,4 @@ export const OG_LOCALE: Record<Locale, string> = { en: "en_US", fr: "fr_FR", es:
  * browser-checked. Their routes call translatedPageLinks/Robots, and the
  * sitemap lists their /fr and /es addresses. Add a path only when it is done.
  */
-export const TRANSLATED_PATHS: readonly string[] = ["/", "/contact"];
+export const TRANSLATED_PATHS: readonly string[] = ["/", "/contact", "/about"];

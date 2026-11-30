@@ -17,29 +17,30 @@ import {
   HERO_MEDIA_IMG,
   HeroBackdrop,
 } from "../hero/heroShell";
+import { useT } from "@/lib/i18n";
 import { HERO_KPIS, heroImg, engImg } from "./data";
 
 export function Hero() {
+  const t = useT().aboutPage.hero;
   return (
     <section className={HERO_SECTION}>
       <HeroBackdrop src={heroImg} priority />
       <div className={`${HERO_GRID} ${HERO_COLS}`}>
         <div className={HERO_COPY_COL}>
           <Eyebrow tone="light" index="01">
-            About Us
+            {t.eyebrow}
           </Eyebrow>
           <h1 className={HERO_TITLE}>
-            <span className="inline-block">Engineering Healthcare</span>
+            <span className="inline-block">{t.title1}</span>
             <br />
-            <span className="inline-block">Since 1999.</span>
+            <span className="inline-block">{t.title2}</span>
             <br />
             <span className="inline-block text-primary">
-              Trusted Across Africa &amp; The Middle East.
+              {t.title3}
             </span>
           </h1>
           <p className={HERO_LEAD}>
-            Supplying, installing, commissioning and supporting hospital medical equipment across
-            Africa and the Middle East since 1999.
+            {t.lead}
           </p>
 
           <div className={HERO_CTA_ROW}>
@@ -47,21 +48,24 @@ export function Hero() {
               to="/contact"
               className={HERO_BTN_PRIMARY}
             >
-              Talk to an Engineer
+              {t.ctaEngineer}
             </Link>
             <Link
               to="/contact"
               className={HERO_BTN_GHOST}
             >
-              Request Consultation
+              {t.ctaConsult}
             </Link>
           </div>
 
           {/* KPI cards */}
           <div className={HERO_CARD_GRID}>
-            {HERO_KPIS.map(({ icon: Icon, value, label }) => (
+            {HERO_KPIS.map(({ icon: Icon, value: enValue, label: enLabel }, i) => {
+              const value = t.kpis[i]?.value ?? enValue;
+              const label = t.kpis[i]?.label ?? enLabel;
+              return (
               <div
-                key={label}
+                key={enLabel}
                 className={HERO_CARD}
               >
                 <Icon className="h-6 w-6 shrink-0 text-primary" strokeWidth={1.6} />
@@ -72,7 +76,8 @@ export function Hero() {
                   {label}
                 </div>
               </div>
-            ))}
+            );
+            })}
           </div>
         </div>
 
@@ -81,7 +86,7 @@ export function Hero() {
           <div className={HERO_MEDIA_FRAME}>
             <img
               src={engImg}
-              alt="Engineer working on a Cath Lab system"
+              alt={t.imgAlt}
               className={HERO_MEDIA_IMG}
               width={900}
               height={563}

@@ -2,10 +2,12 @@ import { useState } from "react";
 import { ChevronDown } from "lucide-react";
 import { Eyebrow } from "../Eyebrow";
 import { Reveal } from "./Reveal";
+import { useT } from "@/lib/i18n";
 import { EXPERTISE, warehouseImg } from "./data";
 
 export function Expertise() {
   const [open, setOpen] = useState<number>(0);
+  const t = useT().aboutPage.expertise;
   return (
     <section className="bg-white py-16 lg:py-20">
       <div className="mx-auto max-w-[100rem] px-6 lg:px-10">
@@ -15,17 +17,17 @@ export function Expertise() {
               <div className="relative overflow-hidden rounded-3xl shadow-[0_30px_70px_-30px_rgba(0,0,0,0.45)]">
                 <img
                   src={warehouseImg}
-                  alt="AbuFarha engineering team"
+                  alt={t.imgAlt}
                   className="h-full w-full min-h-[calc(520*var(--desktop-px-unit))] object-cover"
                   loading="lazy"
                   decoding="async"
                 />
                 <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-ink/90 via-ink/40 to-transparent p-7 text-white">
                   <div className="text-[calc(11*var(--desktop-px-unit))] font-bold uppercase tracking-[0.22em] text-white/70">
-                    Engineering Excellence
+                    {t.badge}
                   </div>
                   <div className="mt-2 font-display text-2xl font-extrabold">
-                    Deep expertise across every modality.
+                    {t.imgTitle}
                   </div>
                 </div>
               </div>
@@ -33,21 +35,21 @@ export function Expertise() {
           </Reveal>
           <div>
             <Reveal>
-              <Eyebrow index="05">Our Expertise</Eyebrow>
+              <Eyebrow index="05">{t.eyebrow}</Eyebrow>
               <h2 className="mt-4 font-display text-[2rem] font-extrabold leading-[1.1] tracking-[-0.02em] text-ink sm:text-[2.55rem]">
-                Deep engineering across the full equipment lifecycle.
+                {t.title}
               </h2>
               <p className="mt-4 max-w-xl text-[calc(15*var(--desktop-px-unit))] leading-relaxed text-muted-foreground">
-                Nine disciplines, one integrated team — from first clinical consultation to lifetime
-                technical support.
+                {t.lead}
               </p>
             </Reveal>
             <div className="mt-8 overflow-hidden rounded-2xl border border-border bg-white shadow-(--shadow-panel)">
-              {EXPERTISE.map((e, i) => {
+              {EXPERTISE.map((en, i) => {
+                const e = { ...en, ...t.items[i] };
                 const isOpen = open === i;
                 return (
                   <div
-                    key={e.title}
+                    key={en.title}
                     className={`border-b border-border last:border-b-0 transition-colors ${isOpen ? "bg-secondary/40" : ""}`}
                   >
                     <button

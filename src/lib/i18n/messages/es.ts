@@ -1,4 +1,5 @@
 import type { Messages } from "./en";
+import { aboutEs } from "./pages/about.es";
 
 export const es: Messages = {
   common: {
@@ -806,4 +807,5 @@ export const es: Messages = {
       newsletter: { title: "Suscripción confirmada", body: "Recibirá los análisis clínicos y las novedades de productos de AbuFarha.", eta: "Próxima edición — mensual" },
     },
   },
+  aboutPage: aboutEs,
 };

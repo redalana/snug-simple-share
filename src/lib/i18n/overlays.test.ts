@@ -39,3 +39,30 @@ describe("content overlays cover every English item", () => {
     }
   });
 });
+
+describe("about page overlays cover every English item", async () => {
+  const d = await import("@/components/site/about/data");
+  test("lists in data.ts", () => {
+    for (const m of [fr, es]) {
+      const a = m.aboutPage;
+      d.HERO_KPIS.forEach((_, i) => expect(a.hero.kpis[i] !== undefined).toBe(true));
+      for (const j of d.JOURNEY) expect(a.journey.items[j.year] !== undefined).toBe(true);
+      for (const b of d.BENTO) expect(a.bento.items[b.key] !== undefined).toBe(true);
+      for (const s of d.STEPS) expect(a.steps.items[s.n] !== undefined).toBe(true);
+      d.EXPERTISE.forEach((_, i) => expect(a.expertise.items[i] !== undefined).toBe(true));
+      d.MAP_STATS.forEach((_, i) => expect(a.where.stats[i] !== undefined).toBe(true));
+      d.INDUSTRIES.forEach((_, i) => expect(a.industries.items[i] !== undefined).toBe(true));
+      d.WHY.forEach((_, i) => expect(a.why.items[i] !== undefined).toBe(true));
+      d.CERTS.forEach((_, i) => expect(a.certs.items[i] !== undefined).toBe(true));
+      d.METRICS.forEach((_, i) => expect(a.numbers.items[i] !== undefined).toBe(true));
+      d.TRUST.forEach((_, i) => expect(a.cta.trust[i] !== undefined).toBe(true));
+    }
+  });
+  test("leadership team", () => {
+    const ids = ["walid", "khalid-s", "anwar", "issam", "yazan", "naser", "mohammad", "khalid-n", "omar", "ibrahim"];
+    for (const m of [fr, es]) {
+      for (const id of ids) expect(m.aboutPage.leadership.leaders[id]?.focus.length).toBe(3);
+      for (const i of [0, 1, 2, 3]) expect(m.aboutPage.leadership.highlights[i] !== undefined).toBe(true);
+    }
+  });
+});

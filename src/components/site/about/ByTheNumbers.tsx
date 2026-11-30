@@ -1,6 +1,7 @@
 import { useCountUp } from "@/hooks/use-count-up";
 import { Eyebrow } from "../Eyebrow";
 import { Reveal } from "./Reveal";
+import { useT } from "@/lib/i18n";
 import { METRICS, type Metric } from "./data";
 
 function MetricCard({ m, i }: { m: Metric; i: number }) {
@@ -33,6 +34,7 @@ function MetricCard({ m, i }: { m: Metric; i: number }) {
 }
 
 export function ByTheNumbers() {
+  const t = useT().aboutPage.numbers;
   return (
     <section className="relative overflow-hidden bg-ink py-16 text-white lg:py-20">
       <div
@@ -50,20 +52,20 @@ export function ByTheNumbers() {
           <div className="text-center">
             <div className="flex justify-center">
               <Eyebrow align="center" tone="light" index="12">
-                By the Numbers
+                {t.eyebrow}
               </Eyebrow>
             </div>
             <h2 className="mx-auto mt-4 max-w-2xl font-display text-[2rem] font-extrabold leading-[1.1] tracking-[-0.02em] sm:text-[2.55rem]">
-              Engineering by the numbers.
+              {t.title}
             </h2>
             <p className="mx-auto mt-4 max-w-2xl text-[calc(15*var(--desktop-px-unit))] text-white/70">
-              Measurable proof of the engineering discipline behind every AbuFarha installation.
+              {t.lead}
             </p>
           </div>
         </Reveal>
         <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {METRICS.map((m, i) => (
-            <MetricCard key={m.label} m={m} i={i} />
+            <MetricCard key={m.label} m={{ ...m, ...t.items[i] }} i={i} />
           ))}
         </div>
       </div>

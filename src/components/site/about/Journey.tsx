@@ -1,8 +1,10 @@
 import { Eyebrow } from "../Eyebrow";
 import { Reveal } from "./Reveal";
+import { useT } from "@/lib/i18n";
 import { JOURNEY } from "./data";
 
 export function Journey() {
+  const t = useT().aboutPage.journey;
   return (
     <section className="bg-white py-16 lg:py-20">
       <div className="mx-auto max-w-[100rem] px-6 lg:px-10">
@@ -10,15 +12,14 @@ export function Journey() {
           <div className="text-center">
             <div className="flex justify-center">
               <Eyebrow align="center" index="02">
-                Our Journey
+                {t.eyebrow}
               </Eyebrow>
             </div>
             <h2 className="mx-auto mt-4 max-w-2xl font-display text-[2rem] font-extrabold leading-[1.1] tracking-[-0.02em] text-ink sm:text-[2.55rem]">
-              25 years of engineering healthcare progress.
+              {t.title}
             </h2>
             <p className="mx-auto mt-4 max-w-2xl text-[calc(15*var(--desktop-px-unit))] leading-relaxed text-muted-foreground">
-              From a single engineering office to a regional medical-technology partner trusted by
-              leading hospitals across two continents.
+              {t.lead}
             </p>
           </div>
         </Reveal>
@@ -31,8 +32,11 @@ export function Journey() {
           </div>
 
           <div className="grid gap-14 lg:grid-cols-6 lg:gap-6">
-            {JOURNEY.map((j, i) => (
-              <Reveal key={j.year} delay={i * 0.06}>
+            {JOURNEY.map((en, i) => {
+              const o = t.items[en.year];
+              const j = { ...en, year: o?.year ?? en.year, title: o?.title ?? en.title, desc: o?.desc ?? en.desc };
+              return (
+              <Reveal key={en.year} delay={i * 0.06}>
                 <div className="group flex flex-col items-center text-center">
                   <div className="relative">
                     <div className="h-52 w-52 overflow-hidden rounded-full border-4 border-white shadow-[0_28px_60px_-20px_rgba(0,0,0,0.4)] ring-1 ring-border transition-all duration-500 group-hover:-translate-y-2 group-hover:shadow-[0_36px_70px_-20px_rgba(0,0,0,0.55)] group-hover:ring-primary/60">
@@ -57,7 +61,8 @@ export function Journey() {
                   </p>
                 </div>
               </Reveal>
-            ))}
+            );
+            })}
           </div>
         </div>
       </div>

@@ -1,8 +1,10 @@
 import { Eyebrow } from "../Eyebrow";
 import { Reveal } from "./Reveal";
+import { useT } from "@/lib/i18n";
 import { STEPS } from "./data";
 
 export function HowWeWork() {
+  const t = useT().aboutPage.steps;
   return (
     <section className="relative overflow-hidden bg-ink py-16 text-white lg:py-20">
       <div
@@ -18,11 +20,11 @@ export function HowWeWork() {
           <div className="text-center">
             <div className="flex justify-center">
               <Eyebrow align="center" tone="light" index="04">
-                How We Work
+                {t.eyebrow}
               </Eyebrow>
             </div>
             <h2 className="mx-auto mt-4 max-w-2xl font-display text-[2rem] font-extrabold leading-[1.1] tracking-[-0.02em] sm:text-[2.55rem]">
-              A seven-step engineering process.
+              {t.title}
             </h2>
           </div>
         </Reveal>
@@ -33,7 +35,9 @@ export function HowWeWork() {
             <div className="absolute inset-0 h-[calc(2*var(--desktop-px-unit))] bg-primary/40 blur-md" />
           </div>
           <ol className="grid gap-10 lg:grid-cols-7 lg:gap-3">
-            {STEPS.map((s, i) => (
+            {STEPS.map((en, i) => {
+              const s = { ...en, ...t.items[en.n] };
+              return (
               <li key={s.n} className="min-w-0">
                 <Reveal delay={i * 0.05}>
                   <div className="group flex flex-col items-center text-center">
@@ -53,7 +57,8 @@ export function HowWeWork() {
                   </div>
                 </Reveal>
               </li>
-            ))}
+            );
+            })}
           </ol>
         </div>
       </div>

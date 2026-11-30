@@ -1,3 +1,4 @@
+import { aboutEn } from "./pages/about.en";
 /**
  * English interface text — the source every other language must match.
  * fr.ts and es.ts are typed as `Messages`, so a key added here fails the
@@ -643,6 +644,7 @@ export const en = {
       newsletter: { title: "You're subscribed", body: "You'll receive AbuFarha clinical insights and product updates.", eta: "Next edition — monthly" },
     },
   },
+  aboutPage: aboutEn,
 };
 
 export type Messages = typeof en;

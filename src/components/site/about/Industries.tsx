@@ -1,9 +1,12 @@
 import { Building } from "lucide-react";
 import { Eyebrow } from "../Eyebrow";
 import { Reveal } from "./Reveal";
+import { useT } from "@/lib/i18n";
 import { INDUSTRIES, cathlab } from "./data";
 
 export function Industries() {
+  const t = useT().aboutPage.industries;
+  const items = INDUSTRIES.map((x, i) => ({ ...x, ...t.items[i] }));
   return (
     <section className="bg-secondary/50 py-16 lg:py-20">
       <div className="mx-auto max-w-[100rem] px-6 lg:px-10">
@@ -11,11 +14,11 @@ export function Industries() {
           <div className="text-center">
             <div className="flex justify-center">
               <Eyebrow align="center" index="07">
-                Healthcare Facilities We Support
+                {t.eyebrow}
               </Eyebrow>
             </div>
             <h2 className="mx-auto mt-4 max-w-2xl font-display text-[2rem] font-extrabold leading-[1.1] tracking-[-0.02em] text-ink sm:text-[2.55rem]">
-              Purpose-built for every clinical environment.
+              {t.title}
             </h2>
           </div>
         </Reveal>
@@ -36,16 +39,16 @@ export function Industries() {
                   <Building className="h-6 w-6" />
                 </div>
                 <h3 className="mt-6 font-display text-[1.75rem] font-extrabold leading-tight">
-                  {INDUSTRIES[0].title}
+                  {items[0].title}
                 </h3>
                 <p className="mt-3 max-w-md text-[calc(14.5*var(--desktop-px-unit))] leading-relaxed text-white/85">
-                  {INDUSTRIES[0].desc}
+                  {items[0].desc}
                 </p>
               </div>
             </div>
           </Reveal>
-          {INDUSTRIES.slice(1).map((i, idx) => (
-            <Reveal key={i.title} delay={idx * 0.04}>
+          {items.slice(1).map((i, idx) => (
+            <Reveal key={INDUSTRIES[idx + 1].title} delay={idx * 0.04}>
               <div className="group flex h-full flex-col rounded-2xl border border-border bg-white p-6 transition-all duration-300 hover:-translate-y-1 hover:border-primary/60 hover:shadow-[0_24px_50px_-24px_rgba(15,23,42,0.25)]">
                 <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-primary/10 text-primary transition group-hover:bg-primary group-hover:text-primary-foreground">
                   <i.icon className="h-5 w-5" />

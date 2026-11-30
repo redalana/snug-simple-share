@@ -2,9 +2,11 @@ import { Link } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
 import { Eyebrow } from "../Eyebrow";
 import { Reveal } from "./Reveal";
+import { useT } from "@/lib/i18n";
 import { PARTNERS } from "./data";
 
 export function Partners() {
+  const t = useT().aboutPage.partners;
   return (
     <section className="bg-white py-16 lg:py-20">
       <div className="mx-auto max-w-[100rem] px-6 lg:px-10">
@@ -12,11 +14,11 @@ export function Partners() {
           <div className="text-center">
             <div className="flex justify-center">
               <Eyebrow align="center" index="08">
-                Trusted Global Partners
+                {t.eyebrow}
               </Eyebrow>
             </div>
             <h2 className="mx-auto mt-4 max-w-2xl font-display text-[2rem] font-extrabold leading-[1.1] tracking-[-0.02em] text-ink sm:text-[2.55rem]">
-              Authorized partnerships with the world's leading OEMs.
+              {t.title}
             </h2>
           </div>
         </Reveal>
@@ -47,7 +49,7 @@ export function Partners() {
             to="/brands"
             className="inline-flex items-center gap-2 rounded-full border border-primary/50 px-7 py-3 text-sm font-semibold text-primary transition hover:-translate-y-0.5 hover:bg-primary hover:text-primary-foreground"
           >
-            View All Brands <ArrowRight className="h-4 w-4" />
+            {t.viewAll} <ArrowRight className="h-4 w-4" />
           </Link>
         </div>
       </div>

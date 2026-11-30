@@ -4,6 +4,7 @@ import { Award, Wrench, Handshake, Globe2, User } from "lucide-react";
 import { Eyebrow } from "../Eyebrow";
 import { Reveal, EASE } from "./Reveal";
 import { STATS } from "@/config/companyFacts";
+import { useT } from "@/lib/i18n";
 import cathlabImg from "@/assets/leadership-cathlab.jpg";
 import envMri from "@/assets/env-mri-suite.jpg";
 import envWarehouse from "@/assets/env-warehouse.jpg";
@@ -323,6 +324,7 @@ function CinematicBackdrop({ env, nextEnv, alt }: { env: string; nextEnv: string
 }
 
 function HeroPortrait({ leader }: { leader: Leader }) {
+  const lt = useT().aboutPage.leadership;
   return (
     <div className="relative h-full w-full overflow-hidden bg-gradient-to-b from-white/[0.04] to-black/20">
       <AnimatePresence mode="wait">
@@ -347,7 +349,7 @@ function HeroPortrait({ leader }: { leader: Leader }) {
             <div className="grid h-full w-full place-items-center bg-gradient-to-b from-[#1f242c] to-[#0f1318] p-10">
               <div
                 className="grid aspect-square w-[62%] max-w-[220px] place-items-center rounded-full bg-gradient-to-b from-[#242a33] to-[#141820] shadow-[0_20px_50px_-20px_rgba(0,0,0,0.75),inset_0_1px_0_rgba(255,255,255,0.04)] ring-1 ring-primary/30"
-                aria-label={`${leader.name} — portrait pending`}
+                aria-label={lt.portraitPending(leader.name)}
               >
                 <User className="h-1/2 w-1/2 text-white/40" strokeWidth={1.1} />
               </div>
@@ -460,6 +462,7 @@ function ExecutiveConsole({
   activeIndex: number;
   total: number;
 }) {
+  const lt = useT().aboutPage.leadership;
   return (
     <div
       className="relative overflow-hidden rounded-[calc(20*var(--desktop-px-unit))] text-white shadow-[0_40px_100px_-30px_rgba(0,0,0,0.7)]"
@@ -505,13 +508,13 @@ function ExecutiveConsole({
               type="button"
               onClick={onToggle}
               className="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-white/5 px-2.5 py-1 font-mono text-[10px] font-semibold uppercase tracking-[0.18em] text-white/70 transition hover:bg-white/10 hover:text-white"
-              aria-label={paused ? "Resume rotation" : "Pause rotation"}
+              aria-label={paused ? lt.resume : lt.pause}
             >
               <span
                 aria-hidden="true"
                 className={`inline-block h-1.5 w-1.5 rounded-full ${paused ? "bg-white/40" : "bg-primary animate-pulse"}`}
               />
-              <span>{paused ? "Paused" : "Auto"}</span>
+              <span>{paused ? lt.paused : lt.auto}</span>
             </button>
             <div className="shrink-0 whitespace-nowrap font-mono text-[10px] font-semibold tabular-nums text-white/55">
               <span>{String(activeIndex + 1).padStart(2, "0")}</span>
@@ -550,9 +553,9 @@ function ExecutiveConsole({
                 <div className="leadership-stats-shell mt-6">
                   <div className="leadership-stats-grid grid gap-1.5">
                     {[
-                      { v: `${STATS.yearsExperience.value()}+`, l: "Years" },
-                      { v: `${STATS.countries.value}${STATS.countries.suffix}`, l: "Countries" },
-                      { v: `${STATS.projects.value}${STATS.projects.suffix}`, l: "Projects" },
+                      { v: `${STATS.yearsExperience.value()}+`, l: lt.years },
+                      { v: `${STATS.countries.value}${STATS.countries.suffix}`, l: lt.countries },
+                      { v: `${STATS.projects.value}${STATS.projects.suffix}`, l: lt.projects },
                     ].map((s) => (
                       <div
                         key={s.l}
@@ -575,7 +578,7 @@ function ExecutiveConsole({
                 {/* Areas of expertise */}
                 <div className="mt-6">
                   <div className="text-[10px] font-semibold uppercase tracking-[0.22em] text-white/45">
-                    Areas of Expertise
+                    {lt.expertise}
                   </div>
                   <div className="mt-2.5 flex flex-wrap gap-1.5">
                     {leader.focus.map((f) => (
@@ -600,10 +603,13 @@ function ExecutiveConsole({
 /* ---------------- Section ---------------- */
 
 export function Leadership() {
+  const t = useT().aboutPage.leadership;
+  const leaders = LEADERS.map((l) => ({ ...l, ...t.leaders[l.id] }));
+  const highlights = HIGHLIGHTS.map((h, i) => ({ ...h, ...t.highlights[i] }));
   const [activeIndex, setActiveIndex] = useState(0);
   const [paused, setPaused] = useState(false);
   const resumeTimer = useRef<number | null>(null);
-  const active = LEADERS[activeIndex];
+  const active = leaders[activeIndex];
 
   useEffect(() => {
     if (paused) return;
@@ -613,7 +619,7 @@ export function Leadership() {
     )
       return;
     const id = window.setInterval(() => {
-      setActiveIndex((i) => (i + 1) % LEADERS.length);
+      setActiveIndex((i) => (i + 1) % leaders.length);
     }, AUTO_MS);
     return () => window.clearInterval(id);
   }, [paused]);
@@ -692,16 +698,14 @@ export function Leadership() {
 
       <div className="mx-auto max-w-[100rem] px-6 lg:px-10">
         <Reveal>
-          <Eyebrow index="09">Meet the People Behind AbuFarha Medical</Eyebrow>
+          <Eyebrow index="09">{t.eyebrow}</Eyebrow>
           <div className="mt-4 grid gap-6 lg:grid-cols-[1fr_auto] lg:items-end">
             <h2 className="font-display text-[2rem] font-extrabold leading-[1.05] tracking-[-0.02em] text-ink sm:text-[2.55rem]">
-              Leadership that drives
-              <br className="hidden sm:block" /> healthcare innovation.
+              {t.title1}
+              <br className="hidden sm:block" /> {t.title2}
             </h2>
             <p className="max-w-xl text-[calc(15*var(--desktop-px-unit))] leading-relaxed text-muted-foreground">
-              Behind every successful healthcare project is an experienced team dedicated to
-              engineering excellence, medical technology and long-term customer partnerships across
-              Africa and the Middle East.
+              {t.lead}
             </p>
           </div>
         </Reveal>
@@ -711,7 +715,7 @@ export function Leadership() {
           <Reveal className="xl:sticky xl:top-28 xl:self-start">
             <div className="rounded-3xl bg-secondary/40 p-3 ring-1 ring-border">
               <div className="max-h-[calc(680*var(--desktop-px-unit))] space-y-1 overflow-y-auto pr-1">
-                {LEADERS.map((l, i) => (
+                {leaders.map((l, i) => (
                   <LeaderRow
                     key={l.id}
                     leader={l}
@@ -728,8 +732,8 @@ export function Leadership() {
               <div className="col-start-1 row-start-1 self-stretch [&>*]:h-full">
                 <CinematicBackdrop
                   env={active.env}
-                  nextEnv={LEADERS[(activeIndex + 1) % LEADERS.length].env}
-                  alt={`Environment reflecting ${active.role}`}
+                  nextEnv={leaders[(activeIndex + 1) % leaders.length].env}
+                  alt={t.envAlt(active.role)}
                 />
               </div>
 
@@ -751,7 +755,7 @@ export function Leadership() {
                     paused={paused}
                     onToggle={togglePause}
                     activeIndex={activeIndex}
-                    total={LEADERS.length}
+                    total={leaders.length}
                   />
                 </div>
               </div>
@@ -767,12 +771,12 @@ export function Leadership() {
               paused={paused}
               onToggle={togglePause}
               activeIndex={activeIndex}
-              total={LEADERS.length}
+              total={leaders.length}
             />
           </div>
 
           <div className="mt-6 grid grid-cols-2 gap-2">
-            {LEADERS.map((l, i) => (
+            {leaders.map((l, i) => (
               <LeaderRow
                 key={l.id}
                 leader={l}
@@ -790,11 +794,11 @@ export function Leadership() {
             paused={paused}
             onToggle={togglePause}
             activeIndex={activeIndex}
-            total={LEADERS.length}
+            total={leaders.length}
           />
           <div className="mt-6 -mx-6 overflow-x-auto pb-2">
             <div className="flex gap-3 px-6 snap-x snap-mandatory">
-              {LEADERS.map((l, i) => {
+              {leaders.map((l, i) => {
                 const isActive = i === activeIndex;
                 return (
                   <button
@@ -825,8 +829,8 @@ export function Leadership() {
 
         {/* Highlights */}
         <div className="mt-14 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {HIGHLIGHTS.map((h, i) => (
-            <Reveal key={h.title} delay={i * 0.05}>
+          {highlights.map((h, i) => (
+            <Reveal key={HIGHLIGHTS[i].title} delay={i * 0.05}>
               <div className="group h-full rounded-2xl border border-border bg-white p-5 transition-all hover:-translate-y-0.5 hover:border-primary/50 hover:shadow-[0_20px_36px_-20px_rgba(15,23,42,0.25)]">
                 <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-primary/10 text-primary transition group-hover:bg-primary group-hover:text-primary-foreground">
                   <h.icon className="h-5 w-5" />

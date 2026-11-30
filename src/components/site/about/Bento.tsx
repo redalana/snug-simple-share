@@ -1,9 +1,11 @@
 import { Sparkles } from "lucide-react";
 import { Eyebrow } from "../Eyebrow";
 import { Reveal } from "./Reveal";
+import { useT } from "@/lib/i18n";
 import { BENTO } from "./data";
 
 export function Bento() {
+  const t = useT().aboutPage.bento;
   return (
     <section className="bg-secondary/50 py-16 lg:py-20">
       <div className="mx-auto max-w-[100rem] px-6 lg:px-10">
@@ -11,17 +13,19 @@ export function Bento() {
           <div className="text-center">
             <div className="flex justify-center">
               <Eyebrow align="center" index="03">
-                What Makes AbuFarha Different
+                {t.eyebrow}
               </Eyebrow>
             </div>
             <h2 className="mx-auto mt-4 max-w-2xl font-display text-[2rem] font-extrabold leading-[1.1] tracking-[-0.02em] text-ink sm:text-[2.55rem]">
-              An engineering company inside a medical distributor.
+              {t.title}
             </h2>
           </div>
         </Reveal>
 
         <div className="mt-14 grid gap-4 lg:grid-cols-4 lg:grid-rows-2">
-          {BENTO.map((b, i) => (
+          {BENTO.map((en, i) => {
+            const b = { ...en, ...t.items[en.key] };
+            return (
             <Reveal key={b.key} delay={i * 0.06} className={b.span}>
               <article
                 className={`group relative h-full overflow-hidden rounded-3xl bg-ink text-white shadow-[0_24px_60px_-30px_rgba(0,0,0,0.5)] transition-all duration-500 hover:-translate-y-1 hover:shadow-[0_40px_80px_-30px_var(--primary)]`}
@@ -41,7 +45,7 @@ export function Bento() {
                 <div className="relative flex h-full flex-col justify-end p-7 lg:p-8">
                   {b.featured && (
                     <div className="mb-3 inline-flex w-fit items-center gap-1.5 rounded-full border border-primary/50 bg-primary/15 px-3 py-1 text-[calc(10*var(--desktop-px-unit))] font-bold uppercase tracking-wider text-white backdrop-blur">
-                      <Sparkles className="h-3 w-3" /> Our Core
+                      <Sparkles className="h-3 w-3" /> {t.core}
                     </div>
                   )}
                   <h3
@@ -57,7 +61,8 @@ export function Bento() {
                 </div>
               </article>
             </Reveal>
-          ))}
+          );
+          })}
         </div>
       </div>
     </section>
