@@ -2,9 +2,11 @@ import { motion } from "framer-motion";
 import { Link } from "@tanstack/react-router";
 import { openQuoteModal } from "@/lib/quote-modal";
 import { PhoneCall, ArrowRight, ShieldCheck, FileText } from "lucide-react";
+import { useT } from "@/lib/i18n";
 import corporateProfile from "@/assets/corporate-profile-v13.pdf.asset.json";
 
 export function FinalCTA() {
+  const t = useT().home.cta;
   return (
     <section
       id="cta"
@@ -44,11 +46,10 @@ export function FinalCTA() {
       >
         <div>
           <h2 className="font-display text-3xl font-extrabold tracking-tight sm:text-4xl lg:text-[2.25rem] lg:leading-[1.08]">
-            Let&apos;s Build Better Healthcare Together
+            {t.title}
           </h2>
           <p className="mt-4 max-w-xl text-base leading-relaxed text-white/85">
-            Talk to our experts about equipping your next department or complete medical technology
-            project.
+            {t.body}
           </p>
         </div>
         <div className="flex flex-wrap justify-center gap-3">
@@ -57,25 +58,25 @@ export function FinalCTA() {
             onClick={() => openQuoteModal({ source: "final-cta" })}
             className="group inline-flex items-center gap-2 rounded-full bg-white px-6 py-3.5 text-sm font-bold text-primary shadow-[0_18px_40px_-16px_rgba(0,0,0,0.5)] transition-all hover:-translate-y-0.5 hover:shadow-[0_22px_50px_-16px_rgba(0,0,0,0.6)]"
           >
-            Request a Quote
+            {t.quote}
             <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
           </button>
           <Link
             to="/contact"
             className="inline-flex items-center gap-2 rounded-full border border-white/40 px-6 py-3.5 text-sm font-bold text-white transition-all hover:-translate-y-0.5 hover:bg-white/10"
           >
-            <PhoneCall className="h-4 w-4" /> Talk to an Expert
+            <PhoneCall className="h-4 w-4" /> {t.expert}
           </Link>
           <a
             href={corporateProfile.url}
             download="AbuFarha_Medical_Supplies_Corporate_Profile_v13.pdf"
             className="inline-flex items-center gap-2 rounded-full border border-white/40 px-6 py-3.5 text-sm font-bold text-white transition-all hover:-translate-y-0.5 hover:bg-white/10"
           >
-            <FileText className="h-4 w-4" /> Company Profile
+            <FileText className="h-4 w-4" /> {t.profile}
           </a>
           <p className="mt-1 flex w-full items-center justify-center gap-2 text-[calc(13*var(--desktop-px-unit))] font-medium text-white/80 lg:justify-start">
             <ShieldCheck className="h-4 w-4" />
-            Backed by a 1-year free warranty on every installation.
+            {t.warranty}
           </p>
         </div>
       </motion.div>

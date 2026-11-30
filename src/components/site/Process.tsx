@@ -9,6 +9,7 @@ import {
   type LucideIcon,
 } from "lucide-react";
 import { Eyebrow } from "./Eyebrow";
+import { useT } from "@/lib/i18n";
 
 type Step = {
   n: string;
@@ -57,17 +58,18 @@ const STEPS: Step[] = [
 ];
 
 export function Process() {
+  const t = useT().home.process;
   return (
     <section id="process" className="bg-secondary/50 py-16 lg:py-20">
       <div className="mx-auto max-w-[100rem] px-6 lg:px-10">
         <div className="mx-auto max-w-2xl text-center">
           <div className="flex justify-center">
             <Eyebrow align="center" index="05">
-              How We Work
+              {t.eyebrow}
             </Eyebrow>
           </div>
           <h2 className="mt-5 font-display text-[2rem] font-extrabold leading-[1.1] tracking-[-0.02em] text-ink sm:text-[2.55rem]">
-            A clear path from first call to <span className="text-primary">ongoing support</span>.
+            {t.titleA}<span className="text-primary">{t.titleB}</span>.
           </h2>
         </div>
 
@@ -85,13 +87,13 @@ export function Process() {
                 <step.icon className="h-5 w-5" strokeWidth={1.8} />
               </span>
               <div className="mt-4 text-[calc(11*var(--desktop-px-unit))] font-bold uppercase tracking-[0.18em] text-primary">
-                Step {step.n}
+                {t.step} {step.n}
               </div>
               <h3 className="mt-1 font-display text-[1.05rem] font-extrabold tracking-tight text-ink">
-                {step.title}
+                {t.steps[i]?.[0] ?? step.title}
               </h3>
               <p className="mt-2 text-[calc(12.5*var(--desktop-px-unit))] leading-[1.55] text-muted-foreground">
-                {step.desc}
+                {t.steps[i]?.[1] ?? step.desc}
               </p>
             </motion.div>
           ))}

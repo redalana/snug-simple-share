@@ -178,6 +178,47 @@ export const en = {
     compareNow: "Compare Now",
     open: (n: number) => `Open comparison with ${n} products`,
   },
+  home: {
+    cta: {
+      title: "Let's Build Better Healthcare Together",
+      body: "Talk to our experts about equipping your next department or complete medical technology project.",
+      quote: "Request a Quote",
+      expert: "Talk to an Expert",
+      profile: "Company Profile",
+      warranty: "Backed by a 1-year free warranty on every installation.",
+    },
+    process: {
+      eyebrow: "How We Work",
+      titleA: "A clear path from first call to ",
+      titleB: "ongoing support",
+      step: "Step",
+      steps: [
+        ["Consultation", "We meet your clinical and biomedical teams to align on goals."],
+        ["Planning", "Workflows, room conditions and technical needs are documented."],
+        ["Procurement", "The right systems are specified and sourced through OEM channels."],
+        ["Installation", "Engineers install, calibrate and acceptance-test before handover."],
+        ["Training", "Clinical and technical staff are trained on safe daily use."],
+        ["After Sales", "Servicing, spare parts and remote support keep systems running."],
+      ] as [string, string][],
+    },
+    readiness: {
+      eyebrow: "Hospital Readiness",
+      title: "Hospital Readiness Assessment",
+      body: "Most installation delays come from the building, not the equipment. Check your facility, clinical and operational readiness before you invest — so your new technology goes live on schedule.",
+      start: "Start Your Assessment",
+    },
+    project: {
+      eyebrow: "Featured Project",
+      title: "Delivering Excellence Across Africa & the Middle East",
+      viewAll: "View All Projects",
+      badge: "Featured Project",
+      location: "Riyadh, Saudi Arabia",
+      body: "Philips Allura Xper FD10 Cath Lab — full supply, installation & commissioning delivered on schedule with complete biomedical engineering handover and clinical applications training.",
+      tagCath: "Cath Lab",
+      tagTurnkey: "Turnkey Installation",
+      viewCase: "View Case Study",
+    },
+  },
 };
 
 export type Messages = typeof en;

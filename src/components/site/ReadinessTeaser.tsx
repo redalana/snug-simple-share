@@ -2,10 +2,12 @@ import { motion } from "framer-motion";
 import { Link } from "@tanstack/react-router";
 import { ArrowRight, ClipboardCheck } from "lucide-react";
 import { Eyebrow } from "./Eyebrow";
+import { useT } from "@/lib/i18n";
 
 const EASE = [0.22, 1, 0.36, 1] as const;
 
 export function ReadinessTeaser() {
+  const t = useT().home.readiness;
   return (
     <section id="readiness" className="relative overflow-hidden bg-white py-16 lg:py-20">
       <div
@@ -32,22 +34,20 @@ export function ReadinessTeaser() {
           </span>
           <div className="mt-6 flex justify-center">
             <Eyebrow index="06" align="center">
-              Hospital Readiness
+              {t.eyebrow}
             </Eyebrow>
           </div>
           <h2 className="mt-5 font-display text-[2.2rem] font-extrabold leading-[1.08] tracking-[-0.02em] text-ink sm:text-[2.85rem]">
-            Hospital Readiness Assessment
+            {t.title}
           </h2>
           <p className="mx-auto mt-5 max-w-xl text-[calc(16*var(--desktop-px-unit))] leading-[1.75] text-muted-foreground">
-            Most installation delays come from the building, not the equipment. Check your facility,
-            clinical and operational readiness before you invest — so your new technology goes live
-            on schedule.
+            {t.body}
           </p>
           <Link
             to="/hospital-readiness-assessment"
             className="mt-8 inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-bold text-primary-foreground shadow-[0_10px_24px_-10px_var(--primary)] transition-all hover:-translate-y-0.5 hover:bg-primary-dark"
           >
-            Start Your Assessment
+            {t.start}
             <ArrowRight className="h-4 w-4" />
           </Link>
         </motion.div>
