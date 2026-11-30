@@ -26,6 +26,7 @@ import { useCountUp } from "@/hooks/use-count-up";
 import heroImg from "@/assets/why-cathlab.jpg";
 import engineerImg from "@/assets/aftersales-remote-engineer.jpg";
 import { useT } from "@/lib/i18n";
+import { STATS as COMPANY_STATS } from "@/config/companyFacts";
 
 const EASE = [0.22, 1, 0.36, 1] as const;
 
@@ -39,11 +40,11 @@ const fade = {
 
 type Stat = { value: number; suffix: string; label: string };
 
+/** Approved figures only, from companyFacts. Countries belong to Global Presence. */
 const STATS: Stat[] = [
-  { value: 25, suffix: "+", label: "Years Experience" },
-  { value: 250, suffix: "+", label: "Projects Delivered" },
-  { value: 1500, suffix: "+", label: "Medical Systems Installed" },
-  { value: 10, suffix: "+", label: "Countries Served" },
+  { value: COMPANY_STATS.yearsExperience.value(), suffix: "+", label: "Years Experience" },
+  { value: COMPANY_STATS.projects.value, suffix: COMPANY_STATS.projects.suffix, label: "Healthcare Projects" },
+  { value: COMPANY_STATS.engineers.value, suffix: COMPANY_STATS.engineers.suffix, label: "Biomedical Engineers" },
 ];
 
 function StatBlock({ stat, label }: { stat: Stat; label: string }) {
@@ -83,7 +84,7 @@ const PROCESS: { icon: LucideIcon; label: string }[] = [
   { icon: HardHat, label: "Installation" },
   { icon: PlugZap, label: "Commissioning" },
   { icon: GraduationCap, label: "Clinical Training" },
-  { icon: ShieldCheck, label: "Warranty" },
+  { icon: ShieldCheck, label: "Maintenance" },
   { icon: Headset, label: "24/7 Support" },
 ];
 
@@ -95,7 +96,7 @@ const PILLARS: Pillar[] = [
   {
     icon: Wrench,
     title: "Biomedical Engineering",
-    copy: "Certified biomedical engineers plan, install and validate every system to international standards.",
+    copy: "Our biomedical engineers plan, install and validate every system to international standards.",
   },
   {
     icon: HardHat,
@@ -124,8 +125,8 @@ const PILLARS: Pillar[] = [
   },
   {
     icon: ShieldCheck,
-    title: "Warranty & Assurance",
-    copy: "One year of complimentary coverage, with long-term maintenance agreements available after.",
+    title: "Service Agreements",
+    copy: "Warranty terms are confirmed with each quotation, and long-term maintenance agreements are available.",
   },
   {
     icon: Headset,
@@ -222,7 +223,7 @@ export function WhyAbuFarha() {
           transition={{ duration: 0.6, ease: EASE }}
           className="mt-10 overflow-hidden rounded-3xl border border-border/70 bg-white p-4 shadow-(--shadow-panel) sm:p-6 lg:mt-14"
         >
-          <div className="grid grid-cols-2 divide-y divide-border/60 sm:divide-y-0 lg:grid-cols-4 lg:divide-x">
+          <div className="grid grid-cols-1 divide-y divide-border/60 sm:grid-cols-3 sm:divide-y-0 sm:divide-x">
             {STATS.map((s, si) => (
               <StatBlock key={s.label} stat={s} label={w.stats[si] ?? s.label} />
             ))}

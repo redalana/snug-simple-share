@@ -89,7 +89,7 @@ export const FAQS = [
   },
   {
     q: "Do you supply refurbished medical equipment?",
-    a: "Yes. We supply both brand-new and certified refurbished systems, always with OEM-grade parts, installation and warranty.",
+    a: "Yes. We supply both brand-new and certified refurbished systems, always with OEM-grade parts and installation; warranty terms are confirmed with each quotation.",
   },
   {
     q: "Is training included with the equipment?",
