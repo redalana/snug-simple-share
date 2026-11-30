@@ -66,11 +66,18 @@ export function ProductCarousel({ products, ariaLabel }: Props) {
               key={i}
               type="button"
               aria-label={`Go to slide ${i + 1}`}
+              aria-current={i === selected}
               onClick={() => emblaApi?.scrollTo(i)}
-              className={`h-1.5 rounded-full transition-all ${
-                i === selected ? "w-6 bg-primary" : "w-1.5 bg-border hover:bg-muted-foreground/50"
-              }`}
-            />
+              /* 24x24 hit area (WCAG 2.2 target-size) around the visible pill. */
+              className="-my-2 grid h-6 min-w-6 place-items-center py-2"
+            >
+              <span
+                aria-hidden
+                className={`block h-1.5 rounded-full transition-all ${
+                  i === selected ? "w-6 bg-primary" : "w-1.5 bg-border hover:bg-muted-foreground/50"
+                }`}
+              />
+            </button>
           ))}
         </div>
         <div className="flex items-center gap-2">

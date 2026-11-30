@@ -183,6 +183,9 @@ export function ProductDetail({ product, slug }: { product: Product; slug: strin
   const [generating, setGenerating] = useState(false);
   const [loadedMap, setLoadedMap] = useState<Record<string, boolean>>({});
   const isLoaded = !!loadedMap[active];
+  // The first photo is server-rendered visible so it shows before scripts load
+  // (it sat at opacity 0 until hydration, ~4–5 s). Later photos keep the fade.
+  const isFirstPhoto = active === gallery[0];
   const markLoaded = (src: string) => setLoadedMap((m) => (m[src] ? m : { ...m, [src]: true }));
 
   // Hover-zoom (desktop) — transform-origin follows the cursor.
@@ -366,7 +369,7 @@ export function ProductDetail({ product, slug }: { product: Product; slug: strin
                   className="relative block aspect-[4/3] w-full cursor-zoom-in overflow-hidden bg-secondary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary/60"
                 >
                   {/* Skeleton — prevents layout shift while loading */}
-                  {!isLoaded && (
+                  {!isLoaded && !isFirstPhoto && (
                     <div
                       aria-hidden
                       className="absolute inset-0 animate-pulse bg-gradient-to-br from-secondary via-secondary/70 to-secondary"
@@ -374,8 +377,8 @@ export function ProductDetail({ product, slug }: { product: Product; slug: strin
                   )}
                   <motion.img
                     key={active}
-                    initial={{ opacity: 0 }}
-                    animate={{ opacity: isLoaded ? 1 : 0 }}
+                    initial={isFirstPhoto ? false : { opacity: 0 }}
+                    animate={{ opacity: isLoaded || isFirstPhoto ? 1 : 0 }}
                     transition={{ duration: 0.35 }}
                     src={active}
                     alt={
@@ -1311,6 +1314,34 @@ function Lightbox({
 }) {
   const [zoomed, setZoomed] = useState(false);
   const touchX = useRef<number | null>(null);
+  const dialogRef = useRef<HTMLDivElement>(null);
+  const closeRef = useRef<HTMLButtonElement>(null);
+
+  // Keyboard focus: move into the gallery on open, keep Tab inside it, and
+  // return to the control that opened it on close.
+  useEffect(() => {
+    const opener = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+    closeRef.current?.focus();
+    const onTab = (e: KeyboardEvent) => {
+      if (e.key !== "Tab" || !dialogRef.current) return;
+      const items = [...dialogRef.current.querySelectorAll<HTMLElement>("button, [href], [tabindex]:not([tabindex='-1'])")];
+      const first = items[0];
+      const last = items[items.length - 1];
+      if (!first || !last) return;
+      if (e.shiftKey && document.activeElement === first) {
+        e.preventDefault();
+        last.focus();
+      } else if (!e.shiftKey && document.activeElement === last) {
+        e.preventDefault();
+        first.focus();
+      }
+    };
+    document.addEventListener("keydown", onTab);
+    return () => {
+      document.removeEventListener("keydown", onTab);
+      if (opener?.isConnected) opener.focus();
+    };
+  }, []);
 
   const go = (dir: number) => {
     setZoomed(false);
@@ -1334,6 +1365,7 @@ function Lightbox({
 
   return (
     <div
+      ref={dialogRef}
       className="fixed inset-0 z-[100] flex flex-col bg-black/92 backdrop-blur-sm"
       role="dialog"
       aria-modal="true"
@@ -1358,6 +1390,8 @@ function Lightbox({
             {zoomed ? <ZoomOut className="h-5 w-5" /> : <ZoomIn className="h-5 w-5" />}
           </button>
           <button
+            ref={closeRef}
+            type="button"
             onClick={onClose}
             aria-label="Close gallery"
             className="inline-flex h-10 w-10 items-center justify-center rounded-full bg-white/10 transition-colors hover:bg-white/20"
