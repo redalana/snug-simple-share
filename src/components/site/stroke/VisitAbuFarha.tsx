@@ -13,6 +13,7 @@ import {
 import { Link } from "@tanstack/react-router";
 import { Eyebrow } from "@/components/site/Eyebrow";
 import { getClinicalProgram, type ClinicalProgram } from "@/lib/clinical-programs";
+import { useT, type Messages } from "@/lib/i18n";
 
 type Item = {
   Icon: LucideIcon;
@@ -20,39 +21,19 @@ type Item = {
   highlight: string;
 };
 
-const buildItems = (v: ClinicalProgram["visit"]): Item[] => [
+const buildItems = (v: ClinicalProgram["visit"], t: Messages["visit"]): Item[] => [
   { Icon: Stethoscope, label: v.specialistsLabel, highlight: v.specialistsHighlight },
-  {
-    Icon: Wrench,
-    label: "Meet our Biomedical Engineering Team",
-    highlight: "Biomedical Engineering Team",
-  },
-  { Icon: Building2, label: "Tour AbuFarha Headquarters", highlight: "AbuFarha Headquarters" },
-  {
-    Icon: FlaskConical,
-    label: "Explore our Engineering Laboratories",
-    highlight: "Engineering Laboratories",
-  },
-  {
-    Icon: Package,
-    label: "Visit our Medical Equipment Warehouse",
-    highlight: "Medical Equipment Warehouse",
-  },
+  { Icon: Wrench, label: t.engineers[0], highlight: t.engineers[1] },
+  { Icon: Building2, label: t.hq[0], highlight: t.hq[1] },
+  { Icon: FlaskConical, label: t.labs[0], highlight: t.labs[1] },
+  { Icon: Package, label: t.warehouse[0], highlight: t.warehouse[1] },
   {
     Icon: Brain,
     label: v.workflowLabel,
     highlight: v.workflowHighlight,
   },
-  {
-    Icon: Hospital,
-    label: "Visit Hospitals Using Our Technologies",
-    highlight: "Hospitals Using Our Technologies",
-  },
-  {
-    Icon: Handshake,
-    label: "Exchange Knowledge with our Leadership Team",
-    highlight: "Leadership Team",
-  },
+  { Icon: Hospital, label: t.hospitals[0], highlight: t.hospitals[1] },
+  { Icon: Handshake, label: t.leadership[0], highlight: t.leadership[1] },
 ];
 
 // Subtle medical sky-blue accent — complements primary red without replacing it.
@@ -75,8 +56,10 @@ export function VisitAbuFarha({
 }: {
   program?: ClinicalProgram;
 }) {
-  const v = program.visit;
-  const ITEMS = buildItems(v);
+  const t = useT().visit;
+  const v = t.programs[program.path] ?? program.visit;
+  const ITEMS = buildItems(v, t);
+  const [introA, introB] = t.intro.split("{lead}");
   return (
     <>
       <section
@@ -87,16 +70,15 @@ export function VisitAbuFarha({
           <div className="grid gap-14 lg:grid-cols-2 lg:gap-20">
             {/* LEFT — headline + description */}
             <div className="lg:pr-6">
-              <Eyebrow index="01">Visit AbuFarha</Eyebrow>
+              <Eyebrow index="01">{t.eyebrow}</Eyebrow>
               <h2 className="mt-10 font-display text-[2.2rem] font-extrabold leading-[1.08] tracking-[-0.02em] text-ink sm:text-[2.75rem] lg:text-[3rem]">
                 {v.headline}
-                <span className="mt-2 block text-primary">Before You Invest.</span>
+                <span className="mt-2 block text-primary">{t.beforeYouInvest}</span>
               </h2>
               <p className="mt-10 max-w-xl text-base leading-[1.8] text-muted-foreground sm:text-[1.05rem]">
-                We invite healthcare leaders, physicians, and biomedical engineers to experience
-                firsthand how {v.lead} are planned, engineered, implemented,
-                and supported — before making one of their hospital&apos;s most important technology
-                investments.
+                {introA}
+                {v.lead}
+                {introB}
               </p>
 
               <p
@@ -104,7 +86,7 @@ export function VisitAbuFarha({
                 style={{ borderColor: ACCENT }}
               >
                 {v.bannerLead}{" "}
-                <span className="text-primary">Africa and the Middle East</span> since 1999.
+                <span className="text-primary">{t.region}</span> {t.since}
               </p>
             </div>
 
@@ -146,8 +128,8 @@ export function VisitAbuFarha({
         <div className="relative mx-auto max-w-[80rem] px-6 text-center lg:px-10">
           <h2 className="mx-auto max-w-4xl font-display text-[1.9rem] font-extrabold leading-[1.15] tracking-[-0.02em] text-white sm:text-[2.4rem] lg:text-[2.7rem]">
             {v.bannerLead}
-            <span className="text-primary"> Africa and the Middle East </span>
-            since 1999.
+            <span className="text-primary"> {t.region} </span>
+            {t.since}
           </h2>
           <p className="mx-auto mt-6 max-w-2xl text-base leading-[1.75] text-white/70">
             {v.bannerBody}
@@ -157,7 +139,7 @@ export function VisitAbuFarha({
               to="/contact"
               className="group inline-flex items-center gap-2 rounded-full bg-primary px-8 py-4 text-sm font-bold text-primary-foreground shadow-[0_18px_44px_-16px_rgba(220,38,38,0.6)] transition-all hover:-translate-y-0.5 hover:bg-primary-dark"
             >
-              Schedule a Professional Visit
+              {t.schedule}
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
             </Link>
           </div>

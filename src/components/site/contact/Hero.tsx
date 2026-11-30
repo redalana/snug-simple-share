@@ -7,9 +7,12 @@ import { ArrowRight, Home as HomeIcon } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { HERO_SLIDES } from "./data";
 import { WhatsAppIcon } from "./WhatsAppIcon";
+import { useT } from "@/lib/i18n";
 
 export function Hero() {
   const reduce = useReducedMotion();
+  const m = useT();
+  const t = m.contactPage;
   const [slide, setSlide] = useState(0);
 
   useEffect(() => {
@@ -23,14 +26,14 @@ export function Hero() {
       <div className="mx-auto max-w-[87.5rem] px-6 lg:px-10">
         {/* Breadcrumb */}
         <nav
-          aria-label="Breadcrumb"
+          aria-label={m.common.breadcrumbLabel}
           className="mb-4 flex items-center gap-2 text-sm text-muted-foreground"
         >
           <Link to="/" className="inline-flex items-center gap-1 hover:text-primary">
-            <HomeIcon className="h-3.5 w-3.5" /> Home
+            <HomeIcon className="h-3.5 w-3.5" /> {t.home}
           </Link>
           <span className="opacity-40">/</span>
-          <span className="font-medium text-foreground">Contact Us</span>
+          <span className="font-medium text-foreground">{t.breadcrumb}</span>
         </nav>
 
         <div className="relative min-h-[calc(560*var(--desktop-px-unit))] overflow-hidden rounded-[calc(36*var(--desktop-px-unit))] bg-secondary/30 sm:min-h-[calc(620*var(--desktop-px-unit))] lg:h-[calc(720*var(--desktop-px-unit))] lg:min-h-0">
@@ -43,18 +46,17 @@ export function Hero() {
             >
               <div className="inline-flex items-center gap-2 rounded-full border border-primary/25 bg-primary/5 px-3.5 py-1.5 text-[calc(11*var(--desktop-px-unit))] font-bold uppercase tracking-[0.2em] text-primary">
                 <span className="h-1.5 w-1.5 rounded-full bg-primary" />
-                Trusted Medical Equipment Partner
+                {t.eyebrow}
               </div>
               <h1 className="mt-6 font-display text-4xl font-black leading-[1.05] tracking-tight text-foreground sm:text-5xl lg:text-[2.25rem] xl:text-[2.75rem]">
-                Let&apos;s build
+                {t.h1a}
                 <br />
-                <span className="whitespace-nowrap">better healthcare</span>
+                <span className="whitespace-nowrap">{t.h1b}</span>
                 <br />
-                <span className="text-primary">together</span>
+                <span className="text-primary">{t.h1c}</span>
               </h1>
               <p className="mt-6 max-w-lg text-base leading-relaxed text-muted-foreground sm:text-[calc(17*var(--desktop-px-unit))]">
-                From consultation to after-sales support, our team is ready to provide the right
-                medical solutions for your healthcare facility.
+                {t.intro}
               </p>
 
               <div className="mt-9 flex flex-wrap items-center gap-3">
@@ -62,7 +64,7 @@ export function Hero() {
                   href="#contact-form"
                   className="group inline-flex h-12 items-center gap-2 rounded-full bg-primary px-7 text-sm font-semibold text-primary-foreground shadow-[0_14px_30px_-12px_var(--primary)] transition-all duration-200 ease-out hover:-translate-y-1 hover:bg-primary-dark hover:shadow-[0_20px_38px_-14px_var(--primary)]"
                 >
-                  Get in Touch
+                  {t.getInTouch}
                   <ArrowRight className="h-4 w-4 transition-transform duration-200 ease-out group-hover:translate-x-1" />
                 </a>
                 <a
@@ -74,7 +76,7 @@ export function Hero() {
                   <span className="grid h-7 w-7 place-items-center rounded-full bg-[#25D366] text-white">
                     <WhatsAppIcon className="h-4 w-4" />
                   </span>
-                  WhatsApp Us
+                  {t.whatsappUs}
                 </a>
               </div>
             </motion.div>
@@ -84,7 +86,7 @@ export function Hero() {
                 <img
                   key={s.src}
                   src={s.src}
-                  alt={s.alt}
+                  alt={i === 0 ? t.heroAlt : s.alt}
                   loading={i === 0 ? "eager" : "lazy"}
                   decoding="async"
                   className={cn(
@@ -102,7 +104,7 @@ export function Hero() {
                   {HERO_SLIDES.map((_, i) => (
                     <button
                       key={i}
-                      aria-label={`Go to slide ${i + 1}`}
+                      aria-label={t.goToSlide.replace("{n}", String(i + 1))}
                       onClick={() => setSlide(i)}
                       className={cn(
                         "h-1.5 rounded-full transition-all duration-300",

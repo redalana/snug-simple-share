@@ -21,3 +21,10 @@ export function translatedPageRobots(locale: Locale) {
 
 /** og:locale values for each language. */
 export const OG_LOCALE: Record<Locale, string> = { en: "en_US", fr: "fr_FR", es: "es_ES" };
+
+/**
+ * Pages whose French and Spanish versions are fully translated and
+ * browser-checked. Their routes call translatedPageLinks/Robots, and the
+ * sitemap lists their /fr and /es addresses. Add a path only when it is done.
+ */
+export const TRANSLATED_PATHS: readonly string[] = ["/", "/contact"];

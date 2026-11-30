@@ -1,7 +1,9 @@
 import { cn } from "@/lib/utils";
 import { STATS } from "./data";
+import { useT } from "@/lib/i18n";
 
 export function StatsStrip() {
+  const t = useT().contactPage;
   return (
     <section className="py-[calc(90*var(--desktop-px-unit))]">
       <div className="mx-auto max-w-[87.5rem] px-6 lg:px-10">
@@ -19,10 +21,10 @@ export function StatsStrip() {
               </span>
               <div className="min-w-0">
                 <div className="font-display text-4xl font-black tabular-nums leading-none text-foreground sm:text-5xl lg:text-6xl">
-                  {value}
+                  {value === "Since 1999" ? t.since1999 : value}
                 </div>
                 <div className="mt-2 text-[calc(11*var(--desktop-px-unit))] font-semibold uppercase tracking-wider text-muted-foreground">
-                  {label}
+                  {t.stats[i] ?? label}
                 </div>
               </div>
             </div>

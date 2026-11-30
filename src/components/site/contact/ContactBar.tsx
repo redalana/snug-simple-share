@@ -2,27 +2,29 @@ import { COMPANY, telHref, whatsappUrl } from "@/config/companyFacts";
 import { Phone, Headphones } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { WhatsAppIcon } from "./WhatsAppIcon";
+import { useT } from "@/lib/i18n";
 
 export function ContactBar() {
+  const t = useT().contactPage;
   const items = [
     {
       icon: Phone,
-      title: "Sales",
+      title: t.sales,
       lines: [COMPANY.phone, COMPANY.email],
       href: telHref(COMPANY.phone),
       color: "bg-primary",
     },
     {
       icon: Headphones,
-      title: "Support",
+      title: t.support,
       lines: [COMPANY.mobile, COMPANY.email],
       href: telHref(COMPANY.mobile),
       color: "bg-primary",
     },
     {
       icon: WhatsAppIcon,
-      title: "WhatsApp",
-      lines: [COMPANY.mobile, "Chat with us on WhatsApp"],
+      title: t.whatsapp,
+      lines: [COMPANY.mobile, t.chatWhatsapp],
       href: whatsappUrl(),
       color: "bg-[#25D366]",
     },

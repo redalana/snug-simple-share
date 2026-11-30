@@ -5,6 +5,8 @@ import { ARTICLES } from "@/lib/blog";
 import { ALL_HUBS, HUB_BASE_PATH, HUB_KINDS } from "@/lib/content";
 import { SITE_URL } from "@/lib/seo";
 import { publishedCatalogs } from "@/lib/catalog-library";
+import { localizePath } from "@/lib/i18n/locales";
+import { TRANSLATED_PATHS } from "@/lib/i18n/seo";
 
 const BASE_URL = SITE_URL;
 
@@ -107,8 +109,11 @@ export const Route = createFileRoute("/sitemap.xml")({
             priority: "0.6",
             lastmod: toIso(a.lastUpdated ?? a.publishedDate),
           })),
+          // French and Spanish versions of fully translated pages only.
+          ...STATIC_ROUTES.filter((r) => TRANSLATED_PATHS.includes(r.path)).flatMap((r) =>
+            (["fr", "es"] as const).map((l) => ({ ...r, path: localizePath(r.path, l) })),
+          ),
         ];
-
 
         const urls = entries.map((e) =>
           [

@@ -1,4 +1,5 @@
 import { MapPin, Phone, Mail, Clock, Navigation, ExternalLink } from "lucide-react";
+import { useT } from "@/lib/i18n";
 import { OFFICE, MAP_EMBED, MAP_LINK, DIRECTIONS_LINK } from "./data";
 
 function OfficeRow({
@@ -28,12 +29,14 @@ function OfficeRow({
 }
 
 export function OfficeMap() {
+  const t = useT().contactPage;
+  const hours = t.hoursValue || OFFICE.hours;
   return (
     <section className="bg-white py-[calc(120*var(--desktop-px-unit))]">
       <div className="mx-auto max-w-[87.5rem] px-6 lg:px-10">
         <div className="relative overflow-hidden rounded-[calc(44*var(--desktop-px-unit))] border border-border/60 bg-white shadow-[0_30px_70px_-35px_rgba(15,23,42,0.35)]">
           <iframe
-            title="AbuFarha Medical Supplies — Amman office"
+            title={t.mapTitle}
             src={MAP_EMBED}
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"
@@ -45,29 +48,29 @@ export function OfficeMap() {
             <div className="pointer-events-auto m-4 w-full max-w-[calc(300*var(--desktop-px-unit))] rounded-[calc(24*var(--desktop-px-unit))] border border-white/70 bg-white/95 p-5 shadow-[0_40px_80px_-20px_rgba(15,23,42,0.45),0_10px_25px_-10px_rgba(15,23,42,0.2)] backdrop-blur-md sm:m-6 sm:max-w-[30%] sm:p-6">
               <div className="flex items-center gap-3">
                 <h3 className="font-display text-xl font-black text-foreground">
-                  Visit Our Office
+                  {t.officeTitle}
                 </h3>
                 <div className="h-[calc(2*var(--desktop-px-unit))] w-8 rounded-full bg-primary" />
               </div>
 
               <ul className="mt-5 space-y-4 text-sm">
-                <OfficeRow icon={MapPin} label="Address">
+                <OfficeRow icon={MapPin} label={t.address}>
                   {OFFICE.address.split("\n").map((l) => (
                     <div key={l}>{l}</div>
                   ))}
                 </OfficeRow>
-                <OfficeRow icon={Phone} label="Phone">
+                <OfficeRow icon={Phone} label={t.phone}>
                   <a href={`tel:${OFFICE.phone.replace(/\s/g, "")}`} className="hover:text-primary">
                     {OFFICE.phone}
                   </a>
                 </OfficeRow>
-                <OfficeRow icon={Mail} label="Email">
+                <OfficeRow icon={Mail} label={t.email}>
                   <a href={`mailto:${OFFICE.email}`} className="break-all hover:text-primary">
                     {OFFICE.email}
                   </a>
                 </OfficeRow>
-                <OfficeRow icon={Clock} label="Working Hours">
-                  {OFFICE.hours.split("\n").map((l) => (
+                <OfficeRow icon={Clock} label={t.hours}>
+                  {hours.split("\n").map((l) => (
                     <div key={l}>{l}</div>
                   ))}
                 </OfficeRow>
@@ -80,7 +83,7 @@ export function OfficeMap() {
                   rel="noopener noreferrer"
                   className="inline-flex min-w-0 flex-1 flex-wrap items-center justify-center gap-2 rounded-xl bg-primary px-4 py-2.5 text-sm font-semibold text-primary-foreground shadow-[0_10px_24px_-12px_var(--primary)] transition-all hover:-translate-y-0.5 hover:bg-primary-dark"
                 >
-                  Get Directions <Navigation className="h-4 w-4" />
+                  {t.directions} <Navigation className="h-4 w-4" />
                 </a>
                 <a
                   href={MAP_LINK}
@@ -88,7 +91,7 @@ export function OfficeMap() {
                   rel="noopener noreferrer"
                   className="inline-flex min-w-0 flex-1 flex-wrap items-center justify-center gap-2 rounded-xl border border-border bg-white px-4 py-2.5 text-sm font-semibold text-foreground transition-all hover:border-primary/40 hover:text-primary"
                 >
-                  Open in Google Maps <ExternalLink className="h-3.5 w-3.5" />
+                  {t.openMaps} <ExternalLink className="h-3.5 w-3.5" />
                 </a>
               </div>
             </div>

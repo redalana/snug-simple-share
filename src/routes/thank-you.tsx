@@ -3,6 +3,7 @@ import { ArrowRight, CheckCircle2, Clock, Mail } from "lucide-react";
 import { Header } from "@/components/site/Header";
 import { Footer } from "@/components/site/Footer";
 import { z } from "zod";
+import { MESSAGES, useT } from "@/lib/i18n";
 
 const search = z.object({
   source: z.enum(["contact", "quote", "demo", "newsletter"]).optional(),
@@ -10,45 +11,23 @@ const search = z.object({
 
 export const Route = createFileRoute("/thank-you")({
   validateSearch: search,
-  head: () => ({
-    meta: [
-      { title: "Thank You | AbuFarha Medical Supplies" },
-      {
-        name: "description",
-        content: "Your request has been received. Our team will contact you within 24 hours.",
-      },
-      { name: "robots", content: "noindex, follow" },
-    ],
-  }),
+  head: ({ match }) => {
+    const t = MESSAGES[match.context.locale].thankYou;
+    return {
+      meta: [
+        { title: t.seoTitle },
+        { name: "description", content: t.seoDescription },
+        { name: "robots", content: "noindex, follow" },
+      ],
+    };
+  },
   component: ThankYouPage,
 });
 
-const COPY: Record<string, { title: string; body: string; eta: string }> = {
-  contact: {
-    title: "Message received",
-    body: "Thank you for reaching out to AbuFarha Medical Supplies.",
-    eta: "Within 24 business hours",
-  },
-  quote: {
-    title: "Quotation request received",
-    body: "Our specialists are preparing a tailored proposal for your requirements.",
-    eta: "Within 24 business hours",
-  },
-  demo: {
-    title: "Demo request received",
-    body: "A product specialist will coordinate the demo with your team.",
-    eta: "Within 1–2 business days",
-  },
-  newsletter: {
-    title: "You're subscribed",
-    body: "You'll receive AbuFarha clinical insights and product updates.",
-    eta: "Next edition — monthly",
-  },
-};
-
 function ThankYouPage() {
   const { source } = Route.useSearch();
-  const c = COPY[source ?? "contact"] ?? COPY.contact;
+  const t = useT().thankYou;
+  const c = t.sources[source ?? "contact"];
 
   return (
     <div className="min-h-screen bg-background">
@@ -66,16 +45,16 @@ function ThankYouPage() {
           <div className="mt-8 grid gap-3 sm:grid-cols-2">
             <div className="rounded-2xl border border-border bg-secondary/40 p-4 text-left">
               <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-primary">
-                <Clock className="h-4 w-4" /> Response Time
+                <Clock className="h-4 w-4" /> {t.responseTime}
               </div>
               <div className="mt-1 text-sm font-semibold text-foreground">{c.eta}</div>
             </div>
             <div className="rounded-2xl border border-border bg-secondary/40 p-4 text-left">
               <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-primary">
-                <Mail className="h-4 w-4" /> Next Step
+                <Mail className="h-4 w-4" /> {t.nextStep}
               </div>
               <div className="mt-1 text-sm font-semibold text-foreground">
-                Check your inbox for confirmation
+                {t.checkInbox}
               </div>
             </div>
           </div>
@@ -85,19 +64,19 @@ function ThankYouPage() {
               to="/"
               className="inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground hover:bg-primary-dark"
             >
-              Back Home
+              {t.backHome}
             </Link>
             <Link
               to="/products"
               className="inline-flex items-center gap-2 rounded-full border border-border bg-card px-6 py-3 text-sm font-semibold text-foreground hover:border-primary"
             >
-              Browse Products <ArrowRight className="h-4 w-4" />
+              {t.browseProducts} <ArrowRight className="h-4 w-4" />
             </Link>
             <Link
               to="/blog"
               className="inline-flex items-center gap-2 rounded-full border border-border bg-card px-6 py-3 text-sm font-semibold text-foreground hover:border-primary"
             >
-              Continue Browsing
+              {t.continueBrowsing}
             </Link>
           </div>
         </div>
