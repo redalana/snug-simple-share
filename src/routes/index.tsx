@@ -18,36 +18,46 @@ import { ContactForm } from "@/components/site/ContactForm";
 import { Footer } from "@/components/site/Footer";
 import { SITE_URL, OG_IMAGES } from "@/lib/seo";
 import { COPY } from "@/config/companyFacts";
+import { MESSAGES, localizePath } from "@/lib/i18n";
+import { OG_LOCALE, translatedPageLinks, translatedPageRobots } from "@/lib/i18n/seo";
 
-const HOME_TITLE = "AbuFarha Medical Supplies | Advanced Medical Technology Solutions";
 const HOME_DESC = COPY.metaDescription;
 
 export const Route = createFileRoute("/")({
-  head: () => ({
-    meta: [
-      { title: HOME_TITLE },
-      { name: "description", content: HOME_DESC },
-      { property: "og:title", content: HOME_TITLE },
-      { property: "og:description", content: HOME_DESC },
-      { property: "og:type", content: "website" },
-      { property: "og:url", content: SITE_URL + "/" },
-      { property: "og:image", content: OG_IMAGES.home },
-      { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: HOME_TITLE },
-      { name: "twitter:description", content: HOME_DESC },
-      { name: "twitter:image", content: OG_IMAGES.home },
-    ],
-    links: [
-      { rel: "canonical", href: SITE_URL + "/" },
-      // LCP preload — hero image is the largest contentful paint element.
-      {
-        rel: "preload",
-        as: "image",
-        href: OG_IMAGES.home,
-        fetchPriority: "high",
-      },
-    ],
-  }),
+  head: ({ match }) => {
+    const locale = match.context.locale;
+    const m = MESSAGES[locale];
+    const title = m.seo.homeTitle;
+    const desc = m.seo.homeDescription || HOME_DESC;
+    const url = SITE_URL + localizePath("/", locale);
+    return {
+      meta: [
+        { title },
+        { name: "description", content: desc },
+        { property: "og:title", content: title },
+        { property: "og:description", content: desc },
+        { property: "og:type", content: "website" },
+        { property: "og:url", content: url },
+        { property: "og:locale", content: OG_LOCALE[locale] },
+        { property: "og:image", content: OG_IMAGES.home },
+        { name: "twitter:card", content: "summary_large_image" },
+        { name: "twitter:title", content: title },
+        { name: "twitter:description", content: desc },
+        { name: "twitter:image", content: OG_IMAGES.home },
+        ...translatedPageRobots(locale),
+      ],
+      links: [
+        ...translatedPageLinks("/", locale),
+        // LCP preload — hero image is the largest contentful paint element.
+        {
+          rel: "preload",
+          as: "image",
+          href: OG_IMAGES.home,
+          fetchPriority: "high",
+        },
+      ],
+    };
+  },
   component: Index,
 });
 

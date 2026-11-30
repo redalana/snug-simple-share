@@ -9,6 +9,7 @@ import {
   WORLD_MAP_H,
   SPHERE_D,
 } from "./projects-experience/worldMapFull";
+import { useT } from "@/lib/i18n";
 
 // Only the verified, documented country count is shown. The former
 // "110+ Systems & Programs Delivered" figure is not in companyFacts.ts or the
@@ -53,6 +54,13 @@ export function GlobalPresence() {
     if (leaveTimer.current) clearTimeout(leaveTimer.current);
     leaveTimer.current = setTimeout(() => setActive(null), 120);
   };
+  const g = useT().home.presence;
+  const cname = (n: string) => g.countries[n] ?? n;
+  const item = (it: string) => {
+    const m = /^(.*?)( × \d+)?$/.exec(it);
+    const base = m?.[1] ?? it;
+    return (g.items[base] ?? base) + (m?.[2] ?? "");
+  };
   const zoom = active ? ZOOM : 1;
   const ease = "cubic-bezier(0.22, 1, 0.36, 1)";
 
@@ -63,19 +71,19 @@ export function GlobalPresence() {
         <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
           <div>
             <span className="text-xs font-bold uppercase tracking-[0.2em] text-primary">
-              Global Reach
+              {g.eyebrow}
             </span>
             <h2 className="mt-3 font-display text-[2rem] font-extrabold leading-[1.1] tracking-[-0.02em] text-ink sm:text-[2.55rem]">
-              Proudly serving healthcare
+              {g.titleA}
               <br />
-              providers worldwide.
+              {g.titleB}
             </h2>
           </div>
           <Link
             to="/projects"
             className="group inline-flex items-center gap-2 text-sm font-bold text-primary transition-colors hover:text-primary-dark"
           >
-            Explore All Projects
+            {g.allProjects}
             <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
           </Link>
         </div>
@@ -116,7 +124,7 @@ export function GlobalPresence() {
                 viewBox={`${VB_X} ${VB_Y} ${VB_W} ${VB_H}`}
                 className="absolute inset-0 h-full w-full"
                 role="img"
-                aria-label="World map of AbuFarha verified projects"
+                aria-label={g.mapAria}
               >
                 <path d={SPHERE_D} fill="oklch(1 0 0 / 3%)" stroke="oklch(1 0 0 / 12%)" strokeWidth={0.8} />
                 {/* inactive countries — legible real geography */}
@@ -189,7 +197,7 @@ export function GlobalPresence() {
                     />
                     <button
                       type="button"
-                      aria-label={`${p.name} — zoom to verified deliveries`}
+                      aria-label={g.pinAria(cname(p.name))}
                       aria-pressed={isActive}
                       onFocus={() => focusPin(p)}
                       onBlur={releasePin}
@@ -204,7 +212,7 @@ export function GlobalPresence() {
                     {/* static spec label */}
                     {LABELLED.has(p.name) && (
                       <span className="pointer-events-none absolute left-1/2 top-full mt-1 -translate-x-1/2 whitespace-nowrap rounded-md bg-ink/70 px-1.5 py-0.5 text-[calc(9*var(--desktop-px-unit))] font-bold uppercase tracking-wider text-white/90 backdrop-blur-sm">
-                        {p.name}
+                        {cname(p.name)}
                       </span>
                     )}
 
@@ -215,21 +223,21 @@ export function GlobalPresence() {
                       } ${isActive ? "opacity-100" : "translate-y-1 opacity-0"}`}
                     >
                       <div className="flex items-center justify-between gap-2">
-                        <span className="font-display text-sm font-bold text-white">{p.name}</span>
+                        <span className="font-display text-sm font-bold text-white">{cname(p.name)}</span>
                         {p.hq && (
                           <span className="rounded-full bg-primary px-2 py-0.5 text-[calc(9*var(--desktop-px-unit))] font-bold uppercase tracking-wider text-primary-foreground">
-                            HQ
+                            {g.hq}
                           </span>
                         )}
                       </div>
                       <div className="mt-1 text-[calc(10*var(--desktop-px-unit))] font-semibold uppercase tracking-wider text-primary">
-                        Verified deliveries
+                        {g.verified}
                       </div>
                       <ul className="mt-2 space-y-1 text-[calc(11*var(--desktop-px-unit))] leading-snug">
-                        {p.items.map((item) => (
-                          <li key={item} className="flex items-start gap-1.5 text-white/75">
+                        {p.items.map((it) => (
+                          <li key={it} className="flex items-start gap-1.5 text-white/75">
                             <span className="mt-1 h-1 w-1 shrink-0 rounded-full bg-primary" />
-                            <span>{item}</span>
+                            <span>{item(it)}</span>
                           </li>
                         ))}
                       </ul>
@@ -250,14 +258,14 @@ export function GlobalPresence() {
                   onClick={() => setActive(null)}
                   className="absolute right-3 top-3 z-30 inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-ink/70 px-3 py-1.5 text-[calc(11*var(--desktop-px-unit))] font-semibold text-white/85 backdrop-blur-md transition hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
                 >
-                  <Minimize2 className="h-3.5 w-3.5" /> World view
+                  <Minimize2 className="h-3.5 w-3.5" /> {g.worldView}
                 </button>
               )}
 
               {/* countries-served pill */}
               <div className="absolute bottom-4 left-4 flex items-center gap-2 rounded-full border border-white/15 bg-ink/60 px-3.5 py-1.5 text-[calc(11*var(--desktop-px-unit))] font-medium text-white/75 shadow-sm backdrop-blur-md">
                 <Globe className="h-3.5 w-3.5" />
-                10 countries · verified project history
+                {g.pill}
               </div>
             </div>
 
@@ -265,15 +273,13 @@ export function GlobalPresence() {
             <div className="flex flex-col justify-between px-2 py-3 lg:px-4 lg:py-4">
               <div>
                 <span className="text-xs font-bold uppercase tracking-[0.2em] text-white/60">
-                  Verified Footprint
+                  {g.footprintEyebrow}
                 </span>
                 <h3 className="mt-3 font-display text-2xl font-extrabold tracking-[-0.01em] text-white sm:text-[1.75rem]">
-                  Middle East, Africa &amp; Asia
+                  {g.footprintTitle}
                 </h3>
                 <p className="mt-3 max-w-md text-sm leading-relaxed text-white/60">
-                  A real, documented delivery record — heart centers, imaging, IVF and LASIK systems
-                  installed and supported across 10 countries. Hover any pin for the actual
-                  equipment delivered.
+                  {g.footprintBody}
                 </p>
 
                 <div className="mt-6 grid max-w-xs grid-cols-1 gap-3">
@@ -286,7 +292,7 @@ export function GlobalPresence() {
                         {s.value}
                       </div>
                       <div className="mt-1.5 text-[calc(11*var(--desktop-px-unit))] font-semibold uppercase tracking-wider text-white/55">
-                        {s.label}
+                        {g.statLabel}
                       </div>
                     </div>
                   ))}
@@ -299,8 +305,8 @@ export function GlobalPresence() {
                   <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-primary" />
                 </span>
                 <span className="text-sm font-semibold text-white">
-                  Active installations{" "}
-                  <span className="font-normal text-white/50">· updated in real time</span>
+                  {g.active}{" "}
+                  <span className="font-normal text-white/50">{g.realtime}</span>
                 </span>
               </div>
             </div>

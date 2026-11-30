@@ -7,6 +7,7 @@ import heroMri from "@/assets/hero-slide-mri.jpg";
 import heroCt from "@/assets/hero-slide-ct.jpg";
 import heroCathLab from "@/assets/hero-slide-cathlab.jpg";
 import { SECTION_CONTAINER } from "./section-grid";
+import { useLocalizeHref, useT } from "@/lib/i18n";
 
 const EASE = [0.22, 1, 0.36, 1] as const;
 const INTERVAL = 9000;
@@ -107,11 +108,15 @@ export function Hero() {
     return () => window.clearInterval(id);
   }, [paused, reduce]);
 
+  const t = useT().home.hero;
+  const localize = useLocalizeHref();
+  const text = (i: number) => t.slides[i] ?? t.slides[0]!;
   const slide = SLIDES[index]!;
+  const copy = text(index);
 
   return (
     <section
-      aria-label="AbuFarha Medical Supplies — complete medical imaging solutions"
+      aria-label={t.region}
       aria-roledescription="carousel"
       className="relative isolate overflow-hidden bg-ink text-white"
       onMouseEnter={() => setPaused(true)}
@@ -176,7 +181,7 @@ export function Hero() {
           >
             <p className="flex min-h-[2.5rem] items-center gap-3 text-[calc(11*var(--desktop-px-unit))] font-bold uppercase tracking-[0.24em] text-primary-on-dark sm:min-h-0">
               <span aria-hidden className="h-px w-8 bg-primary-on-dark/70" />
-              {slide.eyebrow}
+              {copy.eyebrow}
             </p>
 
             {/* Reserved height at every breakpoint so the longest headline
@@ -184,31 +189,31 @@ export function Hero() {
             <h1
               className={`mt-6 min-h-[11.2rem] font-display font-extrabold leading-[1.06] tracking-[-0.025em] text-balance sm:min-h-[11.7rem] lg:min-h-[13.3rem] ${TITLE_SIZE}`}
             >
-              {slide.title.map((line) => (
+              {copy.title.map((line) => (
                 <span key={line} className="block">
                   {line}
                 </span>
               ))}
-              <span className="block text-primary-on-dark">{slide.accent}</span>
+              <span className="block text-primary-on-dark">{copy.accent}</span>
             </h1>
 
             <p className="mt-6 min-h-[8.75rem] max-w-xl text-[calc(17*var(--desktop-px-unit))] leading-[1.65] text-white/75 sm:min-h-[6.5rem] lg:min-h-[5.5rem]">
-              {slide.body}
+              {copy.body}
             </p>
 
             <div className="mt-9 flex flex-wrap items-center gap-3">
               <a
-                href={slide.primary.href}
+                href={localize(slide.primary.href)}
                 className="group inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full bg-primary px-7 text-sm font-bold text-primary-foreground transition-all duration-200 ease-out hover:-translate-y-0.5 hover:bg-primary-dark"
               >
-                {slide.primary.label}
+                {copy.cta}
                 <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1" />
               </a>
               <a
-                href="/contact"
+                href={localize("/contact")}
                 className="group inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full border border-white/25 bg-white/[0.06] px-7 text-sm font-bold text-white backdrop-blur transition-all duration-200 ease-out hover:-translate-y-0.5 hover:border-white/50 hover:bg-white/[0.12]"
               >
-                Request a Project Assessment
+                {t.assessment}
                 <ArrowUpRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
               </a>
             </div>
@@ -219,15 +224,15 @@ export function Hero() {
         <dl
           className={`grid max-w-lg grid-cols-3 gap-x-6 border-t border-white/12 pt-6 ${CONTENT_COL}`}
         >
-          {PROOF.map((p) => (
+          {PROOF.map((p, pi) => (
             <div key={p.label} className="min-w-0">
-              <dt className="sr-only">{p.label}</dt>
+              <dt className="sr-only">{t.proof[pi] ?? p.label}</dt>
               <dd>
                 <span className="block font-display text-2xl font-extrabold leading-none text-white">
                   {p.value}
                 </span>
                 <span className="mt-2 block text-[calc(11*var(--desktop-px-unit))] font-semibold uppercase leading-tight tracking-wider text-white/55">
-                  {p.label}
+                  {t.proof[pi] ?? p.label}
                 </span>
               </dd>
             </div>
@@ -243,7 +248,7 @@ export function Hero() {
                   type="button"
                   onClick={() => go(i)}
                   aria-current={i === index ? "true" : undefined}
-                  aria-label={`Show ${s.nav} slide`}
+                  aria-label={t.showSlide(text(i).nav)}
                   className="group relative pb-2 text-[calc(13*var(--desktop-px-unit))] font-bold uppercase tracking-[0.16em] transition-colors"
                 >
                   <span
@@ -251,7 +256,7 @@ export function Hero() {
                       i === index ? "text-white" : "text-white/50 group-hover:text-white/80"
                     }
                   >
-                    {s.nav}
+                    {text(i).nav}
                   </span>
                   <span
                     aria-hidden
@@ -270,10 +275,12 @@ export function Hero() {
 
       {/* Crawlable copy for the non-active slides */}
       <div className="sr-only">
-        {SLIDES.filter((_, i) => i !== index).map((s) => (
+        {SLIDES.map((s, i) => ({ s, c: text(i), i }))
+          .filter(({ i }) => i !== index)
+          .map(({ s, c }) => (
           <div key={s.key}>
-            <h2>{`${s.title.join(" ")} ${s.accent}`}</h2>
-            <p>{s.body}</p>
+            <h2>{`${c.title.join(" ")} ${c.accent}`}</h2>
+            <p>{c.body}</p>
           </div>
         ))}
       </div>

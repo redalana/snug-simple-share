@@ -5,6 +5,8 @@ import { Link } from "@tanstack/react-router";
 import { Eyebrow } from "./Eyebrow";
 import { CLINICAL_SOLUTIONS } from "@/lib/clinical-solutions";
 import { SECTION_CONTAINER } from "./section-grid";
+import { useT } from "@/lib/i18n";
+import type { ClinicalSolution } from "@/lib/clinical-solutions";
 
 const EASE = [0.22, 1, 0.36, 1] as const;
 
@@ -19,7 +21,22 @@ export function ExperienceAbuFarha() {
   const reduce = useReducedMotion();
   const [activeId, setActiveId] = useState(CLINICAL_SOLUTIONS[0].id);
   const activeIndex = CLINICAL_SOLUTIONS.findIndex((s) => s.id === activeId);
-  const active = CLINICAL_SOLUTIONS[Math.max(activeIndex, 0)];
+  const c = useT().home.clinical;
+  const tr = (s: ClinicalSolution): ClinicalSolution => {
+    const x = c.items[s.id];
+    if (!x) return s;
+    return {
+      ...s,
+      tab: x.tab,
+      title: x.title,
+      description: x.description,
+      highlights: x.highlights,
+      note: x.note,
+      cta: { ...s.cta, label: x.cta },
+      image: { ...s.image, alt: x.alt },
+    };
+  };
+  const active = tr(CLINICAL_SOLUTIONS[Math.max(activeIndex, 0)]!);
 
   const move = (delta: number) => {
     const next = (activeIndex + delta + CLINICAL_SOLUTIONS.length) % CLINICAL_SOLUTIONS.length;
@@ -63,20 +80,20 @@ export function ExperienceAbuFarha() {
           transition={{ duration: 0.7, ease: EASE }}
           className="max-w-3xl"
         >
-          <Eyebrow index="04">Clinical Solutions</Eyebrow>
+          <Eyebrow index="04">{c.eyebrow}</Eyebrow>
           <h2
             id="clinical-solutions-heading"
             className="mt-6 font-display text-[3.1rem] font-extrabold leading-[1.04] tracking-[-0.03em] text-ink sm:text-[3.8rem]"
           >
             <Link
               to="/programs"
-              aria-label="Complete Care Pathways — view all clinical programs"
+              aria-label={c.linkAria}
               className="group inline-block rounded-lg transition-colors hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50 focus-visible:ring-offset-4"
             >
-              Complete Care
+              {c.titleA}
               <span className="mt-1 flex items-center gap-3 text-primary">
                 <span className="decoration-primary/40 decoration-2 underline-offset-8 group-hover:underline">
-                  Pathways.
+                  {c.titleB}
                 </span>
                 <ArrowRight
                   aria-hidden="true"
@@ -91,7 +108,7 @@ export function ExperienceAbuFarha() {
         {/* -------------------------------- Tabs ------------------------------- */}
         <div
           role="tablist"
-          aria-label="Clinical solution areas"
+          aria-label={c.tabsAria}
           className="mt-8 flex min-w-0 flex-wrap gap-2.5"
 
           onKeyDown={(e) => {
@@ -122,7 +139,7 @@ export function ExperienceAbuFarha() {
                     : "border-border/70 bg-white text-muted-foreground hover:-translate-y-0.5 hover:border-primary/35 hover:text-ink"
                 }`}
               >
-                {s.tab}
+                {tr(s).tab}
               </button>
             );
           })}

@@ -69,3 +69,20 @@ export function switchLocale(locale: Locale): void {
 }
 
 export { DEFAULT_LOCALE };
+
+// ---- Shared helpers for forms -------------------------------------------
+
+/** Country name in the page's language, from its ISO 3166 two-letter code. */
+export function countryNameIn(locale: Locale, iso2: string, fallback: string): string {
+  if (locale === "en") return fallback;
+  try {
+    return new Intl.DisplayNames([locale], { type: "region" }).of(iso2.toUpperCase()) ?? fallback;
+  } catch {
+    return fallback;
+  }
+}
+
+/** Visitor-facing text for a failed lead save, in the page's language. */
+export function leadFailureText(m: Messages, reason: "rate_limited" | "failed"): string {
+  return reason === "rate_limited" ? m.form.rateLimited : m.form.failed;
+}

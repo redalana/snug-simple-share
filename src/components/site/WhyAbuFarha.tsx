@@ -25,6 +25,7 @@ import { useCountUp } from "@/hooks/use-count-up";
 
 import heroImg from "@/assets/why-cathlab.jpg";
 import engineerImg from "@/assets/aftersales-remote-engineer.jpg";
+import { useT } from "@/lib/i18n";
 
 const EASE = [0.22, 1, 0.36, 1] as const;
 
@@ -45,7 +46,7 @@ const STATS: Stat[] = [
   { value: 10, suffix: "+", label: "Countries Served" },
 ];
 
-function StatBlock({ stat }: { stat: Stat }) {
+function StatBlock({ stat, label }: { stat: Stat; label: string }) {
   const { ref, value } = useCountUp(stat.value);
   return (
     <div className="flex min-w-0 flex-col justify-center px-2 py-4 text-center sm:py-6">
@@ -57,7 +58,7 @@ function StatBlock({ stat }: { stat: Stat }) {
       </span>
       <span className="mx-auto mt-3 h-[2px] w-8 rounded-full bg-primary/70" />
       <span className="mt-3 block text-[calc(13.5*var(--desktop-px-unit))] font-semibold leading-snug text-muted-foreground [hyphens:none] [word-break:normal]">
-        {stat.label}
+        {label}
       </span>
     </div>
   );
@@ -136,6 +137,7 @@ const PILLARS: Pillar[] = [
 /* --------------------------------- Section -------------------------------- */
 
 export function WhyAbuFarha() {
+  const w = useT().home.why;
   return (
     <section
       id="why"
@@ -146,24 +148,22 @@ export function WhyAbuFarha() {
         {/* --------------------------- BLOCK 1 — Hero -------------------------- */}
         <div className="grid grid-cols-1 items-start gap-10 lg:grid-cols-[minmax(0,45fr)_minmax(0,55fr)] lg:gap-14">
           <motion.div {...fade} transition={{ duration: 0.65, ease: EASE }} className="min-w-0">
-            <Eyebrow index="03">Why AbuFarha</Eyebrow>
+            <Eyebrow index="03">{w.eyebrow}</Eyebrow>
             <h2
               id="why-heading"
               className="mt-5 font-display text-[2.4rem] font-extrabold leading-[1.05] tracking-[-0.03em] text-ink sm:text-[3.1rem]"
             >
-              Engineering Confidence.
-              <span className="block text-primary">Clinical Excellence.</span>
+              {w.title}
+              <span className="block text-primary">{w.titleB}</span>
             </h2>
             <p className="mt-8 max-w-xl text-[calc(17*var(--desktop-px-unit))] leading-[1.7] text-muted-foreground">
-              Hospitals across Africa and the Middle East rely on us to supply, install and
-              commission advanced medical systems — then train their teams and support the
-              technology for its entire lifecycle.
+              {w.body}
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-4">
               <Button asChild size="lg" className="h-14 min-w-0 rounded-full px-8 text-base">
                 <Link to="/contact">
                   <Wrench aria-hidden="true" />
-                  Talk to an Engineer
+                  {w.engineer}
                 </Link>
               </Button>
               <Button
@@ -173,7 +173,7 @@ export function WhyAbuFarha() {
                 className="group h-14 min-w-0 rounded-full border-border bg-white px-8 text-base"
               >
                 <Link to="/services">
-                  Explore Services
+                  {w.services}
                   <ArrowRight
                     aria-hidden="true"
                     className="text-primary transition-transform duration-300 group-hover:translate-x-0.5"
@@ -183,13 +183,13 @@ export function WhyAbuFarha() {
             </div>
 
             <ul className="mt-9 grid max-w-xl gap-x-8 gap-y-3 border-t border-border/70 pt-8 sm:grid-cols-2">
-              {TRUST.map((t) => (
+              {TRUST.map((t, ti) => (
                 <li key={t} className="flex min-w-0 items-start gap-3">
                   <span className="mt-0.5 inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary">
                     <Check className="h-3 w-3" strokeWidth={3} aria-hidden="true" />
                   </span>
                   <span className="min-w-0 text-[calc(15*var(--desktop-px-unit))] font-semibold leading-snug text-ink">
-                    {t}
+                    {w.trust[ti] ?? t}
                   </span>
                 </li>
               ))}
@@ -205,7 +205,7 @@ export function WhyAbuFarha() {
             <div className="overflow-hidden rounded-3xl border border-border/70 bg-white shadow-(--shadow-panel)">
               <img
                 src={heroImg}
-                alt="AbuFarha biomedical engineers commissioning a cath lab system in a hospital suite"
+                alt={w.heroAlt}
                 loading="lazy"
                 decoding="async"
                 width={1200}
@@ -223,8 +223,8 @@ export function WhyAbuFarha() {
           className="mt-10 overflow-hidden rounded-3xl border border-border/70 bg-white p-4 shadow-(--shadow-panel) sm:p-6 lg:mt-14"
         >
           <div className="grid grid-cols-2 divide-y divide-border/60 sm:divide-y-0 lg:grid-cols-4 lg:divide-x">
-            {STATS.map((s) => (
-              <StatBlock key={s.label} stat={s} />
+            {STATS.map((s, si) => (
+              <StatBlock key={s.label} stat={s} label={w.stats[si] ?? s.label} />
             ))}
           </div>
         </motion.div>
@@ -233,10 +233,10 @@ export function WhyAbuFarha() {
         <motion.div {...fade} transition={{ duration: 0.6, ease: EASE }} className="mt-20 lg:mt-28">
           <div className="mx-auto max-w-2xl text-center">
             <div className="flex justify-center">
-              <Eyebrow align="center">Hospital Delivery Process</Eyebrow>
+              <Eyebrow align="center">{w.processEyebrow}</Eyebrow>
             </div>
             <h3 className="mt-5 font-display text-[1.9rem] font-extrabold leading-[1.12] tracking-[-0.02em] text-ink sm:text-[2.35rem]">
-              How every project is <span className="text-primary">delivered</span>.
+              {w.processA}<span className="text-primary">{w.processB}</span>.
             </h3>
           </div>
 
@@ -259,7 +259,7 @@ export function WhyAbuFarha() {
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <span className="mt-1.5 text-[calc(14*var(--desktop-px-unit))] font-bold leading-snug text-ink [hyphens:none] [word-break:normal]">
-                    {step.label}
+                    {w.process[i] ?? step.label}
                   </span>
                 </li>
               );
@@ -275,10 +275,10 @@ export function WhyAbuFarha() {
             className="mx-auto max-w-2xl text-center"
           >
             <div className="flex justify-center">
-              <Eyebrow align="center">Core Capabilities</Eyebrow>
+              <Eyebrow align="center">{w.capEyebrow}</Eyebrow>
             </div>
             <h3 className="mt-5 font-display text-[1.9rem] font-extrabold leading-[1.12] tracking-[-0.02em] text-ink sm:text-[2.35rem]">
-              One partner for the full <span className="text-primary">equipment lifecycle</span>.
+              {w.capA}<span className="text-primary">{w.capB}</span>.
             </h3>
           </motion.div>
 
@@ -296,10 +296,10 @@ export function WhyAbuFarha() {
                     <Icon className="h-8 w-8" strokeWidth={1.6} aria-hidden="true" />
                   </span>
                   <h4 className="mt-6 font-display text-[calc(19*var(--desktop-px-unit))] font-extrabold leading-tight tracking-[-0.01em] text-ink [overflow-wrap:anywhere]">
-                    {p.title}
+                    {w.pillars[i]?.[0] ?? p.title}
                   </h4>
                   <p className="mt-3 text-[calc(14.5*var(--desktop-px-unit))] leading-[1.65] text-muted-foreground">
-                    {p.copy}
+                    {w.pillars[i]?.[1] ?? p.copy}
                   </p>
                   <span className="mt-auto pt-6">
                     <span className="block h-[2px] w-10 rounded-full bg-primary transition-all duration-300 group-hover:w-16" />
@@ -318,7 +318,7 @@ export function WhyAbuFarha() {
         >
           <img
             src={engineerImg}
-            alt="AbuFarha field service engineer available to advise on system selection"
+            alt={w.helpAlt}
             loading="lazy"
             decoding="async"
             width={900}
@@ -327,17 +327,15 @@ export function WhyAbuFarha() {
           />
           <div className="flex min-w-0 flex-col justify-center bg-primary/4 p-8 sm:p-12 lg:p-14">
             <h3 className="font-display text-[1.75rem] font-extrabold leading-tight tracking-[-0.02em] text-ink sm:text-[2.1rem]">
-              Need Help Choosing the Right Medical System?
+              {w.helpTitle}
             </h3>
             <p className="mt-5 max-w-xl text-[calc(16*var(--desktop-px-unit))] leading-[1.7] text-muted-foreground">
-              Our biomedical and application engineers help you identify the most suitable
-              technology for your hospital or diagnostic center — based on clinical caseload, site
-              conditions, installation requirements and budget.
+              {w.helpBody}
             </p>
             <div className="mt-9 flex flex-wrap items-center gap-4">
               <Button asChild size="lg" className="group h-14 min-w-0 rounded-full px-8 text-base">
                 <Link to="/contact">
-                  Request Consultation
+                  {w.consult}
                   <ArrowRight
                     aria-hidden="true"
                     className="transition-transform duration-300 group-hover:translate-x-0.5"
@@ -352,7 +350,7 @@ export function WhyAbuFarha() {
               >
                 <Link to="/contact">
                   <Activity aria-hidden="true" className="text-primary" />
-                  Contact Our Team
+                  {w.team}
                 </Link>
               </Button>
             </div>

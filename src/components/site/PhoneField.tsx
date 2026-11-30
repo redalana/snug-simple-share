@@ -15,6 +15,7 @@ import { Popover, PopoverContent, PopoverTrigger, PopoverAnchor } from "@/compon
 import { Input } from "@/components/ui/input";
 import { cn } from "@/lib/utils";
 import { geoService } from "@/lib/services/geoService";
+import { countryNameIn, useLocale, useT } from "@/lib/i18n";
 
 type ParsedCountry = ReturnType<typeof parseCountry>;
 
@@ -38,6 +39,9 @@ interface PhoneFieldProps {
 
 export function PhoneField({ id, value, onChange, className, hasError, defaultCountry = "jo", detect = true, country: linkedCountry }: PhoneFieldProps) {
   const reduceMotion = useReducedMotion();
+  const pt = useT().form.phone;
+  const locale = useLocale();
+  const cn2 = (iso2: string, name: string) => countryNameIn(locale, iso2, name);
   const [open, setOpen] = useState(false);
   const [query, setQuery] = useState("");
   const [activeIndex, setActiveIndex] = useState(0);
@@ -92,6 +96,7 @@ export function PhoneField({ id, value, onChange, className, hasError, defaultCo
     return COUNTRIES.filter((c) => {
       return (
         c.name.toLowerCase().includes(q) ||
+        cn2(c.iso2, c.name).toLowerCase().includes(q) ||
         c.iso2.includes(q) ||
         (digits && c.dialCode.includes(digits)) ||
         `+${c.dialCode}`.includes(q)
@@ -175,10 +180,10 @@ export function PhoneField({ id, value, onChange, className, hasError, defaultCo
               type="button"
               aria-label={
                 ready
-                  ? `Selected country: ${country.name} (+${dialCode}). Change country`
+                  ? pt.selected(cn2(country.iso2, country.name), dialCode)
                   : status === "detecting"
-                    ? "Detecting your country. Choose country code"
-                    : "Choose country code"
+                    ? pt.detectingAria
+                    : pt.choose
               }
               className="flex shrink-0 items-center gap-2 border-r border-border/80 px-3 text-sm font-medium text-ink transition-colors duration-200 hover:bg-secondary/60 focus-visible:outline-none focus-visible:bg-secondary/70"
             >
@@ -196,7 +201,7 @@ export function PhoneField({ id, value, onChange, className, hasError, defaultCo
                     className={cn("h-4 w-4 text-muted-foreground", status === "detecting" && "animate-pulse")}
                     aria-hidden
                   />
-                  <span className="text-muted-foreground">{status === "detecting" ? "…" : "Code"}</span>
+                  <span className="text-muted-foreground">{status === "detecting" ? "…" : pt.code}</span>
                 </>
               )}
               <ChevronDown
@@ -230,8 +235,8 @@ export function PhoneField({ id, value, onChange, className, hasError, defaultCo
                         value={query}
                         onChange={(e) => setQuery(e.target.value)}
                         onKeyDown={onSearchKeyDown}
-                        placeholder="Search country, code or +dial"
-                        aria-label="Search countries"
+                        placeholder={pt.search}
+                        aria-label={pt.searchAria}
                         className="h-10 rounded-lg border-border bg-secondary/40 pl-9 text-sm focus-visible:border-primary focus-visible:bg-white focus-visible:ring-2 focus-visible:ring-primary/15"
                       />
                     </div>
@@ -243,7 +248,7 @@ export function PhoneField({ id, value, onChange, className, hasError, defaultCo
                   >
                     {filtered.length === 0 ? (
                       <p className="px-3 py-6 text-center text-sm text-muted-foreground">
-                        No countries found
+                        {pt.none}
                       </p>
                     ) : (
                       <div>
@@ -269,7 +274,7 @@ export function PhoneField({ id, value, onChange, className, hasError, defaultCo
                                 iso2={c.iso2}
                                 className="h-4 w-6 shrink-0 rounded-[calc(3*var(--desktop-px-unit))] object-cover shadow-sm"
                               />
-                              <span className="flex-1 truncate text-ink">{c.name}</span>
+                              <span className="flex-1 truncate text-ink">{cn2(c.iso2, c.name)}</span>
                               <span className="tabular-nums text-xs text-muted-foreground">
                                 +{c.dialCode}
                               </span>
@@ -291,7 +296,7 @@ export function PhoneField({ id, value, onChange, className, hasError, defaultCo
             type="tel"
             inputMode="tel"
             autoComplete="tel"
-            aria-label="Phone number"
+            aria-label={pt.number}
             value={inputValue}
             onChange={handlePhoneValueChange}
             readOnly={!ready}
@@ -303,8 +308,8 @@ export function PhoneField({ id, value, onChange, className, hasError, defaultCo
               ready
                 ? formatExample(country.iso2, dialCode)
                 : status === "detecting"
-                  ? "Detecting country…"
-                  : "Choose a country code first"
+                  ? pt.detecting
+                  : pt.chooseFirst
             }
             className="w-full min-w-0 bg-transparent px-3.5 text-sm text-ink outline-none placeholder:text-muted-foreground/70"
           />

@@ -14,6 +14,7 @@ import philips from "@/assets/brands/philips.png";
 import richardWolf from "@/assets/brands/richard-wolf.png";
 import shimadzu from "@/assets/brands/shimadzu.png";
 import siemens from "@/assets/brands/siemens.png";
+import { useT } from "@/lib/i18n";
 
 /**
  * Trusted Brands — enterprise logo marquee.
@@ -75,23 +76,25 @@ function LogoItem({ brand }: { brand: Brand }) {
 }
 
 export function BrandsMarquee() {
+  const all = useT();
+  const t = all.home.brands;
   const loop = [...BRANDS, ...BRANDS];
   return (
     <section id="brands" className="border-y border-border bg-white py-14">
       <div className="mx-auto max-w-[100rem] px-6 lg:px-10">
         <div className="text-center">
           <div className="flex justify-center">
-            <Eyebrow align="center">Trusted by World-Leading Medical Manufacturers</Eyebrow>
+            <Eyebrow align="center">{t.eyebrow}</Eyebrow>
           </div>
           <h2 className="mx-auto mt-3 max-w-2xl font-display text-[1.7rem] font-extrabold leading-[1.1] tracking-[-0.02em] text-ink sm:text-[2.1rem]">
-            Trusted Brands
+            {t.title}
           </h2>
         </div>
       </div>
 
       <div
         className="marquee-mask group relative mt-8 overflow-hidden"
-        aria-label="Trusted medical technology brands"
+        aria-label={t.aria}
       >
         <ul
           className="animate-marquee flex w-max items-center gap-x-10 whitespace-nowrap sm:gap-x-14 lg:gap-x-[72px] group-hover:[animation-play-state:paused]"
@@ -110,7 +113,7 @@ export function BrandsMarquee() {
           to="/brands"
           className="inline-flex items-center gap-2 rounded-full border border-primary/50 px-7 py-3 text-sm font-semibold text-primary transition hover:-translate-y-0.5 hover:bg-primary hover:text-primary-foreground"
         >
-          View All Brands <ArrowRight className="h-4 w-4" />
+          {all.header.viewAllBrands} <ArrowRight className="h-4 w-4" />
         </Link>
       </div>
     </section>

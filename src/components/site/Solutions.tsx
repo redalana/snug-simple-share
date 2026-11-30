@@ -19,6 +19,7 @@ import {
 import type { LucideIcon } from "lucide-react";
 import { Eyebrow } from "./Eyebrow";
 import { setActiveCategoryId } from "@/lib/solutions-category";
+import { useLocalizeHref, useT } from "@/lib/i18n";
 import cathlab from "@/assets/hero-cathlab.jpg";
 import mri from "@/assets/sol-mri.jpg";
 import ct from "@/assets/sol-ct.jpg";
@@ -214,7 +215,21 @@ export function Solutions() {
   const [activeIndex, setActiveIndex] = useState(0);
   const [paused, setPaused] = useState(false);
   const [cycleKey, setCycleKey] = useState(0);
-  const active = CATEGORIES[activeIndex];
+  const t = useT().home.solutions;
+  const localize = useLocalizeHref();
+  const tr = (c: Category): Category => {
+    const x = t.items[c.id];
+    if (!x) return c;
+    return {
+      ...c,
+      nav: x.nav,
+      title: x.title,
+      desc: x.desc,
+      capabilities: x.capabilities,
+      meta: c.meta.map((m, mi) => ({ label: t.metaLabels[mi] ?? m.label, value: x.meta[mi] ?? m.value })),
+    };
+  };
+  const active = tr(CATEGORIES[activeIndex]!);
   const activeId = active.id;
   const resumeTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
 
@@ -322,16 +337,16 @@ export function Solutions() {
         {/* Heading */}
         <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
           <div>
-            <Eyebrow index="01">Explore Our Categories</Eyebrow>
+            <Eyebrow index="01">{t.eyebrow}</Eyebrow>
             <h2 className="mt-4 max-w-2xl font-display text-[2rem] font-extrabold leading-[1.1] tracking-[-0.02em] text-ink sm:text-[2.55rem]">
-              Advanced Medical Technologies for Every Specialty
+              {t.title}
             </h2>
           </div>
           <a
-            href="/contact"
+            href={localize("/contact")}
             className="group inline-flex items-center gap-2 text-sm font-bold text-primary"
           >
-            View All Categories
+            {t.viewAll}
             <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
           </a>
         </div>
@@ -341,7 +356,7 @@ export function Solutions() {
           {/* left control */}
           <button
             type="button"
-            aria-label="Scroll categories left"
+            aria-label={t.scrollLeft}
             onClick={() => scrollNav(-1)}
             disabled={!canScrollLeft}
             className="absolute left-0 top-1/2 z-20 hidden h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border border-border bg-background text-ink shadow-[0_6px_16px_-8px_rgba(15,23,42,0.35)] transition-all duration-200 hover:-translate-y-1/2 hover:scale-105 hover:shadow-[0_10px_22px_-10px_rgba(15,23,42,0.45)] disabled:pointer-events-none disabled:opacity-0 lg:flex"
@@ -351,7 +366,7 @@ export function Solutions() {
           {/* right control */}
           <button
             type="button"
-            aria-label="Scroll categories right"
+            aria-label={t.scrollRight}
             onClick={() => scrollNav(1)}
             disabled={!canScrollRight}
             className="absolute right-0 top-1/2 z-20 hidden h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border border-border bg-background text-ink shadow-[0_6px_16px_-8px_rgba(15,23,42,0.35)] transition-all duration-200 hover:-translate-y-1/2 hover:scale-105 hover:shadow-[0_10px_22px_-10px_rgba(15,23,42,0.45)] disabled:pointer-events-none disabled:opacity-0 lg:flex"
@@ -409,7 +424,7 @@ export function Solutions() {
                       />
                     </span>
                     <span className={`relative z-10 ${isActive ? "font-bold text-ink" : ""}`}>
-                      {c.nav}
+                      {tr(c).nav}
                     </span>
 
                     {/* hover underline hint */}
@@ -464,7 +479,7 @@ export function Solutions() {
                 className="flex h-full flex-col will-change-[opacity,transform]"
               >
                 <span className="text-[calc(10*var(--desktop-px-unit))] font-medium uppercase tracking-[0.28em] text-primary">
-                  Featured Category
+                  {t.featured}
                 </span>
                 <h3 className="mt-3.5 font-display text-[2.35rem] font-black leading-[0.98] tracking-[-0.03em] text-ink sm:text-[3rem]">
                   {active.title}
@@ -517,17 +532,17 @@ export function Solutions() {
 
                 <div className="mt-9 flex flex-wrap gap-3">
                   <a
-                    href="/contact"
+                    href={localize("/contact")}
                     className="group inline-flex items-center gap-2 rounded-full bg-primary px-7 py-3.5 text-sm font-bold text-primary-foreground shadow-[0_12px_28px_-10px_var(--color-primary)] transition-all duration-300 hover:bg-primary-dark hover:shadow-[0_18px_38px_-12px_var(--color-primary)] hover:-translate-y-0.5"
                   >
-                    Explore {active.nav}
+                    {t.explore(active.nav)}
                     <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                   </a>
                   <a
-                    href="/contact"
+                    href={localize("/contact")}
                     className="inline-flex items-center gap-2 rounded-full border border-border/70 px-7 py-3.5 text-sm font-semibold text-ink/80 transition-all duration-300 hover:border-ink/25 hover:bg-secondary/40 hover:text-ink"
                   >
-                    Talk to a Specialist
+                    {t.specialist}
                   </a>
                 </div>
               </motion.div>

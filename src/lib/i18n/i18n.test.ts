@@ -50,17 +50,33 @@ describe("automatic language choice", () => {
 });
 
 describe("translations stay complete", () => {
-  const keys = (o: object, p = ""): string[] =>
-    Object.entries(o).flatMap(([k, v]) =>
-      v && typeof v === "object" ? keys(v as object, `${p}${k}.`) : [`${p}${k}`],
-    );
+  // An empty object in English is a translation overlay (keyed by an id or by
+  // the English option value); only French and Spanish fill it.
+  const keys = (o: object, ref: object | undefined, p = ""): string[] =>
+    Object.entries(o).flatMap(([k, v]) => {
+      const r = ref ? (ref as Record<string, unknown>)[k] : undefined;
+      if (r && typeof r === "object" && !Array.isArray(r) && Object.keys(r).length === 0) return [`${p}${k}`];
+      return v && typeof v === "object" ? keys(v as object, r as object | undefined, `${p}${k}.`) : [`${p}${k}`];
+    });
+  const get = (dict: object, k: string) =>
+    k.split(".").reduce<unknown>((o, part) => (o as Record<string, unknown>)[part], dict);
+
   test("French and Spanish have every English key and no empty text", () => {
-    const want = keys(en).sort();
+    const want = keys(en, en).sort();
     for (const dict of [fr, es]) {
-      expect(keys(dict).sort()).toEqual(want);
-      for (const k of keys(dict)) {
-        const v = k.split(".").reduce<unknown>((o, part) => (o as Record<string, unknown>)[part], dict);
+      expect(keys(dict, en).sort()).toEqual(want);
+      for (const k of keys(dict, en)) {
+        const v = get(dict, k);
         if (typeof v === "string") expect(v.trim() === "").toBe(false);
+      }
+    }
+  });
+
+  test("arrays line up with English item for item", () => {
+    for (const dict of [fr, es]) {
+      for (const k of keys(en, en)) {
+        const v = get(en, k);
+        if (Array.isArray(v)) expect((get(dict, k) as unknown[]).length).toBe(v.length);
       }
     }
   });

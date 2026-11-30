@@ -29,6 +29,7 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select";
+import { leadFailureText, useT, type Messages } from "@/lib/i18n";
 
 type DynField = { name: string; label: string; placeholder: string };
 
@@ -94,21 +95,22 @@ const DYNAMIC_FIELDS: Record<string, DynField[]> = {
   ],
 };
 
-const schema = z.object({
-  fullName: z.string().trim().min(1, "Please enter your full name").max(120),
-  customerType: z.string().min(1, "Please select who you are"),
-  interest: z.string().min(1, "Please select an area of interest"),
-  email: z.string().trim().email("Enter a valid email address").max(255),
+const makeSchema = (c: Messages["contactForm"], f: Messages["form"]) =>
+  z.object({
+  fullName: z.string().trim().min(1, c.errName).max(120),
+  customerType: z.string().min(1, c.errType),
+  interest: z.string().min(1, c.errInterest),
+  email: z.string().trim().email(f.emailInvalid).max(255),
   whatsapp: z
     .string()
     .trim()
-    .min(1, "Enter your WhatsApp number")
-    .refine((v) => isValidPhoneNumber(v), "Enter a valid phone number for the selected country"),
+    .min(1, c.errWhatsapp)
+    .refine((v) => isValidPhoneNumber(v), f.phoneInvalid),
 
-  message: z.string().trim().min(1, "Please add a short message").max(1000),
+  message: z.string().trim().min(1, c.errMessage).max(1000),
   consent: z
     .boolean()
-    .refine((v) => v === true, "Please accept the Privacy Policy so we can contact you."),
+    .refine((v) => v === true, c.errConsent),
 });
 
 const TRUST = [
@@ -146,6 +148,18 @@ function autoCompleteFor(name: string): string {
 }
 
 export function ContactForm() {
+  const m = useT();
+  const c = m.contactForm;
+  const schema = makeSchema(c, m.form);
+  const fieldText = (type: string, f: DynField): [string, string] => {
+    const key =
+      type === "Other" && f.name === "orgName"
+        ? "orgNameOther"
+        : (type === "Distributor" || type === "Dealer") && f.name === "country"
+          ? "countryOp"
+          : f.name;
+    return c.fields[key] ?? [f.label, f.placeholder];
+  };
   const reduceMotion = useReducedMotion();
   const [customerType, setCustomerType] = useState("");
   const [interest, setInterest] = useState("");
@@ -183,7 +197,7 @@ export function ContactForm() {
       const next: Record<string, string> = {};
       for (const issue of result.error.issues) next[issue.path[0] as string] = issue.message;
       setErrors(next);
-      toast.error("Please complete the required fields.");
+      toast.error(c.incomplete);
       return;
     }
     setErrors({});
@@ -208,17 +222,17 @@ export function ContactForm() {
         },
       });
       if (!result.ok) {
-        toast.error(result.message);
+        toast.error(leadFailureText(m, result.reason));
         setSubmitting(false);
         return;
       }
-      toast.success("Thank you — our team will reach out shortly.");
+      toast.success(c.success);
       setValues({});
       setCustomerType("");
       setInterest("");
       setConsent(false);
     } catch {
-      toast.error("Something went wrong sending your request. Please try again.");
+      toast.error(c.error);
     } finally {
       setSubmitting(false);
     }
@@ -281,26 +295,25 @@ export function ContactForm() {
           </svg>
 
           <div className="relative">
-            <Eyebrow index="07">Start the Conversation</Eyebrow>
+            <Eyebrow index="07">{c.eyebrow}</Eyebrow>
             <h2 className="mt-6 font-display text-[2rem] font-extrabold leading-[1.1] tracking-[-0.02em] text-ink sm:text-[2.55rem]">
-              Let&apos;s discuss your hospital&apos;s
+              {c.titleA}
               <br />
-              <span className="text-primary">next project.</span>
+              <span className="text-primary">{c.titleB}</span>
             </h2>
             <p className="mt-6 max-w-sm text-[calc(15*var(--desktop-px-unit))] leading-[1.85] text-muted-foreground">
-              Tell us about your specialty, clinical objectives or upcoming healthcare project, and
-              our specialists will recommend the most suitable solution.
+              {c.body}
             </p>
 
             {/* trust indicators */}
             <ul className="mt-10 grid max-w-md gap-y-3.5 border-t border-border pt-8 sm:grid-cols-2">
-              {TRUST.map((t) => (
+              {TRUST.map((t, ti) => (
                 <li key={t.label} className="group flex items-center gap-3">
                   <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary transition-colors duration-200 group-hover:bg-primary/15">
                     <t.icon className="h-4 w-4" strokeWidth={2} />
                   </span>
                   <span className="text-[calc(13*var(--desktop-px-unit))] font-medium leading-tight text-ink">
-                    {t.label}
+                    {c.trust[ti] ?? t.label}
                   </span>
                 </li>
               ))}
@@ -329,7 +342,7 @@ export function ContactForm() {
                 htmlFor="fullName"
                 className="text-[calc(13*var(--desktop-px-unit))] font-semibold text-ink"
               >
-                Full Name <span className="text-primary">*</span>
+                {c.fullName} <span className="text-primary">*</span>
               </Label>
               <Input
                 id="fullName"
@@ -338,7 +351,7 @@ export function ContactForm() {
                 aria-invalid={!!errors.fullName}
                 aria-describedby={errors.fullName ? "fullName-error" : undefined}
                 className={inputCls}
-                placeholder="e.g. Dr. Omar AbuFarha"
+                placeholder={c.fullNamePh}
                 value={values.fullName ?? ""}
                 onChange={(e) => setField("fullName", e.target.value)}
               />
@@ -359,7 +372,7 @@ export function ContactForm() {
                 htmlFor="customerType"
                 className="text-[calc(13*var(--desktop-px-unit))] font-semibold text-ink"
               >
-                I am a… <span className="text-primary">*</span>
+                {c.iAm} <span className="text-primary">*</span>
               </Label>
               <Select
                 value={customerType}
@@ -369,12 +382,12 @@ export function ContactForm() {
                 }}
               >
                 <SelectTrigger id="customerType" className={selectCls}>
-                  <SelectValue placeholder="Select your profile" />
+                  <SelectValue placeholder={c.profilePh} />
                 </SelectTrigger>
                 <SelectContent>
                   {CUSTOMER_TYPES.map((t) => (
                     <SelectItem key={t} value={t}>
-                      {t}
+                      {c.types[t] ?? t}
                     </SelectItem>
                   ))}
                 </SelectContent>
@@ -400,7 +413,7 @@ export function ContactForm() {
                           htmlFor={f.name}
                           className="text-[calc(13*var(--desktop-px-unit))] font-semibold text-ink"
                         >
-                          {f.label}
+                          {fieldText(customerType, f)[0]}
                         </Label>
                         <Input
                           id={f.name}
@@ -409,7 +422,7 @@ export function ContactForm() {
                           aria-invalid={!!errors[f.name]}
                           aria-describedby={errors[f.name] ? `${f.name}-error` : undefined}
                           className={inputCls}
-                          placeholder={f.placeholder}
+                          placeholder={fieldText(customerType, f)[1]}
                           value={values[f.name] ?? ""}
                           onChange={(e) => setField(f.name, e.target.value)}
                         />
@@ -435,7 +448,7 @@ export function ContactForm() {
                 htmlFor="interest"
                 className="text-[calc(13*var(--desktop-px-unit))] font-semibold text-ink"
               >
-                I&apos;m interested in <span className="text-primary">*</span>
+                {c.interested} <span className="text-primary">*</span>
               </Label>
               <Select
                 value={interest}
@@ -450,12 +463,12 @@ export function ContactForm() {
                   aria-describedby={errors.interest ? "interest-error" : undefined}
                   className={selectCls}
                 >
-                  <SelectValue placeholder="Select a solution" />
+                  <SelectValue placeholder={c.solutionPh} />
                 </SelectTrigger>
                 <SelectContent>
                   {INTERESTS.map((t) => (
                     <SelectItem key={t} value={t}>
-                      {t}
+                      {c.interests[t] ?? t}
                     </SelectItem>
                   ))}
                 </SelectContent>
@@ -478,7 +491,7 @@ export function ContactForm() {
                   htmlFor="email"
                   className="text-[calc(13*var(--desktop-px-unit))] font-semibold text-ink"
                 >
-                  Email <span className="text-primary">*</span>
+                  {c.email} <span className="text-primary">*</span>
                 </Label>
                 <Input
                   id="email"
@@ -504,7 +517,7 @@ export function ContactForm() {
                   htmlFor="whatsapp"
                   className="text-[calc(13*var(--desktop-px-unit))] font-semibold text-ink"
                 >
-                  WhatsApp <span className="text-primary">*</span>
+                  {c.whatsapp} <span className="text-primary">*</span>
                 </Label>
                 <PhoneField
                   id="whatsapp"
@@ -529,7 +542,7 @@ export function ContactForm() {
                 htmlFor="message"
                 className="text-[calc(13*var(--desktop-px-unit))] font-semibold text-ink"
               >
-                Message <span className="text-primary">*</span>
+                {c.message} <span className="text-primary">*</span>
               </Label>
               <Textarea
                 id="message"
@@ -538,7 +551,7 @@ export function ContactForm() {
                 aria-invalid={!!errors.message}
                 aria-describedby={errors.message ? "message-error" : undefined}
                 className="resize-none rounded-xl border-border bg-secondary/30 transition-all duration-200 hover:border-primary/40 focus-visible:border-primary focus-visible:bg-white focus-visible:ring-4 focus-visible:ring-primary/10"
-                placeholder="Tell us about your project, requirements or timeline…"
+                placeholder={c.messagePh}
                 value={values.message ?? ""}
                 onChange={(e) => setField("message", e.target.value)}
               />
@@ -578,10 +591,9 @@ export function ContactForm() {
                   }}
                 />
                 <span>
-                  I agree that AbuFarha Medical may store my details and contact me about this
-                  enquiry, as described in the{" "}
+                  {c.consentA}{" "}
                   <Link to="/privacy-policy" className="font-semibold text-primary hover:underline">
-                    Privacy Policy
+                    {c.privacy}
                   </Link>
                   . <span className="text-primary">*</span>
                 </span>
@@ -603,7 +615,7 @@ export function ContactForm() {
               transition={{ type: "spring", stiffness: 400, damping: 24 }}
               className="group mt-8 inline-flex w-full items-center justify-center gap-2.5 rounded-full bg-primary px-8 py-4 text-sm font-bold text-primary-foreground shadow-[0_20px_44px_-16px_var(--primary)] transition-colors duration-200 hover:bg-primary-dark focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-primary/30 disabled:opacity-60"
             >
-              {submitting ? "Sending…" : "Request Project Consultation"}
+              {submitting ? m.form.sending : c.submit}
               {submitting ? (
                 <Send className="h-4 w-4 animate-pulse" />
               ) : (
@@ -613,13 +625,13 @@ export function ContactForm() {
 
             {/* response assurance */}
             <ul className="mt-6 grid gap-2.5 border-t border-border pt-5">
-              {REASSURANCE.map((r) => (
+              {REASSURANCE.map((r, ri) => (
                 <li
                   key={r.label}
                   className="flex items-center gap-2.5 text-xs text-muted-foreground"
                 >
                   <r.icon className="h-3.5 w-3.5 shrink-0 text-primary" strokeWidth={2} />
-                  {r.label}
+                  {c.reassurance[ri] ?? r.label}
                 </li>
               ))}
             </ul>

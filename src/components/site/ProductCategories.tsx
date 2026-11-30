@@ -3,6 +3,7 @@ import { ArrowUpRight } from "lucide-react";
 import { Link } from "@tanstack/react-router";
 
 import { Eyebrow } from "./Eyebrow";
+import { useLocale, useT } from "@/lib/i18n";
 
 import cathlab from "@/assets/hero-cathlab.jpg";
 import des from "@/assets/sol-des.jpg";
@@ -87,6 +88,11 @@ const CATEGORIES: Category[] = [
  * family to its dedicated landing page.
  */
 export function ProductCategories() {
+  const all = useT();
+  const t = all.home.categoriesSection;
+  const slugOf = (href: string) => href.split("/").pop() ?? "";
+  const catNames: Record<string, string> = all.categories;
+  const isEn = useLocale() === "en";
   return (
     <section
       id="our-categories"
@@ -95,16 +101,15 @@ export function ProductCategories() {
     >
       <div className="mx-auto max-w-[100rem] px-6 lg:px-10">
         <div className="max-w-[52ch]">
-          <Eyebrow>Our Categories</Eyebrow>
+          <Eyebrow>{t.eyebrow}</Eyebrow>
           <h2
             id="our-categories-heading"
             className="mt-4 font-display text-[2rem] font-extrabold leading-[1.08] tracking-[-0.02em] text-ink sm:text-[2.45rem]"
           >
-            Explore our medical equipment categories
+            {t.title}
           </h2>
           <p className="mt-4 text-base leading-[1.7] text-muted-foreground/90">
-            Certified imaging, interventional and diagnostic technologies — each supplied,
-            installed, commissioned and supported by our biomedical engineering team.
+            {t.body}
           </p>
         </div>
 
@@ -125,7 +130,7 @@ export function ProductCategories() {
                 <div className="relative aspect-4/3 w-full overflow-hidden bg-secondary">
                   <img
                     src={c.image}
-                    alt={c.alt}
+                    alt={isEn ? c.alt : (t.alts[slugOf(c.href)] ?? c.alt)}
                     width={800}
                     height={600}
                     loading="lazy"
@@ -137,7 +142,7 @@ export function ProductCategories() {
                   <span className="block h-[3px] w-8 rounded-full bg-primary transition-all duration-300 ease-out group-hover:w-14" />
                   <span className="flex min-w-0 items-start gap-1.5">
                     <span className="line-clamp-2 min-h-[2.6em] min-w-0 text-sm font-bold leading-[1.3] text-ink [overflow-wrap:anywhere]">
-                      {c.title}
+                      {isEn ? c.title : (catNames[slugOf(c.href)] ?? c.title)}
                     </span>
                     <ArrowUpRight className="mt-0.5 h-4 w-4 shrink-0 text-primary opacity-0 transition-all duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:opacity-100" />
                   </span>

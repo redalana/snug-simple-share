@@ -23,6 +23,7 @@ import { PRODUCTS } from "@/lib/products";
 import { onOpenQuoteModal, emitQuoteModalState, type QuoteContext } from "@/lib/quote-modal";
 import { submitLead } from "@/lib/leads.functions";
 import { geoService } from "@/lib/services/geoService";
+import { countryNameIn, leadFailureText, useLocale, useLocalizeHref, useT } from "@/lib/i18n";
 
 const COUNTRIES = defaultCountries.map(parseCountry).sort((a, b) => a.name.localeCompare(b.name));
 
@@ -85,6 +86,11 @@ export function QuoteModal() {
   const [email, setEmail] = useState("");
   const [interest, setInterest] = useState<string>("");
   const [product, setProduct] = useState("");
+  const m = useT();
+  const q = m.quote;
+  const locale = useLocale();
+  const localize = useLocalizeHref();
+  const cname = (iso2: string, name: string) => countryNameIn(locale, iso2, name);
   const [message, setMessage] = useState("");
   const [contact, setContact] = useState<Contact>("email");
 
@@ -131,11 +137,16 @@ export function QuoteModal() {
   }, [open]);
 
   const filteredCountries = useMemo(() => {
-    const q = countryQuery.trim().toLowerCase();
-    if (!q) return COUNTRIES;
+    const qq = countryQuery.trim().toLowerCase();
+    if (!qq) return COUNTRIES;
     return COUNTRIES.filter(
-      (c) => c.name.toLowerCase().includes(q) || c.iso2.includes(q) || c.dialCode.includes(q),
+      (c) =>
+        c.name.toLowerCase().includes(qq) ||
+        cname(c.iso2, c.name).toLowerCase().includes(qq) ||
+        c.iso2.includes(qq) ||
+        c.dialCode.includes(qq),
     );
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [countryQuery]);
 
   const productPool = useMemo(() => {
@@ -165,11 +176,12 @@ export function QuoteModal() {
   const emailValid = EMAIL_RE.test(email.trim());
   const phoneValid = phone.replace(/\D/g, "").length >= 7;
   const orgField = ORG_FIELD[profile] ?? {
-    label: "Hospital / Company",
-    placeholder: "Hospital or Company Name",
+    label: q.orgDefault[0],
+    placeholder: q.orgDefault[1],
   };
-  const orgLabel = orgField.label;
-  const orgPlaceholder = orgField.placeholder;
+  const orgText = q.orgFields[profile];
+  const orgLabel = orgText?.[0] ?? orgField.label;
+  const orgPlaceholder = orgText?.[1] ?? orgField.placeholder;
   const isValid =
     name.trim().length >= 2 &&
     !!profile &&
@@ -202,7 +214,10 @@ export function QuoteModal() {
           interest,
           product: product.trim(),
           preferredContact: contact,
-          message: ctx.source ? `Opened from: ${ctx.source}` : "",
+          message: [message.trim(), ctx.source ? `Opened from: ${ctx.source}` : ""]
+            .filter(Boolean)
+            .join("\n\n")
+            .slice(0, 2000),
           consent: true,
           pagePath: typeof window !== "undefined" ? window.location.pathname : "",
           botField,
@@ -210,12 +225,12 @@ export function QuoteModal() {
       });
       if (!result.ok) {
         setSubmitting(false);
-        toast.error(result.message);
+        toast.error(leadFailureText(m, result.reason));
         return;
       }
     } catch {
       setSubmitting(false);
-      toast.error("Something went wrong sending your request. Please try again.");
+      toast.error(q.error);
       return;
     }
     setSubmitting(false);
@@ -260,14 +275,13 @@ export function QuoteModal() {
         {/* HEADER */}
         <div className="relative shrink-0 border-b border-border/60 px-5 pb-4 pt-5 sm:px-9 sm:pb-5 sm:pt-6 sm:[@media(max-height:820px)]:pb-4 sm:[@media(max-height:820px)]:pt-4">
           <div className="inline-flex items-center gap-2 rounded-full bg-primary/10 px-3 py-1.5 text-[10px] font-bold uppercase tracking-[0.22em] text-primary">
-            <FileText className="h-3 w-3" /> Quotation Request
+            <FileText className="h-3 w-3" /> {q.badge}
           </div>
           <DialogTitle className="mt-3 font-display text-[22px] font-extrabold leading-tight tracking-tight text-foreground sm:text-[30px]">
-            Request a Quote
+            {q.title}
           </DialogTitle>
           <DialogDescription className="mt-1.5 max-w-2xl text-[13px] leading-relaxed text-muted-foreground sm:text-[13.5px]">
-            Tell us about your healthcare project and our specialists will prepare the best
-            quotation for your requirements.
+            {q.body}
           </DialogDescription>
         </div>
 
@@ -283,7 +297,7 @@ export function QuoteModal() {
                 {/* Full Name — always rendered, never replaced. */}
                 <div>
                   <label htmlFor="qm-name" className={fieldLabel}>
-                    Full Name *
+                    {q.fullName}
                   </label>
                   <input
                     id="qm-name"
@@ -294,15 +308,15 @@ export function QuoteModal() {
                     onBlur={() => markTouched("name")}
                     aria-invalid={showError("name", name.trim().length < 2)}
                     className={fieldInput(showError("name", name.trim().length < 2))}
-                    placeholder="Dr. Ahmed Hassan"
+                    placeholder={q.namePh}
                   />
                   {showError("name", name.trim().length < 2) && (
-                    <p className={errText}>Please enter your full name.</p>
+                    <p className={errText}>{q.errName}</p>
                   )}
                 </div>
 
                 <div>
-                  <span className={fieldLabel}>I am a *</span>
+                  <span className={fieldLabel}>{q.iAm}</span>
                   <Popover open={profileOpen} onOpenChange={setProfileOpen}>
                     <PopoverTrigger asChild>
                       <button
@@ -310,10 +324,10 @@ export function QuoteModal() {
                         onClick={() => markTouched("profile")}
                         className={`${fieldInput(showError("profile", !profile))} flex items-center justify-between text-left`}
                         aria-haspopup="listbox"
-                        aria-label="Organization type"
+                        aria-label={q.orgType}
                       >
                         <span className={profile ? "text-foreground" : "text-muted-foreground/60"}>
-                          {profile || "Select organization type"}
+                          {profile ? (q.profiles[profile] ?? profile) : q.orgTypePh}
                         </span>
                         <ChevronDown className="h-4 w-4 text-muted-foreground" />
                       </button>
@@ -333,7 +347,7 @@ export function QuoteModal() {
                               }}
                               className="flex w-full items-center justify-between rounded-md px-3 py-2 text-left text-sm transition-colors hover:bg-secondary"
                             >
-                              {p}
+                              {q.profiles[p] ?? p}
                               {p === profile && <Check className="h-4 w-4 text-primary" />}
                             </button>
                           </li>
@@ -342,7 +356,7 @@ export function QuoteModal() {
                     </PopoverContent>
                   </Popover>
                   {showError("profile", !profile) && (
-                    <p className={errText}>Please select your organization type.</p>
+                    <p className={errText}>{q.errProfile}</p>
                   )}
                 </div>
 
@@ -363,13 +377,13 @@ export function QuoteModal() {
                     placeholder={orgPlaceholder}
                   />
                   {showError("org", org.trim().length < 2) && (
-                    <p className={errText}>Please enter your organization.</p>
+                    <p className={errText}>{q.errOrg}</p>
                   )}
                 </div>
 
                 <div>
                   <label htmlFor="qm-department" className={fieldLabel}>
-                    Department
+                    {q.department}
                   </label>
                   <input
                     id="qm-department"
@@ -377,20 +391,20 @@ export function QuoteModal() {
                     value={department}
                     onChange={(e) => setDepartment(e.target.value)}
                     className={fieldInput(false)}
-                    placeholder="Radiology, Cardiology, Biomedical…"
+                    placeholder={q.departmentPh}
                   />
                 </div>
 
                 <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 [@media(max-height:800px)]:gap-3">
                   <div className="min-w-0">
-                    <span className={fieldLabel}>Country *</span>
+                    <span className={fieldLabel}>{q.country}</span>
                     <Popover open={countryOpen} onOpenChange={setCountryOpen}>
                       <PopoverTrigger asChild>
                         <button
                           type="button"
                           className={`${fieldInput(false)} flex items-center justify-between gap-2 text-left`}
                           aria-haspopup="listbox"
-                          aria-label="Select country"
+                          aria-label={q.selectCountry}
                         >
                           <span className="flex min-w-0 items-center gap-2">
                             {activeCountry ? (
@@ -400,12 +414,12 @@ export function QuoteModal() {
                                   style={{ width: 22, height: 22 }}
                                 />
                                 <span className="truncate text-sm font-medium">
-                                  {activeCountry.name}
+                                  {cname(activeCountry.iso2, activeCountry.name)}
                                 </span>
                               </>
                             ) : (
                               <span className="truncate text-sm text-muted-foreground">
-                                Select country
+                                {q.selectCountry}
                               </span>
                             )}
                           </span>
@@ -422,8 +436,8 @@ export function QuoteModal() {
                             autoFocus
                             value={countryQuery}
                             onChange={(e) => setCountryQuery(e.target.value)}
-                            placeholder="Search country"
-                            aria-label="Search country"
+                            placeholder={q.searchCountry}
+                            aria-label={q.searchCountry}
                             className="h-8 flex-1 bg-transparent text-sm outline-none"
                           />
                         </div>
@@ -441,7 +455,7 @@ export function QuoteModal() {
                                 className="flex w-full items-center gap-2.5 px-3 py-2 text-left text-sm transition-colors hover:bg-secondary"
                               >
                                 <FlagImage iso2={c.iso2} style={{ width: 20, height: 20 }} />
-                                <span className="flex-1">{c.name}</span>
+                                <span className="flex-1">{cname(c.iso2, c.name)}</span>
                                 <span className="text-xs text-muted-foreground">+{c.dialCode}</span>
                                 {c.iso2 === country && <Check className="h-4 w-4 text-primary" />}
                               </button>
@@ -449,7 +463,7 @@ export function QuoteModal() {
                           ))}
                           {filteredCountries.length === 0 && (
                             <li className="px-3 py-4 text-center text-xs text-muted-foreground">
-                              No matches
+                              {q.noMatches}
                             </li>
                           )}
                         </ul>
@@ -459,7 +473,7 @@ export function QuoteModal() {
 
                   <div className="min-w-0">
                     <label htmlFor="qm-city" className={fieldLabel}>
-                      City
+                      {q.city}
                     </label>
                     <input
                       id="qm-city"
@@ -468,7 +482,7 @@ export function QuoteModal() {
                       value={city}
                       onChange={(e) => setCity(e.target.value)}
                       className={fieldInput(false)}
-                      placeholder="City"
+                      placeholder={q.cityPh}
                     />
                   </div>
                 </div>
@@ -478,7 +492,7 @@ export function QuoteModal() {
               <div className="flex flex-col gap-4 [@media(max-height:800px)]:gap-3">
 
                 <div>
-                  <span className={fieldLabel}>Interested In *</span>
+                  <span className={fieldLabel}>{q.interested}</span>
                   <Popover open={interestOpen} onOpenChange={setInterestOpen}>
                     <PopoverTrigger asChild>
                       <button
@@ -486,10 +500,10 @@ export function QuoteModal() {
                         onClick={() => markTouched("interest")}
                         className={`${fieldInput(showError("interest", !interest))} flex items-center justify-between text-left`}
                         aria-haspopup="listbox"
-                        aria-label="Interest category"
+                        aria-label={q.interestAria}
                       >
                         <span className={interest ? "text-foreground" : "text-muted-foreground/60"}>
-                          {interest || "Select a category"}
+                          {interest ? (q.interests[interest] ?? interest) : q.interestPh}
                         </span>
                         <ChevronDown className="h-4 w-4 text-muted-foreground" />
                       </button>
@@ -510,7 +524,7 @@ export function QuoteModal() {
                               }}
                               className="flex w-full items-center justify-between rounded-md px-3 py-2 text-left text-sm transition-colors hover:bg-secondary"
                             >
-                              {i}
+                              {q.interests[i] ?? i}
                               {i === interest && <Check className="h-4 w-4 text-primary" />}
                             </button>
                           </li>
@@ -519,13 +533,13 @@ export function QuoteModal() {
                     </PopoverContent>
                   </Popover>
                   {showError("interest", !interest) && (
-                    <p className={errText}>Please select an interest.</p>
+                    <p className={errText}>{q.errInterest}</p>
                   )}
                 </div>
 
                 <div>
                   <label htmlFor="qm-product" className={fieldLabel}>
-                    Product Name
+                    {q.product}
                   </label>
                   <Popover
                     open={productOpen && productMatches.length > 0}
@@ -542,7 +556,7 @@ export function QuoteModal() {
                         onFocus={() => setProductOpen(true)}
                         autoComplete="off"
                         className={fieldInput(false)}
-                        placeholder="Start typing — e.g. Philips Allura Xper FD20"
+                        placeholder={q.productPh}
                       />
                     </PopoverTrigger>
                     <PopoverContent
@@ -586,7 +600,7 @@ export function QuoteModal() {
 
                 <div>
                   <label htmlFor="qm-email" className={fieldLabel}>
-                    Email *
+                    {q.email}
                   </label>
                   <input
                     id="qm-email"
@@ -599,15 +613,15 @@ export function QuoteModal() {
                     onBlur={() => markTouched("email")}
                     aria-invalid={showError("email", !emailValid)}
                     className={fieldInput(showError("email", !emailValid))}
-                    placeholder="yourname@hospital.com"
+                    placeholder={q.emailPh}
                   />
                   {showError("email", !emailValid) && (
-                    <p className={errText}>Enter a valid email address.</p>
+                    <p className={errText}>{q.errEmail}</p>
                   )}
                 </div>
 
                 <div>
-                  <span className={fieldLabel}>Phone / WhatsApp *</span>
+                  <span className={fieldLabel}>{q.phone}</span>
                   <PhoneField
                     value={phone}
                     country={country || undefined}
@@ -618,31 +632,31 @@ export function QuoteModal() {
                     className="[&_input]:h-12 [&_input]:rounded-xl [&_input]:text-sm"
                   />
                   {showError("phone", !phoneValid) && (
-                    <p className={errText}>Enter a valid phone number.</p>
+                    <p className={errText}>{q.errPhone}</p>
                   )}
                 </div>
 
 
                 <div className="flex min-h-0 flex-1 flex-col">
                   <label htmlFor="qm-message" className={fieldLabel}>
-                    Message
+                    {q.message}
                   </label>
                   <textarea
                     id="qm-message"
                     value={message}
                     onChange={(e) => setMessage(e.target.value)}
                     className="w-full flex-1 resize-y rounded-xl border border-border/80 bg-background p-4 text-sm leading-relaxed text-foreground outline-none transition-all duration-200 placeholder:text-muted-foreground/55 hover:border-border focus:border-primary focus:ring-4 focus:ring-primary/12 min-h-[clamp(84px,11vh,150px)]"
-                    placeholder="Tell us about your project, preferred equipment, installation requirements, destination country and any additional information."
+                    placeholder={q.messagePh}
                   />
                 </div>
 
                 <div>
-                  <span className={fieldLabel}>Preferred Contact</span>
+                  <span className={fieldLabel}>{q.preferred}</span>
                   <div className="grid grid-cols-2 gap-2.5">
                     {(
                       [
                         { id: "whatsapp", label: "WhatsApp", icon: MessageCircle },
-                        { id: "email", label: "Email", icon: Mail },
+                        { id: "email", label: m.contactForm.email, icon: Mail },
                       ] as { id: Contact; label: string; icon: typeof Mail }[]
                     ).map((opt) => {
                       const active = contact === opt.id;
@@ -703,15 +717,14 @@ export function QuoteModal() {
                   onChange={(e) => setConsent(e.target.checked)}
                 />
                 <span>
-                  I agree that AbuFarha Medical may store my details and contact me about this
-                  request, as described in the{" "}
+                  {q.consentA}{" "}
                   <a
-                    href="/privacy-policy"
+                    href={localize("/privacy-policy")}
                     className="font-semibold text-primary hover:underline"
                     target="_blank"
                     rel="noreferrer"
                   >
-                    Privacy Policy
+                    {q.privacy}
                   </a>
                   . *
                 </span>
@@ -721,11 +734,10 @@ export function QuoteModal() {
             {/* TRUST STRIP */}
             <div className="mt-4 flex flex-wrap items-center gap-x-6 gap-y-2 pt-0 [@media(max-height:800px)]:mt-3 text-xs font-medium text-muted-foreground">
               <span className="inline-flex items-center gap-1.5">
-                <ShieldCheck className="h-4 w-4 text-primary/80" /> Your information is securely
-                transmitted
+                <ShieldCheck className="h-4 w-4 text-primary/80" /> {q.secure}
               </span>
               <span className="inline-flex items-center gap-1.5">
-                <Clock className="h-4 w-4 text-primary/80" /> We usually respond within 24 hours
+                <Clock className="h-4 w-4 text-primary/80" /> {q.respond}
               </span>
             </div>
 
@@ -737,7 +749,7 @@ export function QuoteModal() {
                 onClick={() => setOpen(false)}
                 className="inline-flex h-12 items-center justify-center gap-1.5 rounded-full border border-border bg-card px-6 text-sm font-semibold text-foreground transition-colors hover:bg-secondary"
               >
-                <X className="h-4 w-4" /> Cancel
+                <X className="h-4 w-4" /> {q.cancel}
               </button>
               <AnimatePresence mode="popLayout" initial={false}>
                 <motion.button
@@ -757,16 +769,16 @@ export function QuoteModal() {
                   {success ? (
                     <>
                       <CheckCircle2 className="h-4 w-4" />
-                      Request Sent
+                      {q.sent}
                     </>
                   ) : submitting ? (
                     <>
                       <span className="h-4 w-4 animate-spin rounded-full border-2 border-white/40 border-t-white" />
-                      Submitting Request…
+                      {q.submitting}
                     </>
                   ) : (
                     <>
-                      Submit Request
+                      {q.submit}
                       <FileText className="h-4 w-4" />
                     </>
                   )}
@@ -803,10 +815,10 @@ export function QuoteModal() {
                     <Check className="h-8 w-8" strokeWidth={3} />
                   </motion.div>
                   <h3 className="mt-5 font-display text-xl font-extrabold text-foreground">
-                    Request submitted successfully
+                    {q.successTitle}
                   </h3>
                   <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                    Our specialists will contact you within 24 hours.
+                    {q.successBody}
                   </p>
                 </div>
               </motion.div>

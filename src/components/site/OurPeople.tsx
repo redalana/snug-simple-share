@@ -8,6 +8,7 @@ import portrait2 from "@/assets/team-portrait-2.jpg.asset.json";
 import panelEngineering from "@/assets/aftersales-engineering.jpg";
 import panelTeam from "@/assets/about-team.jpg";
 import panelEngineer from "@/assets/aftersales-remote-engineer.jpg";
+import { useT } from "@/lib/i18n";
 
 /**
  * One panoramic, panel-based team composition.
@@ -73,28 +74,32 @@ const TEAM: Member[] = [
 ];
 
 export function OurPeople() {
+  const t = useT().home.people;
+  const team = TEAM.map((m) => {
+    const x = t.members[m.id];
+    return x ? { ...m, name: x.name ?? m.name, position: x.position } : m;
+  });
   return (
     <section id="our-people" aria-labelledby="our-people-title" className="bg-white py-16 lg:py-20">
       <div className={SECTION_CONTAINER}>
         <div className="mb-10 grid grid-cols-[minmax(0,1fr)_auto] items-end gap-4 lg:mb-12">
           <div className="min-w-0">
-            <Eyebrow index="06">Our People</Eyebrow>
+            <Eyebrow index="06">{t.eyebrow}</Eyebrow>
             <h2
               id="our-people-title"
               className="mt-4 max-w-3xl font-display text-[2rem] font-extrabold leading-[1.1] tracking-[-0.02em] text-ink sm:text-[2.55rem]"
             >
-              Meet the Team Behind Every Successful Healthcare Project
+              {t.title}
             </h2>
             <p className="mt-4 max-w-2xl text-[calc(15*var(--desktop-px-unit))] leading-[1.75] text-muted-foreground">
-              Our biomedical engineers, project managers and healthcare specialists work together to
-              deliver advanced medical technology projects across Africa and the Middle East.
+              {t.body}
             </p>
           </div>
           <Link
             to="/about"
             className="group inline-flex shrink-0 items-center gap-2 self-end whitespace-nowrap text-sm font-bold text-primary"
           >
-            Meet Our Team
+            {t.meet}
             <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
           </Link>
         </div>
@@ -102,18 +107,18 @@ export function OurPeople() {
         {/* One continuous composition: scroll-snap strip on mobile, flex panels above. */}
         <div className="overflow-hidden rounded-2xl shadow-(--shadow-editorial-lg) ring-1 ring-black/5">
           <div className="flex h-[26rem] snap-x snap-mandatory overflow-x-auto sm:h-[30rem] md:overflow-x-hidden lg:h-[34rem]">
-            {TEAM.map((m) => (
+            {team.map((m) => (
               <Link
                 key={m.id}
                 to="/about"
-                aria-label={`${m.name} — ${m.position}. Meet our team`}
+                aria-label={t.cardAria(m.name, m.position)}
                 className={`group relative block h-full min-w-[72%] shrink-0 snap-start overflow-hidden bg-ink transition-[flex-grow] duration-[350ms] ease-out focus-visible:z-10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[-3px] focus-visible:outline-white md:min-w-0 md:flex-1 md:basis-0 md:hover:grow-[2.2] md:focus-visible:grow-[2.2] ${
                   m.tier === 2 ? "md:hidden lg:block" : ""
                 }`}
               >
                 <img
                   src={m.image}
-                  alt={`${m.name}, ${m.position} at AbuFarha Medical Supplies`}
+                  alt={t.alt(m.name, m.position)}
                   loading="lazy"
                   decoding="async"
                   className={`absolute inset-0 h-full w-full object-cover contrast-[1.03] saturate-[0.92] ${m.grade ?? ""} transition-transform duration-[350ms] ease-out group-hover:scale-[1.05]`}
@@ -144,7 +149,7 @@ export function OurPeople() {
                     {m.position}
                   </p>
                   <span className="mt-3 inline-flex items-center gap-1.5 text-xs font-bold text-white transition-all delay-[80ms] duration-[350ms] ease-out md:translate-y-2 md:opacity-0 md:group-hover:translate-y-0 md:group-hover:opacity-100 md:group-focus-visible:translate-y-0 md:group-focus-visible:opacity-100">
-                    View Profile
+                    {t.viewProfile}
                     <ArrowRight className="h-3.5 w-3.5" />
                   </span>
                 </div>

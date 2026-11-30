@@ -216,7 +216,7 @@ function RootComponent() {
         <WhatsAppFloat />
         <CompareBar />
         <CookieConsent />
-        <Toaster />
+        <Toaster containerAriaLabel={t.common.notifications} />
       </MotionConfig>
     </QueryClientProvider>
   );
