@@ -1,24 +1,14 @@
-import { ShieldCheck, Cog, Users, ClipboardCheck, Award, Clock, Globe2 } from "lucide-react";
+import { ShieldCheck, Cog, Users, Clock, Globe2 } from "lucide-react";
+import { useT } from "@/lib/i18n";
 import { engineeringImg } from "./data";
 
-export function Engineering() {
-  const features = [
-    { icon: ShieldCheck, t: "OEM Certified Team", d: "Trained by Siemens, Philips, GE and Canon." },
-    { icon: Cog, t: "Factory Procedures", d: "Every service follows original OEM specifications." },
-    { icon: Users, t: "Clinical Support", d: "Hands-on training for radiographers and biomeds." },
-    {
-      icon: ClipboardCheck,
-      t: "Full Warranty",
-      d: "1-year coverage plus extended service contracts.",
-    },
-  ];
+const FEATURE_ICONS = [ShieldCheck, Cog, Users];
+const BADGE_ICONS = [Clock, Users, Globe2];
 
-  const badges = [
-    { icon: Award, k: "100%", v: "OEM Certified" },
-    { icon: Clock, k: "24/7", v: "Technical Support" },
-    { icon: Users, k: "5", v: "OEM-Trained Engineers" },
-    { icon: Globe2, k: "10+", v: "Countries Covered" },
-  ];
+export function Engineering() {
+  const t = useT().afterSalesPage.engineering;
+  const features = t.features.map((f, i) => ({ ...f, icon: FEATURE_ICONS[i] }));
+  const badges = t.badges.map((b, i) => ({ ...b, icon: BADGE_ICONS[i] }));
   return (
     <section className="relative overflow-hidden bg-[#f6f4f0] py-16 lg:py-20">
       <div className="mx-auto grid max-w-[100rem] gap-14 px-6 lg:grid-cols-[1.1fr_0.9fr] lg:items-center lg:gap-20 lg:px-10">
@@ -26,7 +16,7 @@ export function Engineering() {
           <div className="overflow-hidden rounded-3xl shadow-[0_50px_100px_-40px_rgba(0,0,0,0.35)]">
             <img
               src={engineeringImg}
-              alt="AbuFarha biomedical engineering team servicing MRI"
+              alt={t.imgAlt}
               loading="lazy"
               className="h-full w-full object-cover"
               width={1600}
@@ -36,26 +26,25 @@ export function Engineering() {
           </div>
           <div className="absolute -bottom-6 -right-6 hidden rounded-2xl border border-border bg-card p-5 shadow-xl sm:block">
             <div className="text-[calc(10.5*var(--desktop-px-unit))] font-semibold uppercase tracking-[0.22em] text-muted-foreground">
-              Certified OEM Partners
+              {t.cardLabel}
             </div>
-            <div className="mt-1 font-display text-4xl font-extrabold text-foreground">100%</div>
+            <div className="mt-1 font-display text-4xl font-extrabold text-foreground">{t.cardValue}</div>
             <div className="text-[calc(12*var(--desktop-px-unit))] text-muted-foreground">
-              Across MEA installations
+              {t.cardSub}
             </div>
           </div>
         </div>
         <div>
           <div className="text-[calc(11*var(--desktop-px-unit))] font-semibold uppercase tracking-[0.28em] text-primary">
-            Engineering Excellence
+            {t.eyebrow}
           </div>
           <h2 className="mt-3 font-display text-4xl font-extrabold leading-[1.05] tracking-tight text-foreground sm:text-[3.25rem]">
-            Our engineers.
+            {t.title1}
             <br />
-            Your reliability.
+            {t.title2}
           </h2>
           <p className="mt-5 max-w-lg text-[calc(16*var(--desktop-px-unit))] leading-relaxed text-muted-foreground">
-            An in-house team of dedicated biomedical engineers — trained directly by OEMs, backed by
-            a regional operations center, and trusted by leading hospitals since 1999.
+            {t.lead}
           </p>
 
           {/* vertical feature list */}
@@ -78,7 +67,7 @@ export function Engineering() {
           </div>
 
           {/* small stat badges */}
-          <div className="mt-10 grid grid-cols-2 gap-3 sm:grid-cols-4">
+          <div className="mt-10 grid grid-cols-3 gap-3">
             {badges.map(({ icon: Icon, k, v }) => (
               <div
                 key={v}

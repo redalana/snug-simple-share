@@ -2,17 +2,20 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 import { Package, Truck, ShieldCheck, Gauge } from "lucide-react";
 import { PART_MODULES, warehouseImg } from "./data";
+import { useT } from "@/lib/i18n";
 
 export function PartsLogistics() {
+  const t = useT().afterSalesPage.parts;
+  const modules = PART_MODULES.map((m, i) => ({ ...m, ...t.modules[i] }));
   const [active, setActive] = useState(PART_MODULES[0].id);
-  const activeModule = PART_MODULES.find((m) => m.id === active)!;
+  const activeModule = modules.find((m) => m.id === active)!;
   return (
     <section className="relative overflow-hidden bg-ink text-white">
       <div className="grid lg:grid-cols-[1.2fr_1fr]">
         <div className="relative min-h-[calc(520*var(--desktop-px-unit))] lg:min-h-[calc(720*var(--desktop-px-unit))]">
           <img
             src={warehouseImg}
-            alt="AbuFarha regional spare parts warehouse"
+            alt={t.imgAlt}
             loading="lazy"
             className="absolute inset-0 h-full w-full object-cover"
             width={1600}
@@ -21,11 +24,7 @@ export function PartsLogistics() {
           />
           <div className="absolute inset-0 bg-gradient-to-r from-ink/50 via-transparent to-ink" />
           <div className="absolute inset-x-0 bottom-0 flex flex-wrap gap-8 p-10">
-            {[
-              { k: "OEM", v: "Sourced parts" },
-              { k: "Regional", v: "Dispatch hubs" },
-              { k: "100%", v: "OEM certified" },
-            ].map((x) => (
+            {t.stats.map((x) => (
               <div key={x.v}>
                 <div className="font-display text-4xl font-extrabold">{x.k}</div>
                 <div className="mt-1 text-[calc(11*var(--desktop-px-unit))] uppercase tracking-[0.22em] text-white/60">
@@ -38,21 +37,20 @@ export function PartsLogistics() {
         <div className="flex items-center bg-[#0a0d14] px-6 py-20 lg:px-14 lg:py-20">
           <div className="w-full">
             <div className="text-[calc(11*var(--desktop-px-unit))] font-semibold uppercase tracking-[0.28em] text-primary-on-dark">
-              OEM Parts & Logistics
+              {t.eyebrow}
             </div>
             <h2 className="mt-3 font-display text-4xl font-extrabold leading-[1.05] tracking-tight sm:text-5xl">
-              Genuine parts.
+              {t.title1}
               <br />
-              Ready when you need them.
+              {t.title2}
             </h2>
             <p className="mt-5 max-w-md text-[calc(15.5*var(--desktop-px-unit))] leading-relaxed text-white/70">
-              A dedicated regional inventory across our Amman and Cairo hubs — select a module to
-              see live availability.
+              {t.lead}
             </p>
 
             {/* interactive module tabs */}
             <div className="mt-8 flex flex-wrap gap-2">
-              {PART_MODULES.map((m) => {
+              {modules.map((m) => {
                 const isActive = m.id === active;
                 return (
                   <button
@@ -81,7 +79,7 @@ export function PartsLogistics() {
               <div className="flex items-center justify-between">
                 <div>
                   <div className="text-[calc(10.5*var(--desktop-px-unit))] font-semibold uppercase tracking-[0.22em] text-white/50">
-                    In Regional Stock
+                    {t.inStockLabel}
                   </div>
                   <div className="mt-1 font-display text-4xl font-extrabold text-white">
                     {activeModule.count}
@@ -96,13 +94,13 @@ export function PartsLogistics() {
               </div>
               <div className="mt-5 flex items-center gap-4 border-t border-white/10 pt-4 text-[calc(12*var(--desktop-px-unit))] text-white/60">
                 <div className="flex items-center gap-1.5">
-                  <Truck className="h-3.5 w-3.5 text-primary" /> Regional dispatch
+                  <Truck className="h-3.5 w-3.5 text-primary" /> {t.dispatch}
                 </div>
                 <div className="flex items-center gap-1.5">
-                  <ShieldCheck className="h-3.5 w-3.5 text-primary" /> OEM sealed
+                  <ShieldCheck className="h-3.5 w-3.5 text-primary" /> {t.sealed}
                 </div>
                 <div className="flex items-center gap-1.5">
-                  <Gauge className="h-3.5 w-3.5 text-primary" /> QA verified
+                  <Gauge className="h-3.5 w-3.5 text-primary" /> {t.qa}
                 </div>
               </div>
             </motion.div>

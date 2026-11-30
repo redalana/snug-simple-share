@@ -66,3 +66,35 @@ describe("about page overlays cover every English item", async () => {
     }
   });
 });
+
+// Services and After Sales keep their text as position-aligned lists in the
+// message files; every language must have one entry per English item.
+describe("services and after-sales lists line up in every language", () => {
+  test("list lengths match English", async () => {
+    const { en } = await import("./messages/en");
+    const asData = await import("@/components/site/after-sales/data");
+    const lengths = (m: typeof en) => {
+      const s = m.servicesPage;
+      const a = m.afterSalesPage;
+      return [
+        s.hero.slides.length, s.hero.kpis.length, s.how.steps.length, s.core.items.length,
+        ...s.core.items.map((c) => c.bullets.length), s.equipment.names.length,
+        s.equipment.services.length, s.why.items.length, s.form.serviceTypes.length,
+        s.form.equipmentTypes.length, ...s.hero.slides.map((x) => x.highlights.length),
+        a.journey.steps.length, a.gallery.names.length, a.parts.modules.length,
+        a.faq.items.length, a.faq.cats.length, a.center.reasons.length, a.center.channels.length,
+        a.remote.status.length, a.remote.features.length, a.engineering.features.length,
+        a.engineering.badges.length, a.hero.tiles.length,
+      ];
+    };
+    for (const m of [fr, es]) expect(lengths(m)).toEqual(lengths(en));
+    const a = en.afterSalesPage;
+    expect(a.journey.steps.length).toBe(asData.JOURNEY_ICONS.length);
+    expect(a.gallery.names.length).toBe(asData.EQUIPMENT.length);
+    expect(a.parts.modules.length).toBe(asData.PART_MODULES.length);
+    expect(a.faq.items.length).toBe(asData.FAQS.length);
+    expect(a.faq.cats.length).toBe(asData.FAQ_CATS.length);
+    expect(a.remote.status.length).toBe(asData.LIVE_STATUS.length);
+    expect(a.center.channels.length).toBe(asData.CONTACT_CHANNELS.length);
+  });
+});

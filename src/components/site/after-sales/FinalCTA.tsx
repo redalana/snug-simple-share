@@ -1,8 +1,10 @@
 import { COMPANY, telHref, whatsappUrl } from "@/config/companyFacts";
 import { ArrowRight, Phone, MessageSquare } from "lucide-react";
 import { ctaImg } from "./data";
+import { useT } from "@/lib/i18n";
 
 export function FinalCTA() {
+  const t = useT().afterSalesPage.cta;
   return (
     <section className="relative overflow-hidden bg-ink text-white">
       <div className="absolute inset-0">
@@ -25,27 +27,26 @@ export function FinalCTA() {
               <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-primary opacity-75" />
               <span className="relative inline-flex h-2 w-2 rounded-full bg-primary" />
             </span>
-            24/7 Emergency Support
+            {t.badge}
           </div>
           <h2 className="mt-6 font-display text-[2.75rem] font-extrabold leading-[0.98] tracking-tight sm:text-[3.75rem] lg:text-[4.25rem]">
-            When downtime is not
+            {t.title1}
             <br />
-            <span className="text-primary">an option</span>
+            <span className="text-primary">{t.title2}</span>
             <span className="text-white">.</span>
           </h2>
           <p className="mt-7 max-w-xl text-lg leading-[1.7] text-white/80">
-            A certified engineer is on call around the clock — from remote diagnostics to on-site
-            emergency repair, wherever your hospital is.
+            {t.lead}
           </p>
           <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3 text-[calc(13*var(--desktop-px-unit))] font-medium text-white/70">
             <div className="flex items-center gap-2">
               <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
-              Certified biomedical engineers
+              {t.point1}
             </div>
             <div className="hidden h-4 w-px bg-white/15 sm:block" />
             <div className="flex items-center gap-2">
               <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
-              Genuine OEM spare parts
+              {t.point2}
             </div>
           </div>
         </div>
@@ -56,9 +57,9 @@ export function FinalCTA() {
           >
             <div>
               <div className="text-[calc(10.5*var(--desktop-px-unit))] font-bold uppercase tracking-[0.22em] text-white/80">
-                Emergency Line
+                {t.line}
               </div>
-              <div className="mt-0.5 font-display text-lg font-extrabold">+962 6 402 6063</div>
+              <div className="mt-0.5 font-display text-lg font-extrabold">{COMPANY.phone}</div>
             </div>
             <Phone className="h-5 w-5 shrink-0 transition-transform group-hover:rotate-12" />
           </a>
@@ -68,10 +69,10 @@ export function FinalCTA() {
           >
             <div>
               <div className="text-[calc(10.5*var(--desktop-px-unit))] font-bold uppercase tracking-[0.22em] text-emerald-300">
-                WhatsApp
+                {t.whatsapp}
               </div>
               <div className="mt-0.5 text-[calc(14*var(--desktop-px-unit))] font-semibold">
-                Chat with an engineer
+                {t.chat}
               </div>
             </div>
             <MessageSquare className="h-5 w-5 shrink-0" />
@@ -80,7 +81,7 @@ export function FinalCTA() {
             href="#request"
             className="group inline-flex items-center justify-center gap-2 rounded-2xl border border-white/20 bg-white/5 px-6 py-4 text-[calc(13*var(--desktop-px-unit))] font-bold uppercase tracking-[0.14em] text-white backdrop-blur transition-all hover:-translate-y-0.5 hover:bg-white/10"
           >
-            Submit Service Request
+            {t.submit}
             <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
           </a>
         </div>

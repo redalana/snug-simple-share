@@ -1,12 +1,13 @@
 import { motion } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
 import { EQUIPMENT, type EquipmentItem } from "./data";
+import { useLocalizeHref, useT } from "@/lib/i18n";
 
-function EquipmentCard({ item, index }: { item: EquipmentItem; index: number }) {
+function EquipmentCard({ item, index, name, label, href }: { item: EquipmentItem; index: number; name: string; label: string; href: string }) {
   return (
     <motion.a
-      href={item.href}
-      aria-label={`View ${item.name} in our product portfolio`}
+      href={href}
+      aria-label={label}
       initial={{ opacity: 0, y: 16 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-40px" }}
@@ -16,7 +17,7 @@ function EquipmentCard({ item, index }: { item: EquipmentItem; index: number }) 
       <div className="relative aspect-[4/3] overflow-hidden">
         <img
           src={item.img}
-          alt={item.name}
+          alt={name}
           loading="lazy"
           width={800}
           height={600}
@@ -28,7 +29,7 @@ function EquipmentCard({ item, index }: { item: EquipmentItem; index: number }) 
 
       <div className="grid min-h-[calc(96*var(--desktop-px-unit))] grid-cols-[minmax(0,1fr)_auto] items-center gap-4 bg-ink px-5 py-4 sm:px-6">
         <h3 className="min-w-0 font-display text-[1.35rem] font-extrabold leading-tight text-white sm:text-[1.5rem]">
-          {item.name}
+          {name}
         </h3>
         <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-white/10 text-white transition-[transform,background-color] duration-300 group-hover:translate-x-1 group-hover:bg-primary">
           <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
@@ -39,29 +40,37 @@ function EquipmentCard({ item, index }: { item: EquipmentItem; index: number }) 
 }
 
 export function EquipmentGallery() {
+  const t = useT().afterSalesPage.gallery;
+  const localizeHref = useLocalizeHref();
   return (
     <section className="relative bg-background py-16 lg:py-20">
       <div className="mx-auto max-w-[100rem] px-6 lg:px-10">
         <div className="flex flex-wrap items-end justify-between gap-6">
           <div className="max-w-2xl">
             <div className="text-[calc(11*var(--desktop-px-unit))] font-semibold uppercase tracking-[0.28em] text-primary">
-              Equipment We Support
+              {t.eyebrow}
             </div>
             <h2 className="mt-3 font-display text-4xl font-extrabold leading-[1.05] tracking-tight text-foreground sm:text-5xl">
-              Every modality.
+              {t.title1}
               <br />
-              Every major brand.
+              {t.title2}
             </h2>
           </div>
           <p className="max-w-md text-[calc(15*var(--desktop-px-unit))] leading-relaxed text-muted-foreground">
-            Siemens, Philips, GE Healthcare, Canon, Hologic and more — our engineers are certified
-            across the full portfolio of diagnostic and interventional systems we deliver.
+            {t.lead}
           </p>
         </div>
 
         <div className="mt-14 grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-4 lg:gap-6">
           {EQUIPMENT.map((item, index) => (
-            <EquipmentCard key={item.name} item={item} index={index} />
+            <EquipmentCard
+              key={item.name}
+              item={item}
+              index={index}
+              name={t.names[index]}
+              label={t.view(t.names[index])}
+              href={localizeHref(item.href)}
+            />
           ))}
         </div>
       </div>

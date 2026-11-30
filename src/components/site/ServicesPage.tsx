@@ -28,7 +28,7 @@ import {
 import { Eyebrow } from "./Eyebrow";
 import { Honeypot } from "./Honeypot";
 import { submitLead } from "@/lib/leads.functions";
-import { leadFailureText, useT as useMessages } from "@/lib/i18n";
+import { countryNameIn, leadFailureText, useLocale, useT as useMessages } from "@/lib/i18n";
 import { STATS, statText, whatsappUrl, COMPANY, telHref } from "@/config/companyFacts";
 import {
   HERO_SECTION,
@@ -72,123 +72,34 @@ import { SERVICE_ITEMS } from "@/lib/content";
 /*  HERO                                                              */
 /* ================================================================== */
 
-const HERO_KPIS = [
-  { icon: BadgeCheck, value: "Since 1999", label: "Engineering Healthcare" },
-  { icon: Users, value: "30+", label: "Healthcare Projects" },
-  { icon: MapPin, value: "10+", label: "Countries Served" },
-  { icon: LifeBuoy, value: "24/7", label: "Technical Support" },
+const HERO_KPI_ICONS = [BadgeCheck, Users, MapPin, LifeBuoy];
+
+/** Text for each slide lives in messages (servicesPage.hero.slides), same order. */
+const HERO_SLIDES: { img: string; href: string; highlights: LucideIcon[] }[] = [
+  { img: heroImg, href: "#request", highlights: [Wrench, GraduationCap, Settings2, Package] },
+  { img: trainingImg, href: "#request", highlights: [GraduationCap, ClipboardList, ShieldCheck, Users] },
+  { img: engineeringImg, href: "#request", highlights: [Settings2, BadgeCheck, ShieldCheck, ClipboardList] },
+  { img: remoteEngineerImg, href: telHref(COMPANY.phone), highlights: [Headphones, Radar, Wrench, Wrench] },
+  { img: ctaImg, href: "#request", highlights: [LifeBuoy, Package, Cpu, BadgeCheck] },
 ];
 
-type HeroSlide = {
-  img: string;
-  eyebrow: string;
-  title: React.ReactNode;
-  desc: string;
-  cta: { label: string; href: string };
-  highlights: { icon: LucideIcon; label: string }[];
-};
-
-const HERO_SLIDES: HeroSlide[] = [
-  {
-    img: heroImg,
-    eyebrow: "Our Services",
-    title: (
-      <>
-        Complete Healthcare
-        <br />
-        Engineering Services.
-        <br />
-        <span className="text-primary">From Planning to Lifetime Support.</span>
-      </>
-    ),
-    desc: "End-to-end delivery for imaging, cath lab and critical care systems — planning, installation, calibration and long-term uptime, all under one accountable partner.",
-    cta: { label: "Explore All Services", href: "#request" },
-    highlights: [
-      { icon: Wrench, label: "Installation & Commissioning" },
-      { icon: GraduationCap, label: "Clinical Training" },
-      { icon: Settings2, label: "Preventive Maintenance" },
-      { icon: Package, label: "Spare Parts & Support" },
-    ],
-  },
-  {
-    img: trainingImg,
-    eyebrow: "Clinical Enablement",
-    title: (
-      <>
-        Clinical Training &
-        <br />
-        <span className="text-primary">Application Support.</span>
-      </>
-    ),
-    desc: "Certified application specialists train your radiologists, technologists and biomedical teams on real protocols — turning advanced equipment into confident daily practice.",
-    cta: { label: "Request Training Program", href: "#request" },
-    highlights: [
-      { icon: GraduationCap, label: "User Operation Training" },
-      { icon: ClipboardList, label: "Protocol Optimization" },
-      { icon: ShieldCheck, label: "Safety & Compliance" },
-      { icon: Users, label: "Refresher Sessions" },
-    ],
-  },
-  {
-    img: engineeringImg,
-    eyebrow: "Preventive Maintenance",
-    title: (
-      <>
-        Predictable Uptime.
-        <br />
-        <span className="text-primary">Preventive Maintenance.</span>
-      </>
-    ),
-    desc: "Scheduled inspection, calibration and performance verification aligned with OEM standards — protecting image quality, patient safety and the lifespan of every system.",
-    cta: { label: "Book a Maintenance Plan", href: "#request" },
-    highlights: [
-      { icon: Settings2, label: "Routine Inspections" },
-      { icon: BadgeCheck, label: "OEM Calibration" },
-      { icon: ShieldCheck, label: "Safety Testing" },
-      { icon: ClipboardList, label: "Compliance Reports" },
-    ],
-  },
-  {
-    img: remoteEngineerImg,
-    eyebrow: "Technical Support",
-    title: (
-      <>
-        24/7 Technical Support
-        <br />
-        <span className="text-primary">& Warranty Coverage.</span>
-      </>
-    ),
-    desc: "A dedicated service desk, priority on-site response and full warranty administration — minimizing downtime for every critical system in your department.",
-    cta: { label: "Talk to Support Now", href: telHref(COMPANY.phone) },
-    highlights: [
-      { icon: Headphones, label: "24/7 Service Desk" },
-      { icon: Radar, label: "Remote Diagnostics" },
-      { icon: Wrench, label: "On-Site Response" },
-      { icon: ShieldCheck, label: "Warranty Coverage" },
-    ],
-  },
-  {
-    img: ctaImg,
-    eyebrow: "Long-Term Partnership",
-    title: (
-      <>
-        A Lifetime
-        <br />
-        <span className="text-primary">Engineering Partnership.</span>
-      </>
-    ),
-    desc: "From day-one commissioning to year-ten upgrades — spare parts availability, technology refresh and continuous training that keep your investment performing for its full lifecycle.",
-    cta: { label: "Become a Partner", href: "#request" },
-    highlights: [
-      { icon: LifeBuoy, label: "Lifetime Support" },
-      { icon: Package, label: "OEM Spare Parts" },
-      { icon: Cpu, label: "Upgrades & Refresh" },
-      { icon: BadgeCheck, label: "Trusted Partner" },
-    ],
-  },
-];
+function SlideTitle({ line1, line2 }: { line1: string; line2: string }) {
+  const parts = line1.split("\n");
+  return (
+    <>
+      {parts.map((p, i) => (
+        <span key={i}>
+          {p}
+          <br />
+        </span>
+      ))}
+      <span className="text-primary">{line2}</span>
+    </>
+  );
+}
 
 function Hero() {
+  const t = useMessages().servicesPage.hero;
   const [index, setIndex] = useState(0);
   const [paused, setPaused] = useState(false);
   const total = HERO_SLIDES.length;
@@ -210,13 +121,13 @@ function Hero() {
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
       aria-roledescription="carousel"
-      aria-label="AbuFarha healthcare engineering services"
+      aria-label={t.aria}
     >
       {/* background image layers — fade transition */}
       <div className="absolute inset-0">
         {HERO_SLIDES.map((s, i) => (
           <img
-            key={s.eyebrow}
+            key={i}
             src={s.img}
             alt=""
             aria-hidden="true"
@@ -238,7 +149,7 @@ function Hero() {
         <div className={HERO_COPY_COL}>
           {HERO_SLIDES.map((s, i) => (
             <div
-              key={s.eyebrow}
+              key={i}
               aria-hidden={i !== index}
               // `inert` keeps links inside the hidden slides out of the tab
               // order — aria-hidden alone left them focusable.
@@ -250,40 +161,40 @@ function Hero() {
                   : "pointer-events-none absolute inset-0 opacity-0",
               )}
             >
-              <Eyebrow tone="light">{s.eyebrow}</Eyebrow>
+              <Eyebrow tone="light">{t.slides[i].eyebrow}</Eyebrow>
               {i === index ? (
                 <h1 className={HERO_TITLE}>
-                  {s.title}
+                  <SlideTitle line1={t.slides[i].line1} line2={t.slides[i].line2} />
                 </h1>
               ) : (
                 <div className={HERO_TITLE}>
-                  {s.title}
+                  <SlideTitle line1={t.slides[i].line1} line2={t.slides[i].line2} />
                 </div>
               )}
 
               <p className={HERO_LEAD}>
-                {s.desc}
+                {t.slides[i].desc}
               </p>
 
               <div className={HERO_CTA_ROW}>
                 <a
-                  href={s.cta.href}
+                  href={s.href}
                   className={HERO_BTN_PRIMARY}
                 >
-                  {s.cta.label}
+                  {t.slides[i].cta}
                   <ArrowRight className="h-4 w-4" />
                 </a>
               </div>
 
               <div className={HERO_CARD_GRID}>
-                {s.highlights.map(({ icon: Icon, label }) => (
+                {s.highlights.map((Icon, h) => (
                   <div
-                    key={label}
+                    key={h}
                     className={HERO_CARD}
                   >
                     <Icon className="h-6 w-6 text-primary" strokeWidth={1.6} />
                     <div className="mt-3 text-[calc(12.5*var(--desktop-px-unit))] font-semibold leading-snug text-white">
-                      {label}
+                      {t.slides[i].highlights[h]}
                     </div>
                   </div>
                 ))}
@@ -296,7 +207,9 @@ function Hero() {
         <div className={HERO_SIDE_COL}>
           <div className="rounded-2xl border border-white/12 bg-[#111418]/85 p-6 shadow-[0_30px_60px_-20px_rgba(0,0,0,0.6)] backdrop-blur-md lg:min-w-[calc(320*var(--desktop-px-unit))]">
             <div className="flex flex-col divide-y divide-white/10">
-              {HERO_KPIS.map(({ icon: Icon, value, label }) => (
+              {t.kpis.map(({ value, label }, k) => {
+                const Icon = HERO_KPI_ICONS[k];
+                return (
                 <div key={label} className="flex items-center gap-4 py-4 first:pt-0 last:pb-0">
                   <div className="grid h-11 w-11 shrink-0 place-items-center rounded-full border border-primary/40 bg-primary/10">
                     <Icon className="h-5 w-5 text-primary" strokeWidth={1.7} />
@@ -310,7 +223,8 @@ function Hero() {
                     </div>
                   </div>
                 </div>
-              ))}
+                );
+              })}
             </div>
           </div>
         </div>
@@ -319,7 +233,7 @@ function Hero() {
       {/* NAV ARROWS */}
       <button
         type="button"
-        aria-label="Previous slide"
+        aria-label={t.prev}
         onClick={() => goTo(index - 1)}
         className="absolute left-4 top-1/2 z-10 hidden -translate-y-1/2 grid h-11 w-11 place-items-center rounded-full border border-white/20 bg-black/30 text-white backdrop-blur transition hover:border-primary hover:bg-primary hover:text-primary-foreground md:grid"
       >
@@ -327,7 +241,7 @@ function Hero() {
       </button>
       <button
         type="button"
-        aria-label="Next slide"
+        aria-label={t.next}
         onClick={() => goTo(index + 1)}
         className="absolute right-4 top-1/2 z-10 hidden -translate-y-1/2 grid h-11 w-11 place-items-center rounded-full border border-white/20 bg-black/30 text-white backdrop-blur transition hover:border-primary hover:bg-primary hover:text-primary-foreground md:grid"
       >
@@ -336,11 +250,11 @@ function Hero() {
 
       {/* PAGINATION DOTS */}
       <div className="absolute bottom-6 left-1/2 z-10 flex -translate-x-1/2 items-center gap-2">
-        {HERO_SLIDES.map((s, i) => (
+        {HERO_SLIDES.map((_, i) => (
           <button
-            key={s.eyebrow}
+            key={i}
             type="button"
-            aria-label={`Go to slide ${i + 1}`}
+            aria-label={t.goTo(i + 1)}
             aria-current={i === index}
             onClick={() => goTo(i)}
             /* 24x24 hit area (WCAG 2.2 target-size); negative margins keep the
@@ -365,46 +279,16 @@ function Hero() {
 /*  HOW WE SUPPORT YOU                                                */
 /* ================================================================== */
 
-const STEPS: { icon: LucideIcon; title: string; desc: string }[] = [
-  {
-    icon: MessageCircle,
-    title: "Consultation",
-    desc: "We understand your needs and recommend the right solution.",
-  },
-  {
-    icon: ClipboardList,
-    title: "Planning",
-    desc: "We design a tailored plan with the best technology and workflow.",
-  },
-  {
-    icon: Wrench,
-    title: "Installation",
-    desc: "Our certified engineers install and configure the system with precision.",
-  },
-  {
-    icon: GraduationCap,
-    title: "Training",
-    desc: "We train your team for safe, efficient and confident operation.",
-  },
-  {
-    icon: Settings2,
-    title: "Maintenance",
-    desc: "Preventive and corrective maintenance to ensure peak performance.",
-  },
-  {
-    icon: Headphones,
-    title: "Lifetime Support",
-    desc: "We stand by you with 24/7 support and long-term partnership.",
-  },
-];
+const STEP_ICONS: LucideIcon[] = [MessageCircle, ClipboardList, Wrench, GraduationCap, Settings2, Headphones];
 
 function HowWeSupport() {
+  const t = useMessages().servicesPage.how;
   return (
     <section className="bg-white py-16 lg:py-20">
       <div className="mx-auto max-w-[100rem] px-6 lg:px-10">
         <div className="text-center">
           <h2 className="font-display text-3xl font-extrabold tracking-tight text-foreground sm:text-4xl">
-            How We Support You
+            {t.title}
           </h2>
           <div className="mx-auto mt-3 h-[calc(3*var(--desktop-px-unit))] w-14 rounded-full bg-primary" />
         </div>
@@ -416,7 +300,9 @@ function HowWeSupport() {
             className="pointer-events-none absolute left-[6%] right-[6%] top-[calc(42*var(--desktop-px-unit))] hidden h-px border-t-2 border-dotted border-primary/60 md:block"
           />
           <ol className="relative grid grid-cols-2 gap-y-12 sm:grid-cols-3 md:grid-cols-6 md:gap-y-0">
-            {STEPS.map(({ icon: Icon, title, desc }, i) => (
+            {t.steps.map(({ title, desc }, i) => {
+              const Icon = STEP_ICONS[i];
+              return (
               <li key={title} className="relative flex flex-col items-center px-3 text-center">
                 <div className="relative grid h-[calc(84*var(--desktop-px-unit))] w-[calc(84*var(--desktop-px-unit))] place-items-center rounded-full border border-border bg-white shadow-sm">
                   <Icon className="h-8 w-8 text-foreground" strokeWidth={1.5} />
@@ -431,7 +317,8 @@ function HowWeSupport() {
                   {desc}
                 </p>
               </li>
-            ))}
+              );
+            })}
           </ol>
         </div>
       </div>
@@ -443,101 +330,25 @@ function HowWeSupport() {
 /*  OUR CORE SERVICES                                                 */
 /* ================================================================== */
 
-const CORE: {
-  icon: LucideIcon;
-  title: string;
-  desc: string;
-  bullets: string[];
-  img: string;
-}[] = [
-  {
-    icon: Wrench,
-    title: "Installation & Commissioning",
-    desc: "Professional installation, configuration, calibration and testing according to OEM standards.",
-    bullets: [
-      "Site preparation review",
-      "System installation",
-      "Calibration & testing",
-      "Acceptance testing",
-      "Clinical handover",
-    ],
-    img: cathImg,
-  },
-  {
-    icon: Settings2,
-    title: "Preventive Maintenance",
-    desc: "Scheduled maintenance keeps your equipment reliable and extends its lifespan.",
-    bullets: [
-      "Routine inspections",
-      "Performance check",
-      "Calibration",
-      "Safety tests",
-      "Reports & tracking",
-    ],
-    img: engineeringImg,
-  },
-  {
-    icon: GraduationCap,
-    title: "Clinical Training",
-    desc: "On-site and remote training for doctors, technologists and biomedical engineers.",
-    bullets: [
-      "User operation training",
-      "Protocol optimization",
-      "Image quality",
-      "Safety & compliance",
-      "Refresher programs",
-    ],
-    img: trainingImg,
-  },
-  {
-    icon: Package,
-    title: "Spare Parts Supply",
-    desc: "Genuine OEM and premium compatible parts with fast regional delivery.",
-    bullets: [
-      "OEM certified parts",
-      "Factory refurbished parts",
-      "Wide inventory",
-      "Fast delivery",
-      "Warranty included",
-    ],
-    img: warehouseImg,
-  },
-  {
-    icon: Headphones,
-    title: "Technical Support",
-    desc: "Expert support whenever you need it to minimize downtime.",
-    bullets: [
-      "Remote diagnosis",
-      "On-site support",
-      "Troubleshooting",
-      "Software support",
-      "Priority response",
-    ],
-    img: remoteEngineerImg,
-  },
-  {
-    icon: Radar,
-    title: "Remote Diagnostics",
-    desc: "We remotely monitor your systems to detect issues early and prevent failures.",
-    bullets: [
-      "System health monitoring",
-      "Error code analysis",
-      "Performance trends",
-      "Predictive alerts",
-      "Software updates",
-    ],
-    img: remoteImg,
-  },
+const CORE: { icon: LucideIcon; img: string }[] = [
+  { icon: Wrench, img: cathImg },
+  { icon: Settings2, img: engineeringImg },
+  { icon: GraduationCap, img: trainingImg },
+  { icon: Package, img: warehouseImg },
+  { icon: Headphones, img: remoteEngineerImg },
+  { icon: Radar, img: remoteImg },
 ];
 
-function ServiceCard({ item }: { item: (typeof CORE)[number] }) {
+type CoreText = { title: string; desc: string; bullets: string[] };
+
+function ServiceCard({ item, text, learnMore }: { item: (typeof CORE)[number]; text: CoreText; learnMore: string }) {
   const Icon = item.icon;
   return (
     <article className="grid grid-cols-[42%_58%] overflow-hidden rounded-2xl border border-border bg-white shadow-[0_1px_2px_rgba(15,23,42,0.04)] transition hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-lg">
       <div className="relative">
         <img
           src={item.img}
-          alt={item.title}
+          alt={text.title}
           className="h-full w-full object-cover"
           loading="lazy"
           decoding="async"
@@ -549,14 +360,14 @@ function ServiceCard({ item }: { item: (typeof CORE)[number] }) {
             <Icon className="h-4 w-4 text-primary sm:h-4.5 sm:w-4.5" strokeWidth={1.7} />
           </div>
           <h3 className="min-w-0 font-display text-[calc(17*var(--desktop-px-unit))] font-extrabold leading-tight text-foreground [overflow-wrap:anywhere]">
-            {item.title}
+            {text.title}
           </h3>
         </div>
         <p className="mt-2 text-[calc(13*var(--desktop-px-unit))] leading-snug text-muted-foreground sm:mt-3 sm:leading-relaxed">
-          {item.desc}
+          {text.desc}
         </p>
         <ul className="mt-2 space-y-1 sm:mt-3 sm:space-y-1.5">
-          {item.bullets.map((b) => (
+          {text.bullets.map((b) => (
             <li
               key={b}
               className="flex items-center gap-2 text-[calc(12.5*var(--desktop-px-unit))] leading-snug text-foreground/85"
@@ -572,7 +383,7 @@ function ServiceCard({ item }: { item: (typeof CORE)[number] }) {
           href="#request"
           className="mt-3 inline-flex min-h-[44px] items-center gap-1.5 text-[calc(12.5*var(--desktop-px-unit))] font-semibold text-primary hover:underline sm:mt-4 sm:min-h-0"
         >
-          Learn More <ArrowRight className="h-3.5 w-3.5" />
+          {learnMore} <ArrowRight className="h-3.5 w-3.5" />
         </a>
       </div>
     </article>
@@ -580,18 +391,19 @@ function ServiceCard({ item }: { item: (typeof CORE)[number] }) {
 }
 
 function CoreServices() {
+  const t = useMessages().servicesPage.core;
   return (
     <section className="bg-white pb-12 sm:pb-20">
       <div className="mx-auto max-w-[100rem] px-6 lg:px-10">
         <div className="text-center">
           <h2 className="font-display text-3xl font-extrabold tracking-tight text-foreground sm:text-4xl">
-            Our Core Services
+            {t.title}
           </h2>
           <div className="mx-auto mt-3 h-[calc(3*var(--desktop-px-unit))] w-14 rounded-full bg-primary" />
         </div>
         <div className="mt-8 grid gap-4 sm:mt-12 sm:gap-6 md:grid-cols-2 xl:grid-cols-3">
-          {CORE.map((c) => (
-            <ServiceCard key={c.title} item={c} />
+          {CORE.map((c, i) => (
+            <ServiceCard key={i} item={c} text={t.items[i]} learnMore={t.learnMore} />
           ))}
         </div>
       </div>
@@ -603,96 +415,30 @@ function CoreServices() {
 /*  EQUIPMENT WE SUPPORT                                              */
 /* ================================================================== */
 
-const EQUIPMENT: { name: string; img: string; services: string[] }[] = [
-  {
-    name: "MRI Systems",
-    img: mriImg,
-    services: [
-      "Installation",
-      "Calibration",
-      "Maintenance",
-      "Software Updates",
-      "Clinical Training",
-    ],
-  },
-  {
-    name: "CT Scanners",
-    img: ctImg,
-    services: [
-      "Installation",
-      "Calibration",
-      "Maintenance",
-      "Software Updates",
-      "Clinical Training",
-    ],
-  },
-  {
-    name: "Cath Lab Systems",
-    img: cathImg,
-    services: [
-      "Installation",
-      "Calibration",
-      "Maintenance",
-      "Software Updates",
-      "Clinical Training",
-    ],
-  },
-  {
-    name: "PET/CT Systems",
-    img: petImg,
-    services: [
-      "Installation",
-      "Calibration",
-      "Maintenance",
-      "Software Updates",
-      "Clinical Training",
-    ],
-  },
-  {
-    name: "X-Ray & Fluoroscopy",
-    img: xrayImg,
-    services: [
-      "Installation",
-      "Calibration",
-      "Maintenance",
-      "Software Updates",
-      "Clinical Training",
-    ],
-  },
-  {
-    name: "Ultrasound Systems",
-    img: usImg,
-    services: [
-      "Installation",
-      "Calibration",
-      "Maintenance",
-      "Software Updates",
-      "Clinical Training",
-    ],
-  },
-];
+const EQUIPMENT_IMGS = [mriImg, ctImg, cathImg, petImg, xrayImg, usImg];
 
 function Equipment() {
+  const t = useMessages().servicesPage.equipment;
   return (
     <section className="bg-white pb-20">
       <div className="mx-auto max-w-[100rem] px-6 lg:px-10">
         <div className="text-center">
           <h2 className="font-display text-3xl font-extrabold tracking-tight text-foreground sm:text-4xl">
-            Equipment We Support
+            {t.title}
           </h2>
           <div className="mx-auto mt-3 h-[calc(3*var(--desktop-px-unit))] w-14 rounded-full bg-primary" />
         </div>
 
         <div className="mt-12 grid grid-cols-2 gap-5 md:grid-cols-3 lg:grid-cols-6">
-          {EQUIPMENT.map((eq) => (
+          {EQUIPMENT_IMGS.map((img, i) => (
             <article
-              key={eq.name}
+              key={i}
               className="overflow-hidden rounded-xl border border-border bg-white transition hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-lg"
             >
               <div className="aspect-[4/3] overflow-hidden">
                 <img
-                  src={eq.img}
-                  alt={eq.name}
+                  src={img}
+                  alt={t.names[i]}
                   className="h-full w-full object-cover"
                   loading="lazy"
                   decoding="async"
@@ -700,10 +446,10 @@ function Equipment() {
               </div>
               <div className="p-4">
                 <h3 className="font-display text-[calc(14*var(--desktop-px-unit))] font-bold text-foreground">
-                  {eq.name}
+                  {t.names[i]}
                 </h3>
                 <ul className="mt-3 space-y-1 text-[calc(12*var(--desktop-px-unit))] text-muted-foreground">
-                  {eq.services.map((s) => (
+                  {t.services.map((s) => (
                     <li key={s} className="flex items-center gap-1.5">
                       <span className="h-1 w-1 rounded-full bg-muted-foreground/60" />
                       {s}
@@ -714,7 +460,7 @@ function Equipment() {
                   href="#request"
                   className="mt-3 inline-flex items-center gap-1 text-[calc(11.5*var(--desktop-px-unit))] font-semibold text-primary hover:underline"
                 >
-                  Learn Details <ArrowRight className="h-3 w-3" />
+                  {t.learnDetails} <ArrowRight className="h-3 w-3" />
                 </a>
               </div>
             </article>
@@ -729,41 +475,23 @@ function Equipment() {
 /*  WHY HOSPITALS CHOOSE ABUFARHA                                     */
 /* ================================================================== */
 
-const WHY: { icon: LucideIcon; title: string; desc: string }[] = [
-  {
-    icon: ShieldCheck,
-    title: "Certified Engineers",
-    desc: "Our biomedical engineers are highly trained and OEM certified with years of field experience.",
-  },
-  {
-    icon: BadgeCheck,
-    title: "OEM Standards",
-    desc: "We follow manufacturer guidelines and use approved procedures and tools.",
-  },
-  {
-    icon: Radar,
-    title: "Fast Response",
-    desc: "Quick turnaround time with 24/7 support to minimize downtime.",
-  },
-  {
-    icon: MapPin,
-    title: "Regional Coverage",
-    desc: "Strong presence across Africa & the Middle East with local support teams.",
-  },
-];
+const WHY_ICONS: LucideIcon[] = [ShieldCheck, BadgeCheck, Radar, MapPin];
 
 function WhyChoose() {
+  const t = useMessages().servicesPage.why;
   return (
     <section className="bg-white py-8">
       <div className="mx-auto max-w-[100rem] px-6 lg:px-10">
         <div className="grid items-center gap-8 rounded-2xl bg-[#0d0f12] px-8 py-10 text-white lg:grid-cols-[minmax(0,calc(240*var(--desktop-px-unit)))_1fr]">
           <h2 className="font-display text-[calc(26*var(--desktop-px-unit))] font-extrabold leading-tight">
-            Why Hospitals
+            {t.title1}
             <br />
-            Choose AbuFarha
+            {t.title2}
           </h2>
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            {WHY.map(({ icon: Icon, title, desc }) => (
+            {t.items.map(({ title, desc }, i) => {
+              const Icon = WHY_ICONS[i];
+              return (
               <div key={title} className="flex flex-col">
                 <div className="grid h-10 w-10 place-items-center rounded-full border border-primary/40 bg-primary/10">
                   <Icon className="h-5 w-5 text-primary" strokeWidth={1.7} />
@@ -775,7 +503,8 @@ function WhyChoose() {
                   {desc}
                 </p>
               </div>
-            ))}
+              );
+            })}
           </div>
         </div>
       </div>
@@ -806,13 +535,13 @@ const EQUIPMENT_TYPES = [
   "Other",
 ];
 
-function AfricaMap() {
+function AfricaMap({ label }: { label: (n: number) => string }) {
   const supported = useMemo(() => AFRICA_COUNTRIES.filter((c) => c.sup).length, []);
   return (
     <svg
       viewBox={`0 -60 ${MAP_W} ${MAP_H + 60}`}
       className="h-auto w-full"
-      aria-label={`Coverage map — ${supported} supported countries`}
+      aria-label={label(supported)}
     >
       {AFRICA_COUNTRIES.map((c) => (
         <path
@@ -829,6 +558,9 @@ function AfricaMap() {
 
 function Coverage() {
   const leadMessages = useMessages();
+  const locale = useLocale();
+  const t = leadMessages.servicesPage;
+  const f = t.form;
   const [submitted, setSubmitted] = useState(false);
   const [submitting, setSubmitting] = useState(false);
   const [phone, setPhone] = useState("");
@@ -856,7 +588,7 @@ function Coverage() {
     const fd = new FormData(e.currentTarget);
     const get = (k: string) => String(fd.get(k) ?? "").trim();
     if (phone.replace(/\D/g, "").length < 6) {
-      setError("Please enter a valid phone number.");
+      setError(f.phoneInvalid);
       return;
     }
     setSubmitting(true);
@@ -889,7 +621,7 @@ function Coverage() {
       }
       setSubmitted(true);
     } catch {
-      setError("We couldn't send your request. Please try again, or contact us by phone or WhatsApp.");
+      setError(leadMessages.form.failed);
     } finally {
       setSubmitting(false);
     }
@@ -900,9 +632,9 @@ function Coverage() {
       <div className="mx-auto grid max-w-[100rem] gap-8 px-6 lg:grid-cols-2 lg:px-10">
         {/* LEFT — coverage */}
         <div className="rounded-2xl bg-white p-8 shadow-sm">
-          <h2 className="font-display text-2xl font-extrabold text-foreground">Our Coverage</h2>
+          <h2 className="font-display text-2xl font-extrabold text-foreground">{t.coverage.title}</h2>
           <p className="mt-2 max-w-sm text-[calc(13.5*var(--desktop-px-unit))] text-muted-foreground">
-            Supporting healthcare across Africa &amp; the Middle East.
+            {t.coverage.lead}
           </p>
 
           <div className="mt-6 flex items-start gap-6">
@@ -910,34 +642,34 @@ function Coverage() {
               <div>
                 <div className="font-display text-3xl font-extrabold text-foreground">{statText(STATS.countries)}</div>
                 <div className="mt-1 text-[calc(11.5*var(--desktop-px-unit))] uppercase tracking-wider text-muted-foreground">
-                  Countries
+                  {t.coverage.countries}
                 </div>
               </div>
               <div>
                 <div className="font-display text-3xl font-extrabold text-foreground">{statText(STATS.projects)}</div>
                 <div className="mt-1 text-[calc(11.5*var(--desktop-px-unit))] uppercase tracking-wider text-muted-foreground">
-                  Projects
+                  {t.coverage.projects}
                 </div>
               </div>
               <div>
                 <div className="font-display text-3xl font-extrabold text-foreground">{statText(STATS.support)}</div>
                 <div className="mt-1 text-[calc(11.5*var(--desktop-px-unit))] uppercase tracking-wider text-muted-foreground">
-                  Support
+                  {t.coverage.support}
                 </div>
               </div>
             </div>
           </div>
 
           <div className="mt-6 overflow-hidden">
-            <AfricaMap />
+            <AfricaMap label={t.coverage.mapAria} />
           </div>
 
           <div className="mt-4 flex items-center gap-6 text-[calc(12*var(--desktop-px-unit))] text-muted-foreground">
             <span className="inline-flex items-center gap-2">
-              <span className="h-3 w-3 rounded-full bg-primary" /> Our Presence
+              <span className="h-3 w-3 rounded-full bg-primary" /> {t.coverage.presence}
             </span>
             <span className="inline-flex items-center gap-2">
-              <span className="h-3 w-3 rounded-full bg-gray-300" /> Partner Network
+              <span className="h-3 w-3 rounded-full bg-gray-300" /> {t.coverage.partners}
             </span>
           </div>
         </div>
@@ -945,38 +677,38 @@ function Coverage() {
         {/* RIGHT — form */}
         <div className="rounded-2xl bg-white p-8 shadow-sm">
           <h2 className="font-display text-2xl font-extrabold text-foreground">
-            Request a Service
+            {f.title}
           </h2>
           <p className="mt-2 text-[calc(13.5*var(--desktop-px-unit))] text-muted-foreground">
-            Tell us about your needs and our team will get back to you.
+            {f.lead}
           </p>
 
           {submitted ? (
             <div className="mt-8 rounded-xl border border-primary/30 bg-primary/5 p-6 text-center">
               <BadgeCheck className="mx-auto h-8 w-8 text-primary" />
               <div className="mt-3 font-display text-lg font-bold text-foreground">
-                Request received
+                {f.doneTitle}
               </div>
               <p className="mt-1 text-[calc(13*var(--desktop-px-unit))] text-muted-foreground">
-                Your request has been saved and our service team will contact you.
+                {f.doneBody}
               </p>
             </div>
           ) : (
             <form onSubmit={onSubmit} className="relative mt-6 grid gap-4 sm:grid-cols-2">
               <Honeypot value={botField} onChange={setBotField} />
-              <Field label="Full Name" required>
+              <Field label={f.fullName} required>
                 <input name="fullName" autoComplete="name" required maxLength={120} className={inputCls} />
               </Field>
-              <Field label="Hospital / Facility" required>
+              <Field label={f.facility} required>
                 <input name="facility" autoComplete="organization" required maxLength={160} className={inputCls} />
               </Field>
-              <Field label="Email Address" required>
+              <Field label={f.email} required>
                 <input name="email" type="email" autoComplete="email" required maxLength={255} className={inputCls} />
               </Field>
-              <Field label="Phone Number" required>
+              <Field label={f.phone} required>
                 <PhoneField value={phone} onChange={setPhone} country={countryIso || undefined} />
               </Field>
-              <Field label="Country" required>
+              <Field label={f.country} required>
                 <select
                   name="country"
                   required
@@ -988,63 +720,63 @@ function Coverage() {
                   }}
                 >
                   <option value="" disabled>
-                    Select Country
+                    {f.selectCountry}
                   </option>
                   {SERVICE_COUNTRIES.map((c) => (
                     <option key={c.iso2} value={c.iso2}>
-                      {c.name}
+                      {countryNameIn(locale, c.iso2, c.name)}
                     </option>
                   ))}
                 </select>
               </Field>
-              <Field label="Service Type" required>
+              <Field label={f.serviceType} required>
                 <select name="serviceType" required className={inputCls} defaultValue="">
                   <option value="" disabled>
-                    Select Service
+                    {f.selectService}
                   </option>
-                  {SERVICE_TYPES.map((s) => (
-                    <option key={s}>{s}</option>
+                  {SERVICE_TYPES.map((s, i) => (
+                    <option key={s} value={s}>{f.serviceTypes[i]}</option>
                   ))}
                 </select>
               </Field>
-              <Field label="Equipment Type">
+              <Field label={f.equipmentType}>
                 <select name="equipmentType" className={inputCls} defaultValue="">
                   <option value="" disabled>
-                    Select Equipment
+                    {f.selectEquipment}
                   </option>
-                  {EQUIPMENT_TYPES.map((s) => (
-                    <option key={s}>{s}</option>
+                  {EQUIPMENT_TYPES.map((s, i) => (
+                    <option key={s} value={s}>{f.equipmentTypes[i]}</option>
                   ))}
                 </select>
               </Field>
-              <Field label="Equipment Serial Number">
+              <Field label={f.serial}>
                 <input name="serial" maxLength={80} className={inputCls} />
               </Field>
-              <Field label="Preferred Visit Date">
+              <Field label={f.visitDate}>
                 <input name="visitDate" type="date" className={inputCls} />
               </Field>
-              <Field label="Problem Description" required>
+              <Field label={f.description} required>
                 <textarea
                   name="description"
                   required
                   maxLength={1500}
                   rows={1}
-                  placeholder="Please describe the issue or service you need..."
+                  placeholder={f.descriptionPh}
                   className={cn(inputCls, "resize-none")}
                 />
               </Field>
 
               <p className="text-[calc(12.5*var(--desktop-px-unit))] text-muted-foreground sm:col-span-2">
-                Have photos of the issue? Online photo upload isn't available yet — please{" "}
+                {f.photosA}{" "}
                 <a
                   href={whatsappUrl("Hello AbuFarha Medical Supplies, I'm sending photos for my service request.")}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="font-semibold text-primary hover:underline"
                 >
-                  send them on WhatsApp
+                  {f.photosLink}
                 </a>{" "}
-                after submitting.
+                {f.photosB}
               </p>
 
               <label className="flex cursor-pointer items-start gap-2.5 text-[calc(12.5*var(--desktop-px-unit))] leading-relaxed text-muted-foreground sm:col-span-2">
@@ -1055,10 +787,9 @@ function Coverage() {
                   className="mt-0.5 h-4 w-4 shrink-0 accent-[color:var(--primary)]"
                 />
                 <span>
-                  I agree that AbuFarha Medical may store my details and contact me about this
-                  request, as described in the{" "}
+                  {f.consentA}{" "}
                   <Link to="/privacy-policy" className="font-semibold text-primary hover:underline">
-                    Privacy Policy
+                    {f.privacy}
                   </Link>
                   .
                 </span>
@@ -1070,7 +801,7 @@ function Coverage() {
                 aria-busy={submitting}
                 className="sm:col-span-2 mt-2 inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground transition hover:bg-primary/90 disabled:opacity-70"
               >
-                {submitting ? "Submitting…" : "Submit Request"} <ArrowRight className="h-4 w-4" />
+                {submitting ? f.submitting : f.submit} <ArrowRight className="h-4 w-4" />
               </button>
               {error && (
                 <p role="alert" className="text-sm font-medium text-destructive sm:col-span-2">
@@ -1112,12 +843,13 @@ function Field({
 /* ================================================================== */
 
 function EmergencyCTA() {
+  const t = useMessages().servicesPage.emergency;
   return (
     <section className="relative isolate overflow-hidden bg-[#0d0f12] text-white">
       <div className="absolute inset-y-0 right-0 w-1/2">
         <img
           src={ctaImg}
-          alt="AbuFarha service engineer"
+          alt={t.imgAlt}
           className="h-full w-full object-cover opacity-70"
           loading="lazy"
           decoding="async"
@@ -1127,12 +859,12 @@ function EmergencyCTA() {
       <div className="relative mx-auto grid max-w-[100rem] gap-8 px-6 py-14 lg:grid-cols-[1.1fr_1fr] lg:px-10">
         <div>
           <h2 className="font-display text-3xl font-extrabold leading-tight sm:text-4xl">
-            Need Immediate Support?
+            {t.title1}
             <br />
-            <span className="text-primary">We're Available 24/7</span>
+            <span className="text-primary">{t.title2}</span>
           </h2>
           <p className="mt-3 max-w-md text-[calc(13.5*var(--desktop-px-unit))] text-white/70">
-            Our engineers are ready to help you anytime, anywhere.
+            {t.lead}
           </p>
           <div className="mt-8 grid gap-4 sm:grid-cols-3">
             <a
@@ -1142,10 +874,10 @@ function EmergencyCTA() {
               <Phone className="h-5 w-5 shrink-0 text-primary" />
               <div className="min-w-0">
                 <div className="text-[calc(12*var(--desktop-px-unit))] uppercase tracking-wider text-white/60 [overflow-wrap:anywhere]">
-                  Call Us
+                  {t.call}
                 </div>
                 <div className="mt-1 text-[calc(13.5*var(--desktop-px-unit))] font-semibold text-white [overflow-wrap:anywhere]">
-                  +20 123 456 7890
+                  {COMPANY.phone}
                 </div>
               </div>
             </a>
@@ -1156,10 +888,10 @@ function EmergencyCTA() {
               <MessageCircle className="h-5 w-5 shrink-0 text-primary" />
               <div className="min-w-0">
                 <div className="text-[calc(12*var(--desktop-px-unit))] uppercase tracking-wider text-white/60 [overflow-wrap:anywhere]">
-                  WhatsApp
+                  {t.whatsapp}
                 </div>
                 <div className="mt-1 text-[calc(13.5*var(--desktop-px-unit))] font-semibold text-white [overflow-wrap:anywhere]">
-                  Chat with our team
+                  {t.chat}
                 </div>
               </div>
             </a>
@@ -1170,7 +902,7 @@ function EmergencyCTA() {
               <Mail className="h-5 w-5 shrink-0 text-primary" />
               <div className="min-w-0">
                 <div className="text-[calc(12*var(--desktop-px-unit))] uppercase tracking-wider text-white/60 [overflow-wrap:anywhere]">
-                  Email Us
+                  {t.email}
                 </div>
                 <div className="mt-1 text-[calc(13.5*var(--desktop-px-unit))] font-semibold text-white [overflow-wrap:anywhere]">
                   {COMPANY.email}
@@ -1189,6 +921,10 @@ function EmergencyCTA() {
 const SERVICE_REFS = SERVICE_ITEMS.map((item) => item.id);
 
 export function ServicesPage() {
+  // The related-knowledge block lists Knowledge Center articles, which are
+  // English-only for now; French and Spanish pages leave it out until they
+  // are translated, so those pages stay single-language.
+  const locale = useLocale();
   return (
     <>
       <Hero />
@@ -1198,7 +934,7 @@ export function ServicesPage() {
       <WhyChoose />
       <Coverage />
       <EmergencyCTA />
-      <ExploreRelatedKnowledge refs={SERVICE_REFS} preset="service" />
+      {locale === "en" && <ExploreRelatedKnowledge refs={SERVICE_REFS} preset="service" />}
     </>
   );
 }

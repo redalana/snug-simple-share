@@ -3,13 +3,16 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 import { Plus, Minus, Phone } from "lucide-react";
 import { FAQS, FAQ_CATS, type FaqCat } from "./data";
+import { useT } from "@/lib/i18n";
 
 export function FAQ() {
+  const t = useT().afterSalesPage.faq;
+  const catLabel = (c: FaqCat) => t.cats[FAQ_CATS.indexOf(c)];
   const [open, setOpen] = useState<number | null>(0);
   const [query, setQuery] = useState("");
   const [cat, setCat] = useState<FaqCat>("All");
 
-  const filtered = FAQS.map((f, i) => ({ ...f, i })).filter((f) => {
+  const filtered = FAQS.map((f, i) => ({ ...f, ...t.items[i], i })).filter((f) => {
     const matchCat = cat === "All" || f.cat === cat;
     const q = query.trim().toLowerCase();
     const matchQ = !q || f.q.toLowerCase().includes(q) || f.a.toLowerCase().includes(q);
@@ -22,37 +25,35 @@ export function FAQ() {
         <div className="grid gap-16 lg:grid-cols-[0.85fr_1.15fr]">
           <div className="lg:sticky lg:top-32 lg:self-start">
             <div className="text-[calc(11*var(--desktop-px-unit))] font-semibold uppercase tracking-[0.28em] text-primary">
-              Knowledge Center
+              {t.eyebrow}
             </div>
             <h2 className="mt-3 font-display text-4xl font-extrabold leading-[1.02] tracking-tight text-foreground sm:text-[3.5rem]">
-              Everything
+              {t.title[0]}
               <br />
-              you need
+              {t.title[1]}
               <br />
-              to know.
+              {t.title[2]}
             </h2>
             <p className="mt-6 max-w-md text-[calc(15.5*var(--desktop-px-unit))] leading-relaxed text-muted-foreground">
-              Answers to the most common questions from biomedical engineers, procurement teams and
-              hospital directors.
+              {t.lead}
             </p>
 
             {/* still need help */}
             <div className="mt-10 rounded-2xl border border-border bg-white p-6 shadow-[0_20px_50px_-30px_rgba(0,0,0,0.15)]">
               <div className="text-[calc(11*var(--desktop-px-unit))] font-semibold uppercase tracking-[0.22em] text-primary">
-                Still Need Help?
+                {t.helpLabel}
               </div>
               <div className="mt-2 font-display text-xl font-bold text-foreground">
-                Talk to an engineer directly.
+                {t.helpTitle}
               </div>
               <p className="mt-2 text-[calc(13*var(--desktop-px-unit))] leading-relaxed text-muted-foreground">
-                Our support engineers are on call around the clock for any technical or clinical
-                question.
+                {t.helpBody}
               </p>
               <a
                 href={telHref(COMPANY.phone)}
                 className="mt-4 inline-flex items-center gap-2 rounded-full bg-ink px-5 py-3 text-[calc(13*var(--desktop-px-unit))] font-bold text-white transition-all hover:-translate-y-0.5"
               >
-                <Phone className="h-4 w-4" /> Talk to an Engineer
+                <Phone className="h-4 w-4" /> {t.helpCta}
               </a>
             </div>
           </div>
@@ -78,7 +79,8 @@ export function FAQ() {
                   type="search"
                   value={query}
                   onChange={(e) => setQuery(e.target.value)}
-                  placeholder="Search questions — e.g. warranty, parts, training"
+                  placeholder={t.searchPh}
+                  aria-label={t.searchAria}
                   className="w-full bg-transparent py-3 text-[calc(14.5*var(--desktop-px-unit))] text-foreground outline-none placeholder:text-muted-foreground/70"
                 />
               </div>
@@ -95,14 +97,14 @@ export function FAQ() {
                       : "border-border bg-white text-foreground hover:border-foreground/40"
                   }`}
                 >
-                  {c}
+                  {catLabel(c)}
                 </button>
               ))}
             </div>
 
             {filtered.length === 0 ? (
               <div className="rounded-2xl border border-dashed border-border bg-white/50 p-10 text-center text-[calc(14*var(--desktop-px-unit))] text-muted-foreground">
-                No questions match your search. Try a different keyword.
+                {t.empty}
               </div>
             ) : (
               <div className="space-y-4">
@@ -125,7 +127,7 @@ export function FAQ() {
                       >
                         <div className="min-w-0">
                           <div className="text-[calc(10.5*var(--desktop-px-unit))] font-semibold uppercase tracking-[0.2em] text-primary">
-                            {fcat}
+                            {catLabel(fcat)}
                           </div>
                           <div className="mt-1.5 text-[calc(17.5*var(--desktop-px-unit))] font-semibold leading-snug text-foreground sm:text-[calc(19*var(--desktop-px-unit))]">
                             {q}

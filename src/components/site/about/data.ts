@@ -377,11 +377,6 @@ export const WHY = [
     title: "OEM Standards",
     desc: "Every install, calibration and service action follows manufacturer specifications and is fully traceable and documented.",
   },
-  {
-    icon: Award,
-    title: "One-Year Warranty",
-    desc: "Every new installation is backed by a one-year warranty covering parts and engineering labor — with clear escalation paths.",
-  },
 ];
 
 export const CERTS = [
@@ -452,13 +447,6 @@ export const METRICS: Metric[] = [
     label: "Biomedical Engineers",
     sub: "In-house engineering team",
     icon: Cpu,
-  },
-  {
-    value: 100,
-    suffix: "%",
-    label: "OEM Certified",
-    sub: "All partnerships manufacturer-certified",
-    icon: HardHat,
   },
   {
     value: 24,

@@ -1,6 +1,10 @@
 import { motion } from "framer-motion";
 import { ArrowRight, Radio, Signal, LineChart, Cog, Zap } from "lucide-react";
 import { LIVE_STATUS, TONE_MAP, remoteImg } from "./data";
+import { useLocalizeHref, useT } from "@/lib/i18n";
+
+const FEATURE_ICONS = [Radio, LineChart, Cog, Zap];
+const FEATURE_LAYOUT = ["sm:col-span-2 sm:p-7", "", "", "sm:col-span-2"];
 
 function FeatureCard({
   icon: Icon,
@@ -36,6 +40,8 @@ function FeatureCard({
 }
 
 export function RemoteDiagnostics() {
+  const t = useT().afterSalesPage.remote;
+  const localizeHref = useLocalizeHref();
   return (
     <section className="relative overflow-hidden bg-background py-16 lg:py-20">
       <div className="mx-auto grid max-w-[100rem] gap-16 px-6 lg:grid-cols-[55fr_45fr] lg:items-start lg:gap-20 lg:px-10">
@@ -51,7 +57,7 @@ export function RemoteDiagnostics() {
           <div className="relative overflow-hidden rounded-3xl shadow-[0_50px_100px_-40px_rgba(0,0,0,0.55)]">
             <motion.img
               src={remoteImg}
-              alt="Biomedical engineer using a tablet beside an MRI scanner to remotely monitor equipment health"
+              alt={t.imgAlt}
               className="h-full w-full object-cover"
               loading="lazy"
               width={1600}
@@ -77,18 +83,18 @@ export function RemoteDiagnostics() {
                   <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-emerald-400" />
                 </span>
                 <div className="text-[calc(11*var(--desktop-px-unit))] font-semibold uppercase tracking-[0.22em]">
-                  Connected
+                  {t.connected}
                 </div>
                 <div className="ml-auto text-[calc(10*var(--desktop-px-unit))] font-medium uppercase tracking-[0.18em] text-white/60">
-                  Live
+                  {t.live}
                 </div>
               </div>
               <div className="mt-2 text-[calc(13*var(--desktop-px-unit))] font-medium text-white/90">
-                24/7 Live Monitoring
+                {t.monitoring}
               </div>
               <div className="mt-3 flex items-center justify-between border-t border-white/15 pt-3 text-[calc(11*var(--desktop-px-unit))] text-white/70">
-                <span className="uppercase tracking-[0.18em]">Last Sync</span>
-                <span className="font-semibold text-white">18 sec ago</span>
+                <span className="uppercase tracking-[0.18em]">{t.lastSync}</span>
+                <span className="font-semibold text-white">{t.syncAgo}</span>
               </div>
             </motion.div>
           </div>
@@ -97,46 +103,29 @@ export function RemoteDiagnostics() {
         {/* RIGHT — Content */}
         <div>
           <div className="text-[calc(11*var(--desktop-px-unit))] font-semibold uppercase tracking-[0.28em] text-primary">
-            Proactive Support
+            {t.eyebrow}
           </div>
           <h2 className="mt-3 font-display text-4xl font-extrabold leading-[1.05] tracking-tight text-foreground sm:text-[3.25rem]">
-            Every System.
+            {t.title1}
             <br />
-            Always Connected.
+            {t.title2}
           </h2>
           <p className="mt-6 max-w-lg text-[calc(16*var(--desktop-px-unit))] leading-[1.75] text-muted-foreground">
-            Our biomedical engineers monitor installed systems around the clock — detecting issues
-            early and resolving them remotely before downtime reaches your hospital.
+            {t.lead}
           </p>
 
           {/* Asymmetric feature grid */}
           <div className="mt-14 grid gap-5 sm:grid-cols-2">
-            <FeatureCard
-              icon={Radio}
-              title="Remote Diagnostics"
-              desc="Real-time remote troubleshooting and issue detection across every connected system."
-              className="sm:col-span-2 sm:p-7"
-              delay={0}
-            />
-            <FeatureCard
-              icon={LineChart}
-              title="Predictive Monitoring"
-              desc="Continuous health telemetry on every installed device."
-              delay={0.08}
-            />
-            <FeatureCard
-              icon={Cog}
-              title="OEM Software Updates"
-              desc="Manufacturer-approved updates and configuration support."
-              delay={0.16}
-            />
-            <FeatureCard
-              icon={Zap}
-              title="Rapid Engineer Response"
-              desc="Certified biomedical engineers available for critical support across the region."
-              className="sm:col-span-2"
-              delay={0.24}
-            />
+            {t.features.map((f, fi) => (
+              <FeatureCard
+                key={f.t}
+                icon={FEATURE_ICONS[fi]}
+                title={f.t}
+                desc={f.d}
+                className={FEATURE_LAYOUT[fi]}
+                delay={fi * 0.08}
+              />
+            ))}
           </div>
 
           {/* Live Equipment Status — premium dashboard */}
@@ -151,15 +140,16 @@ export function RemoteDiagnostics() {
               <div className="flex items-center gap-2.5">
                 <Signal className="h-4 w-4 text-emerald-500" strokeWidth={2} />
                 <span className="text-[calc(11.5*var(--desktop-px-unit))] font-semibold uppercase tracking-[0.22em] text-foreground">
-                  Live Equipment Status
+                  {t.statusTitle}
                 </span>
               </div>
               <span className="text-[calc(11*var(--desktop-px-unit))] font-medium text-muted-foreground">
-                Updated · just now
+                {t.updated}
               </span>
             </div>
             <ul className="divide-y divide-border/60">
-              {LIVE_STATUS.map(({ name, status, health, last, tone }) => {
+              {LIVE_STATUS.map(({ health, tone }, si) => {
+                const { name, status, last } = t.status[si];
                 const c = TONE_MAP[tone];
                 return (
                   <li
@@ -204,7 +194,7 @@ export function RemoteDiagnostics() {
                         </>
                       ) : (
                         <span className="text-[calc(12*var(--desktop-px-unit))] font-medium text-muted-foreground">
-                          Maintenance window
+                          {t.maintenanceWindow}
                         </span>
                       )}
                     </div>
@@ -217,10 +207,10 @@ export function RemoteDiagnostics() {
           {/* Secondary CTA */}
           <div className="mt-8">
             <a
-              href="#services"
+              href={localizeHref("/services")}
               className="group inline-flex items-center gap-2 border-b border-foreground/30 pb-1 text-[calc(13.5*var(--desktop-px-unit))] font-semibold uppercase tracking-[0.18em] text-foreground transition-colors hover:border-primary hover:text-primary"
             >
-              Explore Our Support Services
+              {t.explore}
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
             </a>
           </div>

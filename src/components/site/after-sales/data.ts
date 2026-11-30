@@ -29,17 +29,12 @@ import carmImg from "@/assets/sol-carm.jpg";
 
 export { heroImg, remoteImg, warehouseImg, engineeringImg, ctaImg };
 
+/** Text (name, status, last seen) is in messages afterSalesPage.remote.status, same order. */
 export const LIVE_STATUS = [
-  { name: "MRI Systems", status: "Online", health: 99, last: "18 sec ago", tone: "emerald" },
-  { name: "CT Systems", status: "Healthy", health: 98, last: "42 sec ago", tone: "emerald" },
-  { name: "Cath Lab", status: "Connected", health: 100, last: "9 sec ago", tone: "sky" },
-  {
-    name: "PET/CT",
-    status: "Scheduled Maintenance",
-    health: null,
-    last: "Next: Tomorrow",
-    tone: "amber",
-  },
+  { health: 99, tone: "emerald" },
+  { health: 98, tone: "emerald" },
+  { health: 100, tone: "sky" },
+  { health: null, tone: "amber" },
 ] as const;
 
 export const TONE_MAP: Record<string, { dot: string; text: string; bg: string; bar: string }> = {
@@ -53,51 +48,10 @@ export const TONE_MAP: Record<string, { dot: string; text: string; bg: string; b
   amber: { dot: "bg-amber-500", text: "text-amber-600", bg: "bg-amber-50", bar: "bg-amber-500" },
 };
 
-export const JOURNEY = [
-  {
-    icon: Phone,
-    t: "Problem Reported",
-    d: "Call, email or portal — a case is opened within minutes.",
-    detail: "Multi-channel intake with automatic triage and ticket routing.",
-  },
-  {
-    icon: Activity,
-    t: "Remote Diagnosis",
-    d: "Our engineers analyze logs and telemetry to isolate the cause.",
-    detail: "OEM-approved secure tunnels; most issues resolved without a visit.",
-  },
-  {
-    icon: Users,
-    t: "Engineer Assigned",
-    d: "Nearest certified engineer is dispatched with the right parts.",
-    detail: "Dispatched from the closest regional hub with pre-picked parts.",
-  },
-  {
-    icon: Truck,
-    t: "On-Site Arrival",
-    d: "Rapid dispatch from the nearest regional hub.",
-    detail: "GPS-tracked ETA shared with your biomed team in real time.",
-  },
-  {
-    icon: Wrench,
-    t: "Precision Repair",
-    d: "Genuine OEM parts, factory procedures, zero shortcuts.",
-    detail: "Every intervention logged for full audit and compliance trail.",
-  },
-  {
-    icon: Gauge,
-    t: "Calibration & QA",
-    d: "Full quality assurance to OEM performance specs.",
-    detail: "Image quality, dose and mechanical checks all restored to spec.",
-  },
-  {
-    icon: CheckCircle2,
-    t: "System Back Online",
-    d: "Handover, sign-off and follow-up support.",
-    detail: "Signed service report, warranty update and 7-day follow-up call.",
-  },
-];
+/** Step text is in messages afterSalesPage.journey.steps, same order. */
+export const JOURNEY_ICONS = [Phone, Activity, Users, Truck, Wrench, Gauge, CheckCircle2];
 
+/** name is the English value saved with service requests; labels are in messages afterSalesPage.gallery.names. */
 export const EQUIPMENT = [
   { name: "MRI Systems", href: "/products/mri-scanners", img: mriImg },
   { name: "CT Scanners", href: "/products/ct-scanners", img: ctImg },
@@ -111,91 +65,42 @@ export const EQUIPMENT = [
 
 export type EquipmentItem = (typeof EQUIPMENT)[number];
 
-export const PART_MODULES = [
-  { id: "mri", label: "MRI Parts", count: "In stock", note: "Coils, gradient amps, RF components" },
-  { id: "ct", label: "CT Parts", count: "In stock", note: "X-ray tubes, detectors, DAS boards" },
-  {
-    id: "cath",
-    label: "Cath Lab Parts",
-    count: "In stock",
-    note: "Flat panels, generators, table drives",
-  },
-  {
-    id: "petct",
-    label: "PET / CT Parts",
-    count: "In stock",
-    note: "PMT modules, crystals, cooling",
-  },
-  { id: "cal", label: "Calibration Kits", count: "In stock", note: "Phantoms, QA jigs, dosimetry" },
-];
+/** Labels are in messages afterSalesPage.parts.modules, same order. */
+export const PART_MODULES = [{ id: "mri" }, { id: "ct" }, { id: "cath" }, { id: "petct" }, { id: "cal" }];
 
 export const CONTACT_CHANNELS = [
   {
     icon: Phone,
-    label: "Emergency Hotline",
-    value: "+962 79 974 1318",
+    value: COMPANY.mobile,
     href: telHref(COMPANY.mobile),
     accent: "text-primary",
   },
   {
     icon: MessageSquare,
-    label: "WhatsApp Support",
-    value: "+962 79 974 1318",
+    value: COMPANY.mobile,
     href: whatsappUrl(),
     accent: "text-emerald-400",
   },
   {
     icon: Mail,
-    label: "Email Support",
     value: COMPANY.email,
     href: `mailto:${COMPANY.email}`,
     accent: "text-sky-400",
   },
 ];
 
-export const REASONS = [
-  "Emergency Breakdown",
-  "Preventive Maintenance",
-  "Spare Parts Request",
-  "Installation Support",
-  "Clinical Training",
-  "Warranty Assistance",
-];
-
+/** Category ids; labels are in messages afterSalesPage.faq.cats, same order. */
 export const FAQ_CATS = ["All", "Service", "Warranty", "Parts", "Training"] as const;
 export type FaqCat = (typeof FAQ_CATS)[number];
 
-export const FAQS: { q: string; a: string; cat: Exclude<FaqCat, "All"> }[] = [
-  {
-    q: "How can I request a service?",
-    a: "Submit the form above, call us, or email info@abufarhamedical.com. Our support team will review your request and contact you.",
-    cat: "Service",
-  },
-  {
-    q: "How fast can an engineer reach our site?",
-    a: "We prioritize critical downtime with rapid dispatch across Jordan and the wider MEA region — from the nearest field hub with the right parts on board.",
-    cat: "Service",
-  },
-  {
-    q: "What is the warranty coverage?",
-    a: "Every installation includes a 1-year free warranty covering parts and labor, with extended service contracts available for multi-year coverage, uptime guarantees and preventive maintenance.",
-    cat: "Warranty",
-  },
-  {
-    q: "Do you provide training for our staff?",
-    a: "Yes — clinical and biomedical training is included with every installation and available on demand. Sessions are led by OEM-certified application specialists on your own equipment.",
-    cat: "Training",
-  },
-  {
-    q: "Do you provide preventive maintenance?",
-    a: "Scheduled PM visits are included in our service contracts and can be booked ad-hoc for any supported equipment, following original OEM procedures and checklists.",
-    cat: "Service",
-  },
-  {
-    q: "Do you supply spare parts for all models?",
-    a: "We stock genuine OEM parts for every brand and modality we install and can source rare parts through our OEM partners with fully traceable documentation.",
-    cat: "Parts",
-  },
+/** Question/answer text is in messages afterSalesPage.faq.items, same order. */
+export const FAQS: { cat: Exclude<FaqCat, "All"> }[] = [
+  { cat: "Service" },
+  { cat: "Service" },
+  { cat: "Warranty" },
+  { cat: "Training" },
+  { cat: "Service" },
+  { cat: "Parts" },
 ];
 
 // Re-export icons commonly used by children

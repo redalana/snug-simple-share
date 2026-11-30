@@ -1,5 +1,7 @@
 import type { Messages } from "./en";
 import { aboutEs } from "./pages/about.es";
+import { servicesEs } from "./pages/services.es";
+import { afterSalesEs } from "./pages/afterSales.es";
 
 export const es: Messages = {
   common: {
@@ -808,4 +810,6 @@ export const es: Messages = {
     },
   },
   aboutPage: aboutEs,
+  servicesPage: servicesEs,
+  afterSalesPage: afterSalesEs,
 };

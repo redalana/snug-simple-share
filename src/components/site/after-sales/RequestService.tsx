@@ -1,4 +1,4 @@
-import { useRef, useState } from "react";
+import { useMemo, useRef, useState } from "react";
 import { z } from "zod";
 import { toast } from "sonner";
 import { ArrowRight, Phone, CheckCircle2, Loader2 } from "lucide-react";
@@ -6,26 +6,34 @@ import { PhoneField } from "@/components/site/PhoneField";
 import { SupportCenterPanel } from "./SupportCenterPanel";
 import { EQUIPMENT } from "./data";
 import { submitLead } from "@/lib/leads.functions";
-import { leadFailureText, useT as useMessages } from "@/lib/i18n";
+import { leadFailureText, useLocalizeHref, useT as useMessages } from "@/lib/i18n";
 import { Honeypot } from "@/components/site/Honeypot";
 import { COMPANY, telHref, whatsappUrl } from "@/config/companyFacts";
 
-const requestSchema = z.object({
-  name: z.string().trim().min(2, "Please enter your full name.").max(100),
-  phone: z.string().trim().min(6, "Please enter a valid phone number.").max(30),
-  email: z.string().trim().email("Please enter a valid email address.").max(255),
-  facility: z.string().trim().min(2, "Please enter your facility name.").max(150),
-  equipment: z.string().min(1, "Please select the equipment type."),
-  serial: z.string().max(80).optional(),
-  description: z.string().trim().min(10, "Please describe the issue (10+ characters).").max(1500),
-});
+type ErrorText = { name: string; phone: string; email: string; facility: string; equipment: string; description: string };
 
-type FormValues = z.infer<typeof requestSchema>;
+function makeSchema(e: ErrorText) {
+  return z.object({
+    name: z.string().trim().min(2, e.name).max(100),
+    phone: z.string().trim().min(6, e.phone).max(30),
+    email: z.string().trim().email(e.email).max(255),
+    facility: z.string().trim().min(2, e.facility).max(150),
+    equipment: z.string().min(1, e.equipment),
+    serial: z.string().max(80).optional(),
+    description: z.string().trim().min(10, e.description).max(1500),
+  });
+}
+
+type FormValues = z.infer<ReturnType<typeof makeSchema>>;
 type FieldKey = keyof FormValues;
 type Errors = Partial<Record<FieldKey, string>>;
 
 export function RequestService() {
   const leadMessages = useMessages();
+  const t = leadMessages.afterSalesPage.request;
+  const equipmentNames = leadMessages.afterSalesPage.gallery.names;
+  const localizeHref = useLocalizeHref();
+  const requestSchema = useMemo(() => makeSchema(t.errors), [t.errors]);
   const [values, setValues] = useState<FormValues>({
     name: "",
     phone: "",
@@ -70,7 +78,7 @@ export function RequestService() {
         if (!errs[key]) errs[key] = issue.message;
       }
       setErrors(errs);
-      toast.error("Please fix the highlighted fields.");
+      toast.error(t.toastFix);
       for (const k of order) {
         if (errs[k]) {
           fieldRefs.current[k]?.focus();
@@ -81,7 +89,7 @@ export function RequestService() {
     }
     if (!consent) {
       setConsentError(true);
-      toast.error("Please agree to the Privacy Policy so we can contact you.");
+      toast.error(t.toastConsent);
       return;
     }
     setSubmitting(true);
@@ -111,9 +119,9 @@ export function RequestService() {
         return;
       }
       setSubmitted(true);
-      toast.success("Service request received.");
+      toast.success(t.toastDone);
     } catch {
-      const msg = "We couldn't send your request. Please try again, or call us directly.";
+      const msg = t.failed;
       setSubmitError(msg);
       toast.error(msg);
     } finally {
@@ -148,16 +156,15 @@ export function RequestService() {
       <div className="relative mx-auto max-w-[80rem] px-6 lg:px-10">
         <div className="mx-auto max-w-2xl text-center">
           <div className="text-[calc(11*var(--desktop-px-unit))] font-semibold uppercase tracking-[0.28em] text-primary">
-            Request Service
+            {t.eyebrow}
           </div>
           <h2 className="mt-3 font-display text-4xl font-extrabold leading-[1.05] tracking-tight text-foreground sm:text-5xl">
-            Tell us what you need.
+            {t.title1}
             <br />
-            We&apos;ll take care of the rest.
+            {t.title2}
           </h2>
           <p className="mt-5 text-[calc(15*var(--desktop-px-unit))] leading-relaxed text-muted-foreground">
-            Submit a request and our support team will contact you about your equipment. For
-            critical downtime, please also call us directly.
+            {t.lead}
           </p>
         </div>
 
@@ -171,26 +178,24 @@ export function RequestService() {
                   <CheckCircle2 className="h-8 w-8" strokeWidth={2} />
                 </div>
                 <div className="mt-6 font-display text-2xl font-extrabold text-foreground">
-                  Request received.
+                  {t.doneTitle}
                 </div>
                 <p className="mt-3 max-w-md text-[calc(14.5*var(--desktop-px-unit))] leading-relaxed text-muted-foreground">
-                  Your service request has been saved and our support team will contact you. To
-                  share photos of the issue, send them to us on WhatsApp. For critical downtime,
-                  please also call us directly.
+                  {t.doneBody}
                 </p>
                 <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
                   <a
                     href={telHref(COMPANY.mobile)}
                     className="inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-bold text-white shadow-[0_16px_40px_-16px_rgba(220,38,38,0.8)]"
                   >
-                    <Phone className="h-4 w-4" /> Call Emergency Line
+                    <Phone className="h-4 w-4" /> {t.callEmergency}
                   </a>
                   <button
                     type="button"
                     onClick={reset}
                     className="inline-flex items-center gap-2 rounded-full border border-border bg-background px-6 py-3 text-sm font-bold text-foreground hover:bg-muted"
                   >
-                    Submit another request
+                    {t.another}
                   </button>
                 </div>
               </div>
@@ -198,7 +203,7 @@ export function RequestService() {
               <form className="relative grid gap-6 sm:grid-cols-2" onSubmit={onSubmit} noValidate>
                 <label className="block">
                   <span className={labelCls}>
-                    Full Name <span className="text-primary">*</span>
+                    {t.fullName} <span className="text-primary">*</span>
                   </span>
                   <input
                     ref={(el) => {
@@ -206,7 +211,7 @@ export function RequestService() {
                     }}
                     value={values.name}
                     onChange={(e) => set("name", e.target.value)}
-                    placeholder="Enter your full name"
+                    placeholder={t.namePh}
                     className={`${inputCls} ${errors.name ? errCls : ""}`}
                     aria-invalid={!!errors.name}
                   />
@@ -219,7 +224,7 @@ export function RequestService() {
 
                 <label className="block">
                   <span className={labelCls}>
-                    Phone Number <span className="text-primary">*</span>
+                    {t.phone} <span className="text-primary">*</span>
                   </span>
                   <div className="mt-2">
                     <PhoneField
@@ -237,7 +242,7 @@ export function RequestService() {
 
                 <label className="block">
                   <span className={labelCls}>
-                    Email Address <span className="text-primary">*</span>
+                    {t.email} <span className="text-primary">*</span>
                   </span>
                   <input
                     ref={(el) => {
@@ -246,7 +251,7 @@ export function RequestService() {
                     type="email"
                     value={values.email}
                     onChange={(e) => set("email", e.target.value)}
-                    placeholder="Enter email address"
+                    placeholder={t.emailPh}
                     className={`${inputCls} ${errors.email ? errCls : ""}`}
                     aria-invalid={!!errors.email}
                   />
@@ -259,7 +264,7 @@ export function RequestService() {
 
                 <label className="block">
                   <span className={labelCls}>
-                    Facility / Hospital <span className="text-primary">*</span>
+                    {t.facility} <span className="text-primary">*</span>
                   </span>
                   <input
                     ref={(el) => {
@@ -267,7 +272,7 @@ export function RequestService() {
                     }}
                     value={values.facility}
                     onChange={(e) => set("facility", e.target.value)}
-                    placeholder="Enter facility name"
+                    placeholder={t.facilityPh}
                     className={`${inputCls} ${errors.facility ? errCls : ""}`}
                     aria-invalid={!!errors.facility}
                   />
@@ -280,7 +285,7 @@ export function RequestService() {
 
                 <label className="block">
                   <span className={labelCls}>
-                    Equipment Type <span className="text-primary">*</span>
+                    {t.equipment} <span className="text-primary">*</span>
                   </span>
                   <select
                     ref={(el) => {
@@ -292,10 +297,12 @@ export function RequestService() {
                     aria-invalid={!!errors.equipment}
                   >
                     <option value="" disabled>
-                      Select equipment
+                      {t.selectEquipment}
                     </option>
-                    {EQUIPMENT.map((e) => (
-                      <option key={e.name}>{e.name}</option>
+                    {EQUIPMENT.map((e, i) => (
+                      <option key={e.name} value={e.name}>
+                        {equipmentNames[i]}
+                      </option>
                     ))}
                   </select>
                   {errors.equipment && (
@@ -306,18 +313,18 @@ export function RequestService() {
                 </label>
 
                 <label className="block">
-                  <span className={labelCls}>Serial Number</span>
+                  <span className={labelCls}>{t.serial}</span>
                   <input
                     value={values.serial ?? ""}
                     onChange={(e) => set("serial", e.target.value)}
-                    placeholder="Enter serial number"
+                    placeholder={t.serialPh}
                     className={inputCls}
                   />
                 </label>
 
                 <label className="block sm:col-span-2">
                   <span className={labelCls}>
-                    Problem Description <span className="text-primary">*</span>
+                    {t.description} <span className="text-primary">*</span>
                   </span>
                   <textarea
                     ref={(el) => {
@@ -326,7 +333,7 @@ export function RequestService() {
                     rows={5}
                     value={values.description}
                     onChange={(e) => set("description", e.target.value)}
-                    placeholder="Describe the issue in detail — symptoms, error codes, when it started"
+                    placeholder={t.descriptionPh}
                     className={`mt-2 w-full resize-none rounded-xl border border-border bg-background px-4 py-3 text-sm text-foreground outline-none transition-all focus:border-primary focus:ring-4 focus:ring-primary/10 ${errors.description ? errCls : ""}`}
                     aria-invalid={!!errors.description}
                   />
@@ -338,16 +345,16 @@ export function RequestService() {
                 </label>
 
                 <p className="text-[calc(13*var(--desktop-px-unit))] text-muted-foreground sm:col-span-2">
-                  Have photos of the issue? Online photo upload isn't available yet — please{" "}
+                  {t.photosA}{" "}
                   <a
                     href={whatsappUrl("Hello AbuFarha Medical Supplies, I'm sending photos for my service request.")}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="font-semibold text-primary hover:underline"
                   >
-                    send them on WhatsApp
+                    {t.photosLink}
                   </a>{" "}
-                  after submitting.
+                  {t.photosB}
                 </p>
 
                 <div className="sm:col-span-2">
@@ -364,17 +371,16 @@ export function RequestService() {
                       }}
                     />
                     <span>
-                      I agree that AbuFarha Medical may store my details and contact me about this
-                      request, as described in the{" "}
-                      <a href="/privacy-policy" className="font-semibold text-primary hover:underline">
-                        Privacy Policy
+                      {t.consentA}{" "}
+                      <a href={localizeHref("/privacy-policy")} className="font-semibold text-primary hover:underline">
+                        {t.privacy}
                       </a>
                       .
                     </span>
                   </label>
                   {consentError && (
                     <p id="rs-consent-error" role="alert" className="mt-1.5 text-[calc(12*var(--desktop-px-unit))] font-medium text-destructive">
-                      Please agree so we can contact you.
+                      {t.consentError}
                     </p>
                   )}
                   <Honeypot value={botField} onChange={setBotField} />
@@ -389,11 +395,11 @@ export function RequestService() {
                     {submitting ? (
                       <>
                         <Loader2 className="h-4 w-4 animate-spin" />
-                        Submitting…
+                        {t.submitting}
                       </>
                     ) : (
                       <>
-                        Submit Request
+                        {t.submit}
                         <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
                       </>
                     )}

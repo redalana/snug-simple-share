@@ -160,7 +160,6 @@ export const aboutFr: typeof aboutEn = {
       "4": { title: "Maintenance préventive", desc: "Une maintenance préventive planifiée et conforme aux fabricants maintient les systèmes dans les tolérances du constructeur et prolonge la durée de vie des équipements." },
       "5": { title: "Support technique à long terme", desc: "Diagnostic à distance 24 h/24 et 7 j/7, ingénieurs terrain régionaux et stock de pièces détachées — une intervention rapide, où que se trouve l'hôpital." },
       "6": { title: "Normes des fabricants", desc: "Chaque installation, étalonnage et intervention suit les spécifications du fabricant et est entièrement traçable et documenté." },
-      "7": { title: "Garantie d'un an", desc: "Chaque nouvelle installation bénéficie d'une garantie d'un an couvrant les pièces et la main-d'œuvre d'ingénierie, avec des procédures d'escalade claires." },
     },
   },
   certs: {
@@ -183,8 +182,7 @@ export const aboutFr: typeof aboutEn = {
       "1": { label: "Pays", sub: "Afrique, Moyen-Orient et Asie centrale" },
       "2": { label: "Projets hospitaliers", sub: "En Afrique et au Moyen-Orient" },
       "3": { label: "Ingénieurs biomédicaux", sub: "Équipe d'ingénierie interne" },
-      "4": { label: "Certifiés par les fabricants", sub: "Tous les partenariats certifiés par les fabricants" },
-      "5": { label: "Support technique", sub: "À distance et sur site, dans toute la région" },
+      "4": { label: "Support technique", sub: "À distance et sur site, dans toute la région" },
     },
   },
   cta: {

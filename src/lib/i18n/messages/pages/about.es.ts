@@ -160,7 +160,6 @@ export const aboutEs: typeof aboutEn = {
       "4": { title: "Mantenimiento preventivo", desc: "Un mantenimiento preventivo programado y alineado con los fabricantes mantiene los sistemas dentro de las tolerancias del fabricante y prolonga la vida útil de los equipos." },
       "5": { title: "Soporte técnico a largo plazo", desc: "Diagnóstico remoto 24/7, ingenieros de campo regionales y existencias de repuestos: respuesta rápida dondequiera que esté el hospital." },
       "6": { title: "Normas de los fabricantes", desc: "Cada instalación, calibración e intervención sigue las especificaciones del fabricante y es totalmente trazable y documentada." },
-      "7": { title: "Garantía de un año", desc: "Cada nueva instalación cuenta con una garantía de un año que cubre piezas y mano de obra de ingeniería, con vías de escalado claras." },
     },
   },
   certs: {
@@ -183,8 +182,7 @@ export const aboutEs: typeof aboutEn = {
       "1": { label: "Países", sub: "África, Oriente Medio y Asia Central" },
       "2": { label: "Proyectos hospitalarios", sub: "En África y Oriente Medio" },
       "3": { label: "Ingenieros biomédicos", sub: "Equipo de ingeniería propio" },
-      "4": { label: "Certificación del fabricante", sub: "Todas las alianzas certificadas por los fabricantes" },
-      "5": { label: "Soporte técnico", sub: "Remoto e in situ, en toda la región" },
+      "4": { label: "Soporte técnico", sub: "Remoto e in situ, en toda la región" },
     },
   },
   cta: {

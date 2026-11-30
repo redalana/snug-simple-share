@@ -4,12 +4,14 @@ import { Footer } from "@/components/site/Footer";
 import { ServicesPage } from "@/components/site/ServicesPage";
 import { SITE_URL, OG_IMAGES, safeJsonLd } from "@/lib/seo";
 import { serviceJsonLd, itemListJsonLd } from "@/config/companyFacts";
+import { MESSAGES, localizePath } from "@/lib/i18n";
+import { OG_LOCALE, translatedPageLinks, translatedPageRobots } from "@/lib/i18n/seo";
 
 const SERVICES = [
   {
     name: "Medical Equipment Installation & Commissioning",
     description:
-      "OEM-certified installation, site acceptance testing and commissioning for imaging, cath lab, ultrasound and patient monitoring systems.",
+      "OEM-standard installation, site acceptance testing and commissioning for imaging, cath lab, ultrasound and patient monitoring systems.",
     serviceType: "Installation",
   },
   {
@@ -37,26 +39,27 @@ const SERVICES = [
   },
 ];
 
-const TITLE = "Medical Equipment Services | AbuFarha Medical Supplies";
-const DESC =
-  "OEM-certified installation, preventive & corrective maintenance, calibration, upgrades and 24/7 support for imaging, cath lab, ultrasound and patient monitoring systems across the Middle East, Africa and Central Asia.";
-
 export const Route = createFileRoute("/services")({
-  head: () => ({
+  head: ({ match }) => {
+    const locale = match.context.locale;
+    const t = MESSAGES[locale].servicesPage;
+    return {
     meta: [
-      { title: TITLE },
-      { name: "description", content: DESC },
-      { property: "og:title", content: TITLE },
-      { property: "og:description", content: DESC },
+      { title: t.seoTitle },
+      { name: "description", content: t.seoDescription },
+      { property: "og:title", content: t.seoTitle },
+      { property: "og:description", content: t.seoDescription },
       { property: "og:type", content: "website" },
       { property: "og:image", content: OG_IMAGES.services },
       { name: "twitter:image", content: OG_IMAGES.services },
-      { property: "og:url", content: SITE_URL + "/services" },
+      { property: "og:url", content: SITE_URL + localizePath("/services", locale) },
+      { property: "og:locale", content: OG_LOCALE[locale] },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: TITLE },
-      { name: "twitter:description", content: DESC },
+      { name: "twitter:title", content: t.seoTitle },
+      { name: "twitter:description", content: t.seoDescription },
+      ...translatedPageRobots(locale),
     ],
-    links: [{ rel: "canonical", href: SITE_URL + "/services" }],
+    links: translatedPageLinks("/services", locale),
     scripts: [
       {
         type: "application/ld+json",
@@ -72,7 +75,8 @@ export const Route = createFileRoute("/services")({
         children: safeJsonLd(serviceJsonLd({ ...s, url: SITE_URL + "/services" })),
       })),
     ],
-  }),
+    };
+  },
   component: ServicesRoute,
 });
 

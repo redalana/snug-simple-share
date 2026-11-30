@@ -15,8 +15,10 @@ import {
   HeroBackdrop,
 } from "../hero/heroShell";
 import { heroImg } from "./data";
+import { useT } from "@/lib/i18n";
 
 export function Hero() {
+  const t = useT().afterSalesPage.hero;
   return (
     <section className={HERO_SECTION}>
       <HeroBackdrop src={heroImg} priority />
@@ -30,25 +32,24 @@ export function Hero() {
         <div className={HERO_COPY_COL}>
           <div className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-3.5 py-1.5 text-[calc(11*var(--desktop-px-unit))] font-semibold uppercase tracking-[0.24em] text-white/80 backdrop-blur">
             <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-primary" />
-            After Sales Support
+            {t.badge}
           </div>
           <h1 className={HERO_TITLE}>
-            Reliable Support.
+            {t.title1}
             <br />
-            <span className="text-primary">Maximum</span>
+            <span className="text-primary">{t.title2}</span>
             <br />
-            <span className="text-white/95">Performance.</span>
+            <span className="text-white/95">{t.title3}</span>
           </h1>
           <p className={HERO_LEAD}>
-            We keep your medical equipment running at peak performance with expert care, genuine
-            parts and fast response — every time.
+            {t.lead}
           </p>
           <div className={HERO_CTA_ROW}>
             <a
               href="#request"
               className={`group ${HERO_BTN_PRIMARY}`}
             >
-              Request Service
+              {t.request}
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
             </a>
             <a
@@ -56,7 +57,7 @@ export function Hero() {
               className={HERO_BTN_GHOST}
             >
               <Headphones className="h-4 w-4" />
-              Emergency Support
+              {t.emergency}
             </a>
           </div>
         </div>
@@ -77,25 +78,20 @@ export function Hero() {
             <div className="flex items-center justify-between">
               <div>
                 <div className="text-[calc(10.5*var(--desktop-px-unit))] font-semibold uppercase tracking-[0.24em] text-white/50">
-                  Service Dashboard
+                  {t.dashboard}
                 </div>
                 <div className="mt-1.5 text-base font-semibold text-white">
-                  Live · Amman Ops Center
+                  {t.live}
                 </div>
               </div>
               <div className="flex items-center gap-1.5 rounded-full border border-emerald-400/25 bg-emerald-500/10 px-3 py-1 text-[calc(11*var(--desktop-px-unit))] font-bold text-emerald-300">
                 <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-emerald-400" />
-                ALL SYSTEMS OK
+                {t.allOk}
               </div>
             </div>
 
             <div className="mt-6 grid grid-cols-2 gap-3.5">
-              {[
-                { k: "24/7", v: "Technical Support" },
-                { k: "Certified", v: "Biomed Engineers" },
-                { k: "100%", v: "Genuine OEM Parts" },
-                { k: "Since 1999", v: "Engineering Healthcare" },
-              ].map(({ k, v }) => (
+              {t.tiles.map(({ k, v }) => (
                 <div key={v} className="rounded-xl border border-white/10 bg-white/[0.04] p-4">
                   <div className="font-display text-xl font-extrabold text-white">{k}</div>
                   <div className="mt-0.5 text-[calc(11.5*var(--desktop-px-unit))] text-white/60">
@@ -107,8 +103,8 @@ export function Hero() {
 
             <div className="mt-6 rounded-2xl border border-white/10 bg-black/40 p-5">
               <div className="flex items-center justify-between text-[calc(11*var(--desktop-px-unit))] font-semibold uppercase tracking-[0.2em] text-white/50">
-                <span>Ticket #AF-24017</span>
-                <span className="text-primary">EN ROUTE</span>
+                <span>{t.ticket}</span>
+                <span className="text-primary">{t.enRoute}</span>
               </div>
               <div className="mt-2 text-sm font-semibold text-white">
                 Siemens Artis Q · King Hussein Cancer Center
@@ -122,8 +118,8 @@ export function Hero() {
                 />
               </div>
               <div className="mt-2 flex items-center justify-between text-[calc(11*var(--desktop-px-unit))] text-white/55">
-                <span>Engineer 12 min away</span>
-                <span>ETA 10:42</span>
+                <span>{t.away}</span>
+                <span>{t.eta}</span>
               </div>
             </div>
           </motion.div>

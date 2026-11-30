@@ -1,8 +1,10 @@
 import { useRef } from "react";
 import { motion, useInView } from "framer-motion";
-import { JOURNEY } from "./data";
+import { JOURNEY_ICONS } from "./data";
+import { useT } from "@/lib/i18n";
 
 export function SupportJourney() {
+  const t = useT().afterSalesPage.journey;
   const ref = useRef<HTMLDivElement>(null);
   const inView = useInView(ref, { once: true, margin: "-120px" });
   return (
@@ -12,12 +14,12 @@ export function SupportJourney() {
       <div className="relative mx-auto max-w-[100rem] px-6 lg:px-10">
         <div className="max-w-3xl">
           <div className="text-[calc(11*var(--desktop-px-unit))] font-semibold uppercase tracking-[0.28em] text-primary-on-dark">
-            Support Journey
+            {t.eyebrow}
           </div>
           <h2 className="mt-3 font-display text-4xl font-extrabold leading-[1.05] tracking-tight sm:text-5xl">
-            From problem to performance —
+            {t.title1}
             <br />
-            in seven precise steps.
+            {t.title2}
           </h2>
         </div>
 
@@ -33,7 +35,9 @@ export function SupportJourney() {
           </div>
 
           <div className="grid gap-14 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-7 lg:gap-6">
-            {JOURNEY.map((s, i) => (
+            {t.steps.map((s, i) => {
+              const Icon = JOURNEY_ICONS[i];
+              return (
               <motion.div
                 key={s.t}
                 initial={{ opacity: 0, y: 24 }}
@@ -56,7 +60,7 @@ export function SupportJourney() {
                     className="absolute inset-4 rounded-full border border-primary/25"
                   />
                   <div className="relative flex h-[calc(104*var(--desktop-px-unit))] w-[calc(104*var(--desktop-px-unit))] items-center justify-center rounded-full bg-gradient-to-br from-[#141924] to-[#0b0f16] shadow-[inset_0_1px_0_rgba(255,255,255,0.06)] transition-transform duration-300 group-hover:scale-105">
-                    <s.icon className="h-10 w-10 text-primary" strokeWidth={1.5} />
+                    <Icon className="h-10 w-10 text-primary" strokeWidth={1.5} />
                   </div>
                   <div className="absolute -top-2 right-2 rounded-full bg-primary px-2.5 py-0.5 text-[calc(10.5*var(--desktop-px-unit))] font-black tracking-widest text-white shadow-[0_8px_20px_-6px_rgba(220,38,38,0.7)]">
                     0{i + 1}
@@ -78,7 +82,8 @@ export function SupportJourney() {
                   </div>
                 </div>
               </motion.div>
-            ))}
+              );
+            })}
           </div>
         </div>
       </div>
