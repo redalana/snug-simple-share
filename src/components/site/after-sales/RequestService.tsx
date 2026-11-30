@@ -6,6 +6,7 @@ import { PhoneField } from "@/components/site/PhoneField";
 import { SupportCenterPanel } from "./SupportCenterPanel";
 import { EQUIPMENT } from "./data";
 import { submitLead } from "@/lib/leads.functions";
+import { leadFailureText, useT as useMessages } from "@/lib/i18n";
 import { Honeypot } from "@/components/site/Honeypot";
 import { COMPANY, telHref, whatsappUrl } from "@/config/companyFacts";
 
@@ -24,6 +25,7 @@ type FieldKey = keyof FormValues;
 type Errors = Partial<Record<FieldKey, string>>;
 
 export function RequestService() {
+  const leadMessages = useMessages();
   const [values, setValues] = useState<FormValues>({
     name: "",
     phone: "",
@@ -103,8 +105,9 @@ export function RequestService() {
         },
       });
       if (!res.ok) {
-        setSubmitError(res.message);
-        toast.error(res.message);
+        const text = leadFailureText(leadMessages, res.reason);
+        setSubmitError(text);
+        toast.error(text);
         return;
       }
       setSubmitted(true);

@@ -46,6 +46,7 @@ import { GitCompare } from "lucide-react";
 
 import { geoService } from "@/lib/services/geoService";
 import { submitLead } from "@/lib/leads.functions";
+import { leadFailureText, useT as useMessages } from "@/lib/i18n";
 import { SITE_URL, safeJsonLd } from "@/lib/seo";
 import { COMPANY, telHref } from "@/config/companyFacts";
 import { Honeypot } from "@/components/site/Honeypot";
@@ -1016,6 +1017,7 @@ function CountrySelect({ value, onChange }: { value: string; onChange: (value: s
 }
 
 function QuoteSection({ product, whatsappQuote }: { product: Product; whatsappQuote: string }) {
+  const leadMessages = useMessages();
   const [submitting, setSubmitting] = useState(false);
   const [consent, setConsent] = useState(false);
   const [botField, setBotField] = useState("");
@@ -1074,8 +1076,9 @@ function QuoteSection({ product, whatsappQuote }: { product: Product; whatsappQu
         },
       });
       if (!result.ok) {
-        setStatus({ ok: false, text: result.message });
-        toast.error(result.message);
+        const text = leadFailureText(leadMessages, result.reason);
+        setStatus({ ok: false, text });
+        toast.error(text);
         return;
       }
       const text = `Thank you${form.fullName ? `, ${form.fullName}` : ""}. Your quotation request for the ${product.name} has been received.`;

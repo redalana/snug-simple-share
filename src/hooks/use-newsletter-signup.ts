@@ -1,5 +1,6 @@
 import { useState, type FormEvent } from "react";
 import { submitLead } from "@/lib/leads.functions";
+import { leadFailureText, useT as useMessages } from "@/lib/i18n";
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
@@ -9,6 +10,7 @@ const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
  * only after the server confirms the sign-up was stored.
  */
 export function useNewsletterSignup() {
+  const leadMessages = useMessages();
   const [email, setEmail] = useState("");
   const [botField, setBotField] = useState("");
   const [loading, setLoading] = useState(false);
@@ -38,7 +40,7 @@ export function useNewsletterSignup() {
       });
       if (!result.ok) {
         setSuccess(false);
-        setMessage(result.message);
+        setMessage(leadFailureText(leadMessages, result.reason));
         return;
       }
       setSuccess(true);

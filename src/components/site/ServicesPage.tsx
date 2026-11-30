@@ -28,6 +28,7 @@ import {
 import { Eyebrow } from "./Eyebrow";
 import { Honeypot } from "./Honeypot";
 import { submitLead } from "@/lib/leads.functions";
+import { leadFailureText, useT as useMessages } from "@/lib/i18n";
 import { STATS, statText, whatsappUrl, COMPANY, telHref } from "@/config/companyFacts";
 import {
   HERO_SECTION,
@@ -827,6 +828,7 @@ function AfricaMap() {
 }
 
 function Coverage() {
+  const leadMessages = useMessages();
   const [submitted, setSubmitted] = useState(false);
   const [submitting, setSubmitting] = useState(false);
   const [phone, setPhone] = useState("");
@@ -882,7 +884,7 @@ function Coverage() {
         },
       });
       if (!res.ok) {
-        setError(res.message);
+        setError(leadFailureText(leadMessages, res.reason));
         return;
       }
       setSubmitted(true);
