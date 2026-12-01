@@ -283,7 +283,7 @@ export const fr: Messages = {
         "c-arm-systems": "Arceau chirurgical mobile de fluoroscopie fourni par AbuFarha Medical",
         "x-ray-systems": "Salle de radiographie numérique installée par AbuFarha Medical",
         "mammography-systems": "Système de mammographie numérique fourni par AbuFarha Medical",
-        "bone-densitometers": "Système d'ostéodensitométrie DEXA fourni par AbuFarha Medical",
+        "bone-densitometers": "Syst��me d'ostéodensitométrie DEXA fourni par AbuFarha Medical",
         "lithotripsy-eswl": "Système de lithotripsie extracorporelle par ondes de choc pris en charge par AbuFarha Medical",
         others: "Autres catégories d'équipements médicaux fournies par AbuFarha Medical",
       },
