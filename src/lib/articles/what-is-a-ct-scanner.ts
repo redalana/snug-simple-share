@@ -293,7 +293,7 @@ export const WHAT_IS_A_CT_SCANNER_CONTENT: ContentBlock[] = [
   },
   {
     type: "tableInsight",
-    expertCommentary: "HU values are consistent across scanners and vendors by design, which is why CT ��� unlike MRI signal intensity — can be quoted as an absolute, reproducible number in a radiology report.",
+    expertCommentary: "HU values are consistent across scanners and vendors by design, which is why CT — unlike MRI signal intensity — can be quoted as an absolute, reproducible number in a radiology report.",
     clinicalInterpretation: "A liver lesion that measures near water density is far more likely to be a simple cyst than one measuring near soft-tissue density, and HU thresholds materially change management pathways for adrenal and renal incidentalomas.",
     hospitalRecommendation: "Ensure CT systems undergo regular HU calibration as part of routine quality assurance, since drift in the scale undermines every downstream density-based clinical decision.",
   },
