@@ -159,7 +159,7 @@ export const afterSalesEs: typeof afterSalesEn = {
     toastFix: "Corrija los campos señalados.",
     toastConsent: "Acepte la Política de privacidad para que podamos contactarle.",
     toastDone: "Solicitud de servicio recibida.",
-    failed: "No hemos podido enviar su solicitud. Inténtelo de nuevo o llámenos directamente.",
+    failed: "No hemos podido enviar su solicitud. Inténtelo de nuevo o ll��menos directamente.",
   },
   center: {
     label: "Centro de soporte",
