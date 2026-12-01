@@ -616,7 +616,7 @@ export const fr: Messages = {
     badge: "Demande de devis",
     cancel: "Annuler",
     title: "Demander un devis",
-    body: "Présentez-nous votre projet de santé et nos spécialistes prépareront le devis le mieux adapté à vos besoins.",
+    body: "Présentez-nous votre projet de santé et nos spécialistes prépareront le devis le mieux adapté �� vos besoins.",
     fullName: "Nom complet *",
     namePh: "Dr Ahmed Hassan",
     errName: "Veuillez saisir votre nom complet.",

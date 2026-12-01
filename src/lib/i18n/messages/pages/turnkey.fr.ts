@@ -1,6 +1,6 @@
 import type { turnkeyEn } from "./turnkey.en";
 
-/** Brouillon — à faire relire par un locuteur natif. */
+/** Brouillon �� à faire relire par un locuteur natif. */
 export const turnkeyFr: typeof turnkeyEn = {
   seoTitle: "Solutions clés en main pour services médicaux | AbuFarha Medical Supplies",
   seoDescription:
