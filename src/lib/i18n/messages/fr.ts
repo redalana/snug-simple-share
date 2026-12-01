@@ -198,7 +198,7 @@ export const fr: Messages = {
       step: "Étape",
       steps: [
         ["Consultation", "Nous rencontrons vos équipes cliniques et biomédicales pour définir les objectifs."],
-        ["Planification", "Les flux de travail, l'état des salles et les besoins techniques sont documentés."],
+        ["Planification", "Les flux de travail, l'état des salles et les besoins techniques sont document��s."],
         ["Approvisionnement", "Les systèmes adaptés sont spécifiés et achetés via les canaux OEM."],
         ["Installation", "Les ingénieurs installent, étalonnent et réalisent les tests de réception avant la remise."],
         ["Formation", "Le personnel clinique et technique est formé à une utilisation quotidienne sûre."],

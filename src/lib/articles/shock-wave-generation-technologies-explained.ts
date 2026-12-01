@@ -112,7 +112,7 @@ export const SHOCK_WAVE_GENERATION_TECH_CONTENT: ContentBlock[] = [
   },
   {
     type: "p",
-    text: "Focal volume — the region of space where pressure is high enough to fragment tissue effectively — differs by design even within the same generation principle, since it depends on reflector or lens geometry, source aperture and the specific engineering choices of the manufacturer. A larger focal volume is more forgiving of respiratory movement and small localisation error, at the cost of exposing a larger tissue volume to treatment pressure. A smaller focal volume concentrates energy precisely but rewards — and requires — accurate, continuously verified localisation. Neither is universally superior; the appropriate choice depends on the imaging configuration, operator skill and case mix the service expects to treat.",
+    text: "Focal volume — the region of space where pressure is high enough to fragment tissue effectively — differs by design even within the same generation principle, since it depends on reflector or lens geometry, source aperture and the specific engineering choices of the manufacturer. A larger focal volume is more forgiving of respiratory movement and small localisation error, at the cost of exposing a larger tissue volume to treatment pressure. A smaller focal volume concentrates energy precisely but rewards ��� and requires — accurate, continuously verified localisation. Neither is universally superior; the appropriate choice depends on the imaging configuration, operator skill and case mix the service expects to treat.",
   },
   {
     type: "h2",
