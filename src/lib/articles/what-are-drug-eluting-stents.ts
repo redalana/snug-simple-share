@@ -20,7 +20,7 @@ export const WHAT_ARE_DES_CONTENT: ContentBlock[] = [
     type: "intro",
     paragraphs: [
       "Drug-eluting stents (DES) are the dominant device class used in percutaneous coronary intervention to keep a treated artery open after balloon angioplasty. AbuFarha Medical supplies drug-eluting stents and the supporting cath lab systems used to deliver them, alongside installation, commissioning, biomedical engineering support and training for interventional cardiology programmes.",
-      "A DES is a metallic scaffold coated with a polymer that releases an anti-proliferative drug into the vessel wall over weeks to months. The device combines mechanical support — holding the artery open against elastic recoil ��� with a pharmacological effect that suppresses the excessive tissue growth that otherwise narrows the treated segment again.",
+      "A DES is a metallic scaffold coated with a polymer that releases an anti-proliferative drug into the vessel wall over weeks to months. The device combines mechanical support — holding the artery open against elastic recoil — with a pharmacological effect that suppresses the excessive tissue growth that otherwise narrows the treated segment again.",
       "This article sets out what a drug-eluting stent is, how its components work together, where it is used, and what a hospital or cath lab team should understand before stocking or selecting a device family. Related decisions on antiplatelet therapy, restenosis management and platform selection are addressed in companion articles in this cluster.",
     ],
   },
