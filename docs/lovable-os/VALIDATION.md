@@ -48,7 +48,7 @@ Each rule was traced to exactly one canonical owner. Downstream files reference 
 | Framework standards | [05 Architecture](./05-architecture.md) | 06, 14 |
 | Single source of truth (data) | [05 § Single Source of Truth](./05-architecture.md#single-source-of-truth) | 06, 11, 15 |
 | Head metadata / SEO structure | [05 § Head Metadata](./05-architecture.md#head-metadata) | 06, 08 |
-| Task modes | [01 § Mode Matrix](./01-decision-engine.md#mode-matrix) | 09, 10, 13 |
+| Task modes | [01 �� Mode Matrix](./01-decision-engine.md#mode-matrix) | 09, 10, 13 |
 | Risk scoring | [01 § Risk Scoring](./01-decision-engine.md#risk-scoring) | 02, 10, 14 |
 | Pre-code workflow | [02 Thinking Engine](./02-thinking-engine.md) | 14 |
 | Definition of Done | [09 Definition of Done](./09-definition-of-done.md) | 01, 06, 07, 08, 10, 12, 13, 14 |
