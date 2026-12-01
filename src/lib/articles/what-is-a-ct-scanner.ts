@@ -369,7 +369,7 @@ export const WHAT_IS_A_CT_SCANNER_CONTENT: ContentBlock[] = [
   },
   {
     type: "p",
-    text: "Reference dose levels — diagnostic reference levels (DRLs) published by national and international bodies — give departments a benchmark against which their own protocols can be compared, without dictating exact settings that must vary by patient size and scanner model.",
+    text: "Reference dose levels �� diagnostic reference levels (DRLs) published by national and international bodies — give departments a benchmark against which their own protocols can be compared, without dictating exact settings that must vary by patient size and scanner model.",
   },
   {
     type: "h2",

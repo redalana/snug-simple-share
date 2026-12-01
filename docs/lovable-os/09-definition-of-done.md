@@ -1,4 +1,4 @@
-# 09 ��� Definition of Done
+# 09 — Definition of Done
 
 The **only** place "done" is defined. Every task passes this gate.
 
