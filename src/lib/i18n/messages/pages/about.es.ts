@@ -178,7 +178,7 @@ export const aboutEs: typeof aboutEn = {
     title: "La ingeniería en cifras.",
     lead: "La prueba medible del rigor de ingeniería detrás de cada instalación de AbuFarha.",
     items: {
-      "0": { label: "Fundada", sub: "Ingenier��a sanitaria desde 1999" },
+      "0": { label: "Fundada", sub: "Ingeniería sanitaria desde 1999" },
       "1": { label: "Países", sub: "África, Oriente Medio y Asia Central" },
       "2": { label: "Proyectos hospitalarios", sub: "En África y Oriente Medio" },
       "3": { label: "Ingenieros biomédicos", sub: "Equipo de ingeniería propio" },
