@@ -61,7 +61,7 @@ export const turnkeyFr: typeof turnkeyEn = {
         label: "Système d'imagerie",
         title: "Système d'imagerie avancé",
         copy: "Imagerie haute résolution à faible dose pour un diagnostic et une intervention précis.",
-        features: ["Biplan / monoplan", "Haute r��solution", "Faible dose", "Logiciels avancés"],
+        features: ["Biplan / monoplan", "Haute résolution", "Faible dose", "Logiciels avancés"],
       },
       {
         label: "Table patient",
