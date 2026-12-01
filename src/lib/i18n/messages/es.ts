@@ -531,7 +531,7 @@ export const es: Messages = {
     titleA: "Manténgase a la vanguardia en",
     titleB: "tecnología médica.",
     body: "Reciba en su bandeja de entrada las últimas novedades de productos, nuevas tecnologías, experiencias de proyectos y noticias del sector de nuestro equipo.",
-    benefits: ["Anuncios de nuevos productos", "Novedades tecnológicas de marcas globales", "Análisis del sector y casos de estudio", "Noticias relevantes para profesionales sanitarios"],
+    benefits: ["Anuncios de nuevos productos", "Novedades tecnológicas de marcas globales", "An��lisis del sector y casos de estudio", "Noticias relevantes para profesionales sanitarios"],
     formTitle: "Suscríbase a nuestro boletín",
     formBody: "Novedades de productos y análisis de tecnología médica de nuestro equipo.",
     fullName: "Nombre completo",
