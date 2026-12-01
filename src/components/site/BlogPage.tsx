@@ -731,7 +731,7 @@ function Pagination({
     const list = [...set].filter((p) => p >= 1 && p <= totalPages).sort((a, b) => a - b);
     const out: (number | "…")[] = [];
     list.forEach((p, i) => {
-      if (i > 0 && p - (list[i - 1] as number) > 1) out.push("���");
+      if (i > 0 && p - (list[i - 1] as number) > 1) out.push("…");
       out.push(p);
     });
     return out;

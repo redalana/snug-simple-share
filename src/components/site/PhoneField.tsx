@@ -49,7 +49,7 @@ export function PhoneField({ id, value, onChange, className, hasError, defaultCo
   const listRef = useRef<HTMLDivElement>(null);
   const userPicked = useRef(false);
 
-  // Neutral until the real country is known — no guessed dial code is ever shown.
+  // Neutral until the real country is known ��� no guessed dial code is ever shown.
   const [status, setStatus] = useState<"detecting" | "ready" | "unknown">(() =>
     !detect || linkedCountry ? "ready" : "detecting",
   );

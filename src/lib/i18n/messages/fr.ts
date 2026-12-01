@@ -285,7 +285,7 @@ export const fr: Messages = {
         "mammography-systems": "Système de mammographie numérique fourni par AbuFarha Medical",
         "bone-densitometers": "Système d'ostéodensitométrie DEXA fourni par AbuFarha Medical",
         "lithotripsy-eswl": "Système de lithotripsie extracorporelle par ondes de choc pris en charge par AbuFarha Medical",
-        others: "Autres catégories d'équipements médicaux fournies par AbuFarha Medical",
+        others: "Autres catégories d'équipements m��dicaux fournies par AbuFarha Medical",
       },
     },
     solutions: {
@@ -737,7 +737,7 @@ export const fr: Messages = {
     schedule: "Planifier une visite professionnelle",
     engineers: ["Rencontrez notre équipe d'ingénierie biomédicale", "équipe d'ingénierie biomédicale"],
     hq: ["Visitez le siège d'AbuFarha", "siège d'AbuFarha"],
-    labs: ["Découvrez nos laboratoires d'ingénierie", "laboratoires d'ingénierie"],
+    labs: ["Découvrez nos laboratoires d'ing��nierie", "laboratoires d'ingénierie"],
     warehouse: ["Visitez notre entrepôt d'équipements médicaux", "entrepôt d'équipements médicaux"],
     hospitals: ["Visitez des hôpitaux qui utilisent nos technologies", "hôpitaux qui utilisent nos technologies"],
     leadership: ["Échangez avec notre équipe de direction", "équipe de direction"],
