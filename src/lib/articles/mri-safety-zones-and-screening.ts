@@ -559,7 +559,7 @@ export const MRI_SAFETY_ZONES_AND_SCREENING_CONTENT: ContentBlock[] = [
   {
     type: "ul",
     items: [
-      "Log every incident and near-miss — projectile events, burns, undocumented implants discovered late, quench events, screening discrepancies ��� in a single structured register, not scattered in individual memory or informal conversation",
+      "Log every incident and near-miss — projectile events, burns, undocumented implants discovered late, quench events, screening discrepancies — in a single structured register, not scattered in individual memory or informal conversation",
       "Review the register at a fixed interval (monthly is typical) at a safety committee meeting chaired by the MR Medical Director or MRSO",
       "Distinguish root cause from immediate cause: an undocumented pacemaker is the immediate cause of a near-miss, but the root cause is usually a gap in the screening workflow or a missing device-clinic sign-off pathway",
       "Report device-related adverse events to the relevant regulatory authority (for example, FDA MedWatch or MHRA Yellow Card) in addition to internal review, where the event meets reporting thresholds",
