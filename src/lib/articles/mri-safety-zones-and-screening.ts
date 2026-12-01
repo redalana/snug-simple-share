@@ -433,7 +433,7 @@ export const MRI_SAFETY_ZONES_AND_SCREENING_CONTENT: ContentBlock[] = [
   },
   {
     type: "p",
-    text: "In normal operation, the magnet coil is superconducting and carries current with effectively zero resistance at cryogenic temperature. If any part of the winding loses superconductivity ��� from a mechanical disturbance, cryogen loss, or occasionally as a deliberate emergency action — resistive heating cascades through the coil, rapidly boiling the remaining liquid helium into gas. Properly designed systems vent this gas through a dedicated quench pipe to open air outside the building. The residual field then collapses over a period of minutes.",
+    text: "In normal operation, the magnet coil is superconducting and carries current with effectively zero resistance at cryogenic temperature. If any part of the winding loses superconductivity — from a mechanical disturbance, cryogen loss, or occasionally as a deliberate emergency action — resistive heating cascades through the coil, rapidly boiling the remaining liquid helium into gas. Properly designed systems vent this gas through a dedicated quench pipe to open air outside the building. The residual field then collapses over a period of minutes.",
   },
   {
     type: "ul",

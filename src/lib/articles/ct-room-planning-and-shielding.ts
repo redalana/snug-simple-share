@@ -155,7 +155,7 @@ export const CT_ROOM_PLANNING_AND_SHIELDING_CONTENT: ContentBlock[] = [
     id: "shielding-concepts",
     number: 4,
     text: "Radiation Shielding: Concepts and Calculation Inputs",
-    body: "CT radiation shielding design follows the same underlying physics and regulatory framework as other diagnostic x-ray shielding — workload, use factor, occupancy factor and distance — but CT's higher workload and scatter characteristics typically demand more substantial primary and secondary barriers than a general radiography room.",
+    body: "CT radiation shielding design follows the same underlying physics and regulatory framework as other diagnostic x-ray shielding �� workload, use factor, occupancy factor and distance — but CT's higher workload and scatter characteristics typically demand more substantial primary and secondary barriers than a general radiography room.",
   },
   {
     type: "p",

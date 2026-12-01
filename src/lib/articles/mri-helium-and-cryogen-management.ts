@@ -350,7 +350,7 @@ export const MRI_HELIUM_AND_CRYOGEN_MANAGEMENT_CONTENT: ContentBlock[] = [
     type: "stats",
     items: [
       { value: "1-4 weeks", label: "Typical downtime for full quench recovery, cause-dependent" },
-      { value: "5-figure to low 6-figure USD", label: "Indicative recovery cost range including helium, labour and re-shim �� highly variable by system and region" },
+      { value: "5-figure to low 6-figure USD", label: "Indicative recovery cost range including helium, labour and re-shim — highly variable by system and region" },
       { value: "Hours", label: "Time available to react to a critical low-helium alarm before risk becomes material on a low-reserve magnet" },
     ],
   },
