@@ -113,7 +113,7 @@ export const MRI_MAGNET_TYPES_EXPLAINED_CONTENT: ContentBlock[] = [
   },
   {
     type: "p",
-    text: "Clinical MRI magnets are wound as long solenoids using kilometres of superconducting wire, cooled to their operating temperature, then energised gradually by an external power supply until the desired field strength is reached. The two leads are then closed into a superconducting switch that shorts the circuit, and the external supply is removed. From that point the magnet exists in what engineers call persistent mode — the same current loops indefinitely as long as the coil remains below its critical temperature.",
+    text: "Clinical MRI magnets are wound as long solenoids using kilometres of superconducting wire, cooled to their operating temperature, then energised gradually by an external power supply until the desired field strength is reached. The two leads are then closed into a superconducting switch that shorts the circuit, and the external supply is removed. From that point the magnet exists in what engineers call persistent mode ��� the same current loops indefinitely as long as the coil remains below its critical temperature.",
   },
   {
     type: "knowledgeBox",
