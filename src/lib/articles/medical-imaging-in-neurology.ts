@@ -438,7 +438,7 @@ export const MEDICAL_IMAGING_IN_NEUROLOGY_CONTENT: ContentBlock[] = [
     id: "staffing",
     number: 11,
     text: "Staffing a Neuroimaging Service",
-    body: "Neuroimaging quality is protocol- and operator-dependent to an unusual degree, which makes trained staffing — not just equipment — a core requirement of the service.",
+    body: "Neuroimaging quality is protocol- and operator-dependent to an unusual degree, which makes trained staffing — not just equipment �� a core requirement of the service.",
   },
   {
     type: "ul",
