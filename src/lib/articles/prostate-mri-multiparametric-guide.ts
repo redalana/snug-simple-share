@@ -220,7 +220,7 @@ export const PROSTATE_MRI_MULTIPARAMETRIC_GUIDE_CONTENT: ContentBlock[] = [
     items: [
       "Gradient strength and slew rate materially affect achievable high b-value DWI quality within a clinically acceptable scan time; systems below roughly 33 mT/m gradient amplitude typically require compromises in either resolution or acquisition time to hit the b-value target.",
       "Static field homogeneity and shimming quality across the pelvis directly determine geometric distortion on echo-planar DWI, which in turn determines whether the lesion seen on DWI truly overlays the lesion seen on T2 for accurate targeting.",
-      "A documented, repeatable quality control programme — phantom-based SNR and geometric distortion checks at commissioning and at defined intervals thereafter — is what allows a service to demonstrate, retrospectively, that a given study met specification.",
+      "A documented, repeatable quality control programme �� phantom-based SNR and geometric distortion checks at commissioning and at defined intervals thereafter — is what allows a service to demonstrate, retrospectively, that a given study met specification.",
     ],
   },
   {
