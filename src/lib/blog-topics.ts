@@ -3493,7 +3493,7 @@ const CATEGORY_DEFAULTS: Record<string, CategoryDefaults> = {
     references: [
       {
         label:
-          "IEC 62353 ��� Recurrent test and testing after repair of medical electrical equipment",
+          "IEC 62353 — Recurrent test and testing after repair of medical electrical equipment",
         url: "https://webstore.iec.ch/publication/22705",
       },
       {
