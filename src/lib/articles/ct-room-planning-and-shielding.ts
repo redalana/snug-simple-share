@@ -396,7 +396,7 @@ export const CT_ROOM_PLANNING_AND_SHIELDING_CONTENT: ContentBlock[] = [
         items: [
           { label: "IEC 60601 series — Medical electrical equipment safety and performance standards", url: "https://www.iec.ch" },
           { label: "AAPM — CT acceptance testing and quality assurance reports", url: "https://www.aapm.org" },
-          { label: "ACR �� CT accreditation programme requirements", url: "https://www.acr.org" },
+          { label: "ACR — CT accreditation programme requirements", url: "https://www.acr.org" },
           { label: "ASHRAE — HVAC design guidance for health care facilities", url: "https://www.ashrae.org" },
         ],
       },
