@@ -332,7 +332,7 @@ export const es: Messages = {
           title: "Mamografía",
           desc: "Sistemas digitales y de tomosíntesis 3D diseñados para la detección precoz y una mayor comodidad de la paciente.",
           capabilities: ["Tomosíntesis mamaria digital 3D", "Imagen de alta nitidez con baja dosis", "Posicionamiento cómodo para la paciente"],
-          meta: ["Cribado • Diagnóstico • Biopsia", "Salud de la mujer �� Centros de cribado", "Instalación • Formación • Soporte"],
+          meta: ["Cribado • Diagnóstico • Biopsia", "Salud de la mujer • Centros de cribado", "Instalación • Formación • Soporte"],
         },
         "c-arm": {
           nav: "Arco en C",
