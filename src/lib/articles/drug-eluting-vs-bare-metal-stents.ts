@@ -1,5 +1,5 @@
 /**
- * Drug-Eluting Stents cluster ��� "Drug-Eluting Stents vs Bare Metal Stents"
+ * Drug-Eluting Stents cluster — "Drug-Eluting Stents vs Bare Metal Stents"
  */
 
 import type { ContentBlock, TocItem } from "../blog";
