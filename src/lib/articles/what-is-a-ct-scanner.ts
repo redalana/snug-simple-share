@@ -283,7 +283,7 @@ export const WHAT_IS_A_CT_SCANNER_CONTENT: ContentBlock[] = [
     caption: "Representative Hounsfield Unit ranges by tissue type",
     headers: ["Tissue / material", "Typical HU range", "Clinical relevance"],
     rows: [
-      ["Air", "��� -1000", "Lung parenchyma, bowel gas, pneumothorax"],
+      ["Air", "≈ -1000", "Lung parenchyma, bowel gas, pneumothorax"],
       ["Fat", "-120 to -90", "Fatty infiltration, lipomas"],
       ["Water", "0 (by definition)", "Calibration reference point"],
       ["Soft tissue / muscle", "10 to 40", "Most organ parenchyma"],
