@@ -146,7 +146,7 @@ export function WhyAbuFarha() {
       className="relative bg-secondary/40 py-20 lg:py-28"
     >
       <div className={`relative ${SECTION_CONTAINER}`}>
-        {/* --------------------------- BLOCK 1 — Hero -------------------------- */}
+        {/* --------------------------- BLOCK 1 �� Hero -------------------------- */}
         <div className="grid grid-cols-1 items-start gap-10 lg:grid-cols-[minmax(0,45fr)_minmax(0,55fr)] lg:gap-14">
           <motion.div {...fade} transition={{ duration: 0.65, ease: EASE }} className="min-w-0">
             <Eyebrow index="03">{w.eyebrow}</Eyebrow>

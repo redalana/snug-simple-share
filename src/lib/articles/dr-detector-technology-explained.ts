@@ -179,7 +179,7 @@ export const DR_DETECTOR_TECH_CONTENT: ContentBlock[] = [
     id: "selection",
     text: "Selecting a Detector for a Department",
     number: 7,
-    body: "Detector selection follows from workload, patient population and case mix — in that order.",
+    body: "Detector selection follows from workload, patient population and case mix ��� in that order.",
   },
   {
     type: "ul",
