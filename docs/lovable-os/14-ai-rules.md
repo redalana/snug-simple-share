@@ -10,7 +10,7 @@ Permanent AI behavior rules for every session on this project. These override de
 ## Before Coding
 
 3. Classify the request into a [mode](./01-decision-engine.md#mode-matrix) before acting.
-4. Follow the [Thinking Engine](./02-thinking-engine.md) sequence: Understand → Inspect → Plan → Predict → Validate → Implement ��� Review.
+4. Follow the [Thinking Engine](./02-thinking-engine.md) sequence: Understand → Inspect → Plan → Predict → Validate → Implement → Review.
 5. For HIGH-risk changes, present the plan and wait for approval.
 6. Never guess. Ask when scope is ambiguous.
 
