@@ -388,7 +388,7 @@ export const CT_ROOM_PLANNING_AND_SHIELDING_CONTENT: ContentBlock[] = [
         items: [
           { label: "NCRP Report No. 147 — Structural Shielding Design for Medical X-Ray Imaging Facilities", url: "https://ncrponline.org" },
           { label: "IAEA — Radiation Protection of Patients (RPOP): facility design guidance", url: "https://www.iaea.org" },
-          { label: "ICRP — Publications on radiological protection in medicine", url: "https://www.icrp.org" },
+          { label: "ICRP ��� Publications on radiological protection in medicine", url: "https://www.icrp.org" },
         ],
       },
       {

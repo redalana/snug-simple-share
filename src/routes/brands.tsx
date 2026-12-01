@@ -204,7 +204,7 @@ const BRANDS: Brand[] = [
     color: "#008FC7",
     mark: "dot",
     country: "USA",
-    countryFlag: "🇺����",
+    countryFlag: "🇺🇸",
     description: "Structural heart, electrophysiology and vascular devices for cardiac care.",
     categories: ["Cardiology", "EP", "Vascular"],
     groups: ["Cardiovascular", "Laboratory"],
