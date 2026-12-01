@@ -37,7 +37,7 @@ const SLIDES: Slide[] = [
     eyebrow: "AbuFarha Medical Supplies — Since 1999",
     title: ["We Engineer Complete", "Imaging Departments."],
     accent: "From Planning to Clinical Readiness.",
-    body: "Equipment supply, site planning, installation, commissioning, clinical training and long-term technical support — delivered by one accountable partner across Africa and the Middle East.",
+    body: "Equipment supply, site planning, installation, commissioning, clinical training and long-term technical support ��� delivered by one accountable partner across Africa and the Middle East.",
     primary: { label: "Explore Products", href: "/products" },
     image: heroEnterprise,
     alt: "Modern hospital imaging department with MRI and CT rooms visible from the reading and control area",

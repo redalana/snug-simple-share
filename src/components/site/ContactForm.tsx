@@ -576,7 +576,7 @@ export function ContactForm() {
               />
             </div>
 
-            {/* Privacy consent �� required before we may contact the visitor. */}
+            {/* Privacy consent — required before we may contact the visitor. */}
             <div className="mt-5">
               <label className="flex cursor-pointer items-start gap-2.5 text-xs leading-relaxed text-muted-foreground">
                 <input
