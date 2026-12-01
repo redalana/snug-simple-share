@@ -354,7 +354,7 @@ export const WHAT_IS_A_CT_SCANNER_CONTENT: ContentBlock[] = [
   },
   {
     type: "p",
-    text: "The ALARA principle — as low as reasonably achievable — governs CT protocol design worldwide, reflected in guidance from bodies such as the IAEA, ICRP, IEC and, in the United States, the American College of Radiology's Dose Index Registry. Practically, dose is managed through automatic exposure control (which adjusts mA in real time as the gantry rotates around varying patient anatomy), age- and size-appropriate paediatric protocols, iterative or deep-learning reconstruction, and organ-specific shielding where clinically appropriate.",
+    text: "The ALARA principle ��� as low as reasonably achievable — governs CT protocol design worldwide, reflected in guidance from bodies such as the IAEA, ICRP, IEC and, in the United States, the American College of Radiology's Dose Index Registry. Practically, dose is managed through automatic exposure control (which adjusts mA in real time as the gantry rotates around varying patient anatomy), age- and size-appropriate paediatric protocols, iterative or deep-learning reconstruction, and organ-specific shielding where clinically appropriate.",
   },
   {
     type: "knowledgeBox",
