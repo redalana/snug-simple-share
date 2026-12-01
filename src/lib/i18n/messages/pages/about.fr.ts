@@ -9,7 +9,7 @@ export const aboutFr: typeof aboutEn = {
     title1: "L'ingénierie au service de la santé",
     title2: "depuis 1999.",
     title3: "Un partenaire de confiance en Afrique et au Moyen-Orient.",
-    lead: "Fourniture, installation, mise en service et support d'équipements m��dicaux hospitaliers en Afrique et au Moyen-Orient depuis 1999.",
+    lead: "Fourniture, installation, mise en service et support d'équipements médicaux hospitaliers en Afrique et au Moyen-Orient depuis 1999.",
     ctaEngineer: "Parler à un ingénieur",
     ctaConsult: "Demander une consultation",
     imgAlt: "Ingénieur intervenant sur un système de salle de cathétérisme",
