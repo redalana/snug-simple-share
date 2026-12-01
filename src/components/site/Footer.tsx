@@ -259,7 +259,7 @@ export function Footer() {
             })}
           </ul>
 
-          {/* Link groups — two readable columns, wrap-safe */}
+          {/* Link groups �� two readable columns, wrap-safe */}
           <div className="h-px w-full bg-white/10" />
           <div className="grid grid-cols-2 gap-x-6 gap-y-8 py-8">
             {COLS.map((col) => (

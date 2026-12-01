@@ -47,7 +47,7 @@ export const aboutEn = {
     imgTitle: "Deep expertise across every modality.",
     eyebrow: "Our Expertise",
     title: "Deep engineering across the full equipment lifecycle.",
-    lead: "Nine disciplines, one integrated team �� from first clinical consultation to lifetime technical support.",
+    lead: "Nine disciplines, one integrated team — from first clinical consultation to lifetime technical support.",
     /** Keyed by position in EXPERTISE. */
     items: {} as Record<string, TitleDesc>,
   },

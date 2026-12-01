@@ -735,7 +735,7 @@ export const fr: Messages = {
     region: "l'Afrique et le Moyen-Orient",
     since: "depuis 1999.",
     schedule: "Planifier une visite professionnelle",
-    engineers: ["Rencontrez notre équipe d'ingénierie biomédicale", "équipe d'ingénierie biomédicale"],
+    engineers: ["Rencontrez notre équipe d'ingénierie biomédicale", "équipe d'ing��nierie biomédicale"],
     hq: ["Visitez le siège d'AbuFarha", "siège d'AbuFarha"],
     labs: ["Découvrez nos laboratoires d'ingénierie", "laboratoires d'ingénierie"],
     warehouse: ["Visitez notre entrepôt d'équipements médicaux", "entrepôt d'équipements médicaux"],
