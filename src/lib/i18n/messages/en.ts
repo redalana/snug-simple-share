@@ -253,7 +253,7 @@ export const en = {
           eyebrow: "Computed Tomography",
           title: ["Every CT Scan Starts", "With Correct Installation."] as string[],
           accent: "We Own That Step.",
-          body: "Site planning, power and cooling, gantry installation, dose calibration and radiographer training — CT rooms that hold their image quality years after handover.",
+          body: "Site planning, power and cooling, gantry installation, dose calibration and radiographer training ��� CT rooms that hold their image quality years after handover.",
           cta: "Explore CT Scanners",
           alt: "Complete hospital CT suite showing the full gantry, patient table and control window with a biomedical engineer at the system",
         },
