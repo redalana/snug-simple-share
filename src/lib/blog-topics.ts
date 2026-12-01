@@ -2272,7 +2272,7 @@ export const MEDICAL_TOPICS: Record<string, MedicalTopic> = {
       "PACS and AI",
     ],
     clinicalTip:
-      "The best imaging investment is the one that closes the biggest gap in your clinical pathway ��� not the newest technology on the market.",
+      "The best imaging investment is the one that closes the biggest gap in your clinical pathway — not the newest technology on the market.",
   },
 
   "ct-imaging-emergency-trauma-care": {
