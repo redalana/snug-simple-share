@@ -26,7 +26,7 @@ export const aboutFr: typeof aboutEn = {
     lead: "D'un bureau d'ingénierie unique à un partenaire régional en technologies médicales auquel font confiance des hôpitaux de premier plan sur deux continents.",
     items: {
       "1999": { title: "Création de l'entreprise en Jordanie", desc: "AbuFarha Medical Supplies est fondée en Jordanie pour apporter aux hôpitaux de la région des équipements médicaux fiables et un support d'ingénierie." },
-      "2005": { title: "Extension aux projets hospitaliers", desc: "L'entreprise va au-del�� de la fourniture d'équipements pour mener des projets complets d'équipement hospitalier : planification, installation et mise en service clinique." },
+      "2005": { title: "Extension aux projets hospitaliers", desc: "L'entreprise va au-delà de la fourniture d'équipements pour mener des projets complets d'équipement hospitalier : planification, installation et mise en service clinique." },
       "2010": { title: "Croissance régionale", desc: "Mise en place d'un réseau d'ingénieurs biomédicaux et de spécialistes d'application au service des hôpitaux du Moyen-Orient." },
       "2015": { title: "Grands projets de santé clés en main", desc: "Réalisation de projets clés en main multi-services couvrant l'imagerie, la salle de cathétérisme, les soins intensifs, le bloc opératoire et la stérilisation, avec un partenaire unique et responsable." },
       "2020": { title: "Expansion en Afrique et au Moyen-Orient", desc: "Extension des activités en Afrique du Nord et de l'Est et en Asie centrale, avec des équipes d'ingénieurs terrain permanentes et un stock régional de pièces détachées." },

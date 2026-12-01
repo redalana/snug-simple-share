@@ -131,7 +131,7 @@ export const MEDICAL_TOPICS: Record<string, MedicalTopic> = {
       { value: "17.9M", label: "CVD deaths per year", source: "WHO" },
       { value: "90 min", label: "Door-to-balloon target", source: "ACC/AHA" },
       { value: "30–60%", label: "Savings vs. new system", source: "Industry" },
-      { value: "7��10 yrs", label: "Typical service life", source: "OEM" },
+      { value: "7–10 yrs", label: "Typical service life", source: "OEM" },
     ],
     faq: [
       {

@@ -192,7 +192,7 @@ export const PET_CT_TCO_CONTENT: ContentBlock[] = [
       ["Years 1-10 — staffing", "Physician, technologist, radiopharmacy, physics, administrative", "Whether posts are new or reallocated"],
       ["Years 1-10 — energy and estate", "Continuous power and cooling load, estate recharge", "Local tariff and cooling efficiency"],
       ["Years 1-10 — QA and accreditation", "Physics QA programme, harmonisation or accreditation scheme fees", "Whether serial response reporting is offered"],
-      ["Year 5-8 �� refresh", "Major software or hardware refresh, tube replacement if excluded", "Support horizon and refresh policy"],
+      ["Year 5-8 — refresh", "Major software or hardware refresh, tube replacement if excluded", "Support horizon and refresh policy"],
       ["Output", "Total ten-year cost, cost per achievable study, break-even utilisation", "Realistic achievable studies, not theoretical capacity"],
     ],
   },
