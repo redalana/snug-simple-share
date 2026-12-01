@@ -524,7 +524,7 @@ export const MRI_SEQUENCES_EXPLAINED_CONTENT: ContentBlock[] = [
   },
   {
     type: "tableInsight",
-    expertCommentary: "These name mappings are approximate rather than exact, because implementation details — echo spacing, parallel imaging integration, RF pulse design — differ between vendors even when the underlying physics category is the same, so image contrast and artefact behaviour can differ subtly between equivalent-sounding sequences.",
+    expertCommentary: "These name mappings are approximate rather than exact, because implementation details — echo spacing, parallel imaging integration, RF pulse design �� differ between vendors even when the underlying physics category is the same, so image contrast and artefact behaviour can differ subtly between equivalent-sounding sequences.",
     clinicalInterpretation: "Radiologists reading studies from multiple referring sites should treat vendor sequence names as an approximate guide to expected contrast, and confirm actual weighting from image appearance (fluid, fat and CSF signal behaviour) rather than assuming identical performance from a familiar-sounding label.",
     hospitalRecommendation: "When operating a mixed-vendor fleet or comparing tender proposals, ask each vendor to map their proposed protocol library against the physics categories the hospital actually needs, rather than negotiating purely on trade names.",
   },

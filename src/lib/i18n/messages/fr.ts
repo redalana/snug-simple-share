@@ -464,7 +464,7 @@ export const fr: Messages = {
       pill: "10 pays · historique de projets vérifié",
       footprintEyebrow: "Présence vérifiée",
       footprintTitle: "Moyen-Orient, Afrique et Asie",
-      footprintBody: "Un historique de livraisons réel et documenté — centres de cardiologie, imagerie, systèmes de FIV et LASIK installés et pris en charge dans 10 pays. Survolez un repère pour voir les équipements réellement livrés.",
+      footprintBody: "Un historique de livraisons réel et documenté — centres de cardiologie, imagerie, systèmes de FIV et LASIK installés et pris en charge dans 10 pays. Survolez un repère pour voir les équipements r��ellement livrés.",
       statLabel: "Pays — historique de projets vérifié",
       active: "Installations actives",
       realtime: "· mises à jour en temps réel",
