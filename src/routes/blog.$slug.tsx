@@ -24,7 +24,7 @@ export const Route = createFileRoute("/blog/$slug")({
         ],
       };
     }
-    const title = article.seoTitle ?? `${article.title} ��� AbuFarha Medical`;
+    const title = article.seoTitle ?? `${article.title} — AbuFarha Medical`;
     const articlePath = `/blog/${article.slug}`;
     const articleUrl = absUrl(articlePath);
     const published = isoDate(article.publishedDate);
