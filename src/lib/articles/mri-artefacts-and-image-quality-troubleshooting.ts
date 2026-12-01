@@ -64,7 +64,7 @@ export const MRI_ARTEFACTS_AND_IMAGE_QUALITY_TROUBLESHOOTING_CONTENT: ContentBlo
       "Metal artefact is unavoidable but heavily reducible with MARS sequences, bandwidth and orientation choices — not a reason to abandon MRI near an implant.",
       "Zippers, spike noise and RF leak nearly always trace to a breach in the Faraday shielding or a failing electronic component, not to patient factors.",
       "A weekly ACR-style phantom programme catches SNR, uniformity and geometric drift long before it becomes a clinical image quality complaint.",
-      "A disciplined fault-isolation workflow — swap the coil, swap the patient position, swap the sequence — resolves most artefacts in under 15 minutes without a service call.",
+      "A disciplined fault-isolation workflow — swap the coil, swap the patient position, swap the sequence �� resolves most artefacts in under 15 minutes without a service call.",
     ],
   },
   {
