@@ -23,7 +23,7 @@ The single authoritative gate for code quality. Every task passes this before it
 - [ ] One responsibility per file
 - [ ] No duplicated components (`Hero2`, `HeroNew`, `HeroFixed`)
 - [ ] No duplicated data (products/brands/categories exist in exactly one file)
-- [ ] Imports grouped: React → libraries → components → hooks → lib → types → styles
+- [ ] Imports grouped: React → libraries ��� components → hooks → lib → types → styles
 
 ## Reuse
 

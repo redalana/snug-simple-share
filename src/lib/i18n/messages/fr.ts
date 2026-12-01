@@ -393,7 +393,7 @@ export const fr: Messages = {
       ],
       helpAlt: "Ingénieur de terrain d'AbuFarha disponible pour conseiller sur le choix d'un système",
       helpTitle: "Besoin d'aide pour choisir le bon système médical ?",
-      helpBody: "Nos ingénieurs biomédicaux et d'application vous aident à identifier la technologie la plus adaptée à votre hôpital ou centre de diagnostic — selon l'activité clinique, les conditions du site, les exigences d'installation et le budget.",
+      helpBody: "Nos ingénieurs biomédicaux et d'application vous aident à identifier la technologie la plus adaptée à votre h��pital ou centre de diagnostic — selon l'activité clinique, les conditions du site, les exigences d'installation et le budget.",
       consult: "Demander une consultation",
       team: "Contacter notre équipe",
     },
@@ -443,7 +443,7 @@ export const fr: Messages = {
         rehabilitation: {
           tab: "Rééducation",
           title: "Rééducation après AVC",
-          description: "La r��éducation commence tôt et se poursuit après la sortie : l'évaluation de la mobilité et des capacités fonctionnelles oriente la kinésithérapie, l'ergothérapie et un suivi structuré pour la récupération neurologique à long terme. Les salles de thérapie sont équipées et mises en service afin que l'évaluation, l'entraînement et le suivi s'appuient sur une technologie compatible et maintenable.",
+          description: "La rééducation commence tôt et se poursuit après la sortie : l'évaluation de la mobilité et des capacités fonctionnelles oriente la kinésithérapie, l'ergothérapie et un suivi structuré pour la récupération neurologique à long terme. Les salles de thérapie sont équipées et mises en service afin que l'évaluation, l'entraînement et le suivi s'appuient sur une technologie compatible et maintenable.",
           highlights: ["Récupération fonctionnelle", "Évaluation de la mobilité", "Suivi des soins", "Récupération neurologique à long terme", "Équipement des salles de thérapie", "Technologies de kinésithérapie", "Formation des thérapeutes"],
           note: "Nos ingénieurs entretiennent les équipements de rééducation dans le cadre des mêmes contrats de maintenance que les systèmes d'imagerie et d'intervention — un seul partenaire sur tout le parcours.",
           cta: "Découvrir la rééducation",
