@@ -1559,7 +1559,7 @@ export const MEDICAL_TOPICS: Record<string, MedicalTopic> = {
       },
       {
         name: "1.5T MRI",
-        role: "Balanced platform for neuro, MSK, body and cardiac ��� best-fit for most hospitals.",
+        role: "Balanced platform for neuro, MSK, body and cardiac — best-fit for most hospitals.",
       },
       {
         name: "3T MRI",

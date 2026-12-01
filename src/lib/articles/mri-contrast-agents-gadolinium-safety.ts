@@ -509,7 +509,7 @@ export const MRI_CONTRAST_AGENTS_GADOLINIUM_SAFETY_CONTENT: ContentBlock[] = [
     title: "Patient journey through a contrast-enhanced MRI examination",
     purpose: "Shows every documentation and consent checkpoint a patient passes through, aligning clinical safety controls with the points where records must be created.",
     alt: "Patient journey diagram showing arrival and identity verification, screening questionnaire covering renal function, allergy history and pregnancy status, consent discussion and signature, cannulation, contrast administration with injector log capture, post-injection observation period, and discharge with documentation of any reaction or extravasation.",
-    caption: "Figure 2 ��� The documented patient journey for contrast-enhanced MRI. Each stage generates a record that supports both safety and audit.",
+    caption: "Figure 2 — The documented patient journey for contrast-enhanced MRI. Each stage generates a record that supports both safety and audit.",
   },
   {
     type: "knowledgeBox",
