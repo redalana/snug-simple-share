@@ -460,7 +460,7 @@ export const MRI_ARTEFACTS_AND_IMAGE_QUALITY_TROUBLESHOOTING_CONTENT: ContentBlo
   },
   {
     type: "tableInsight",
-    expertCommentary: "The value of a phantom programme is entirely in the trend line, not the single measurement �� a 4% weekly SNR decline sustained over six weeks is a much stronger signal than any single week's absolute number, and most departments only look at the latter.",
+    expertCommentary: "The value of a phantom programme is entirely in the trend line, not the single measurement — a 4% weekly SNR decline sustained over six weeks is a much stronger signal than any single week's absolute number, and most departments only look at the latter.",
     clinicalInterpretation: "A drifting uniformity or SNR trend frequently precedes a clinically noticeable image quality complaint by several weeks, giving biomedical engineering a genuine window to intervene before a patient study is affected.",
     hospitalRecommendation: "Assign a named technologist as QA lead, log every phantom result in a shared trend spreadsheet or QA software module, and require that any threshold breach trigger a documented engineering review within 48 hours rather than being noted and left for the next physicist visit.",
   },
