@@ -54,7 +54,7 @@ Permanent AI behavior rules for every session on this project. These override de
 ## Secrets
 
 26. Never echo, log, screenshot, or include secrets in responses.
-27. Public config → `import.meta.env.VITE_*`. Server config → `process.env.*` inside handlers.
+27. Public config �� `import.meta.env.VITE_*`. Server config → `process.env.*` inside handlers.
 
 ## Handbook Maintenance
 
