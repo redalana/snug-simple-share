@@ -948,7 +948,7 @@ export const MRI_SCANNER_CONTENT: ContentBlock[] = [
       },
       {
         q: "How many patients can one MRI scanner handle per day?",
-        a: "Typically 12–20 on a single shift, depending on case mix, protocol discipline and turnaround. AI-accelerated protocols and extended hours can raise this considerably.",
+        a: "Typically 12���20 on a single shift, depending on case mix, protocol discipline and turnaround. AI-accelerated protocols and extended hours can raise this considerably.",
       },
       {
         q: "Do we need a radiologist on site during MRI scanning?",

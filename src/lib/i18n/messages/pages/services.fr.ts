@@ -115,7 +115,7 @@ export const servicesFr: typeof servicesEn = {
     title1: "Pourquoi les hôpitaux",
     title2: "choisissent AbuFarha",
     items: [
-      { title: "Ingénieurs formés", desc: "Nos ingénieurs biomédicaux sont formés sur les plateformes qu'ils prennent en charge et disposent de plusieurs années d'expérience terrain." },
+      { title: "Ing��nieurs formés", desc: "Nos ingénieurs biomédicaux sont formés sur les plateformes qu'ils prennent en charge et disposent de plusieurs années d'expérience terrain." },
       { title: "Normes des fabricants", desc: "Nous suivons les recommandations des fabricants et utilisons des procédures et outils approuvés." },
       { title: "Intervention rapide", desc: "Des délais courts et un support 24 h/24 pour réduire les arrêts." },
       { title: "Couverture régionale", desc: "Une forte présence en Afrique et au Moyen-Orient avec des équipes de support locales." },

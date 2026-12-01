@@ -185,7 +185,7 @@ export const PET_CT_ONCOLOGY_STAGING_CONTENT: ContentBlock[] = [
       "Maintain scanner quantitative calibration against a traceable source on the schedule the physics programme defines, and record the result.",
       "Keep the injection-to-acquisition interval fixed within the tolerance the protocol states.",
       "Use one reconstruction for reported quantification, and document it in the report or the protocol reference.",
-      "Use consistent normalisation — body weight, lean body mass or body surface area �� and never mix conventions within a patient's series.",
+      "Use consistent normalisation — body weight, lean body mass or body surface area — and never mix conventions within a patient's series.",
       "Where possible perform serial studies on the same scanner; where that is impossible, note the change of system in the report.",
       "Participate in a quantitative harmonisation or accreditation scheme if serial oncology response reporting or trial work is undertaken.",
     ],

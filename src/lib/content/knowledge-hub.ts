@@ -5,7 +5,7 @@
  * the tabs shown on every product-category page. Nothing here re-implements
  * the graph, the taxonomy, the ranking engine or the article registry:
  *
- *   subject resolution → `technologyForCategorySlug()` / `equipmentCategoryId()`
+ *   subject resolution �� `technologyForCategorySlug()` / `equipmentCategoryId()`
  *   relationships      → `getRelatedEntities()` (graph cache + `relevanceScore`)
  *   reach ranking      → `getPopularArticles()` (existing derived metric)
  *   vocabularies       → `ARTICLE_CATEGORIES` / `TECHNOLOGIES`

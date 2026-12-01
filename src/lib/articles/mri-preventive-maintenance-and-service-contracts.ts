@@ -373,7 +373,7 @@ export const MRI_PREVENTIVE_MAINTENANCE_AND_SERVICE_CONTRACTS_CONTENT: ContentBl
     type: "knowledgeBox",
     variant: "future-technology",
     title: "Predictive maintenance is maturing quickly",
-    text: "Manufacturers increasingly apply pattern recognition to fleet-wide telemetry ��� comparing a given cold head's cycle-time trend against thousands of others — to flag likely failures weeks in advance. Hospitals evaluating a new contract should ask specifically whether predictive alerts are part of the service, and how those alerts translate into a proactive parts and engineer dispatch, not just a dashboard.",
+    text: "Manufacturers increasingly apply pattern recognition to fleet-wide telemetry — comparing a given cold head's cycle-time trend against thousands of others — to flag likely failures weeks in advance. Hospitals evaluating a new contract should ask specifically whether predictive alerts are part of the service, and how those alerts translate into a proactive parts and engineer dispatch, not just a dashboard.",
   },
   {
     type: "h2",
