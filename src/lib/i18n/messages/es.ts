@@ -325,7 +325,7 @@ export const es: Messages = {
           title: "Equipos PET/TC",
           desc: "Imagen molecular y funcional que combina la información metabólica con la precisión anatómica, para oncología y más.",
           capabilities: ["Imagen molecular y anatómica combinada", "Detectores de alta sensibilidad", "Evaluación oncológica cuantitativa"],
-          meta: ["Oncología • Cardiología • Neurología", "Centros oncológicos • Hospitales universitarios", "Emplazamiento �� Puesta en marcha • Soporte"],
+          meta: ["Oncología • Cardiología • Neurología", "Centros oncológicos • Hospitales universitarios", "Emplazamiento • Puesta en marcha • Soporte"],
         },
         mammography: {
           nav: "Mamografía",
