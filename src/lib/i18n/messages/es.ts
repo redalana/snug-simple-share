@@ -701,7 +701,7 @@ export const es: Messages = {
     getInTouch: "Contáctenos",
     whatsappUs: "Escríbanos por WhatsApp",
     goToSlide: "Ir a la diapositiva {n}",
-    heroAlt: "Equipo de AbuFarha Medical Supplies en una moderna sala de hemodin��mica",
+    heroAlt: "Equipo de AbuFarha Medical Supplies en una moderna sala de hemodinámica",
     sales: "Ventas",
     support: "Soporte",
     whatsapp: "WhatsApp",
