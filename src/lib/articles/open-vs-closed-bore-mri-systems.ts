@@ -265,7 +265,7 @@ export const OPEN_VS_CLOSED_BORE_MRI_SYSTEMS_CONTENT: ContentBlock[] = [
   },
   {
     type: "p",
-    text: "Sedated or anaesthetised MRI carries direct costs ��� anaesthetist or sedation-trained staff time, monitoring equipment, recovery bay capacity, fasting logistics and, for general anaesthesia, theatre-grade consumables — that are rarely built into a simple per-scan cost comparison between scanner types. It also carries clinical risk: airway management inside a magnet room requires MR-conditional equipment and strict safety zoning, and paediatric general anaesthesia in particular carries recognised risks that departments actively try to minimise through non-pharmacological and open/wide-bore alternatives where clinically appropriate.",
+    text: "Sedated or anaesthetised MRI carries direct costs — anaesthetist or sedation-trained staff time, monitoring equipment, recovery bay capacity, fasting logistics and, for general anaesthesia, theatre-grade consumables — that are rarely built into a simple per-scan cost comparison between scanner types. It also carries clinical risk: airway management inside a magnet room requires MR-conditional equipment and strict safety zoning, and paediatric general anaesthesia in particular carries recognised risks that departments actively try to minimise through non-pharmacological and open/wide-bore alternatives where clinically appropriate.",
   },
   {
     type: "p",
