@@ -172,7 +172,7 @@ export const BRAIN_MRI_WHAT_IT_DETECTS_CONTENT: ContentBlock[] = [
     title: "Core sequence cheat sheet",
     items: [
       "T1 — anatomy, atrophy, post-contrast enhancement",
-      "T2 — sensitive, non-specific fluid and oedema detector",
+      "T2 ��� sensitive, non-specific fluid and oedema detector",
       "FLAIR — unmasks periventricular and juxtacortical lesions by suppressing CSF signal",
       "DWI/ADC — acute ischaemia within minutes; also restricts in abscess pus and dense tumour",
       "SWI — microbleeds, calcification, venous structures",
