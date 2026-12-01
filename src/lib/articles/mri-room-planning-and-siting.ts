@@ -153,7 +153,7 @@ export const MRI_ROOM_PLANNING_AND_SITING_CONTENT: ContentBlock[] = [
   },
   {
     type: "table",
-    caption: "RF versus magnetic shielding — what each protects and how it fails",
+    caption: "RF versus magnetic shielding �� what each protects and how it fails",
     headers: ["Shielding type", "What it protects", "Typical construction", "Common failure mode"],
     rows: [
       ["RF (Faraday cage)", "Image quality — excludes external radio interference", "Copper sheet or mesh continuous envelope, RF door, filtered penetrations, waveguides", "Door seal wear, unsealed later penetrations by other trades, damaged mesh continuity"],
