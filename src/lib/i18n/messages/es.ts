@@ -231,7 +231,7 @@ export const es: Messages = {
         {
           nav: "Empresa",
           eyebrow: "AbuFarha Medical Supplies — Desde 1999",
-          title: ["Dise��amos departamentos", "de imagen completos."],
+          title: ["Diseñamos departamentos", "de imagen completos."],
           accent: "De la planificación a la puesta en marcha clínica.",
           body: "Suministro de equipos, planificación del sitio, instalación, puesta en marcha, formación clínica y soporte técnico a largo plazo — a cargo de un único socio responsable en África y Oriente Medio.",
           cta: "Ver productos",

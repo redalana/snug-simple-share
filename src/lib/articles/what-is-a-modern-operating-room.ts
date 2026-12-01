@@ -75,7 +75,7 @@ export const MODERN_OR_CONTENT: ContentBlock[] = [
   {
     type: "tableInsight",
     expertCommentary:
-      "The systems with the longest lead times and least reversibility — air handling ductwork and integration cabling — are frequently finalised before the equipment they must serve is selected.",
+      "The systems with the longest lead times and least reversibility �� air handling ductwork and integration cabling — are frequently finalised before the equipment they must serve is selected.",
     clinicalInterpretation:
       "When sequencing runs the other way, the room ends up with equipment adapted to the building rather than a building adapted to the equipment, which shows up later as compromised sightlines or restricted boom travel.",
     hospitalRecommendation:
