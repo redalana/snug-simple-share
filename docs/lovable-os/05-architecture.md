@@ -144,4 +144,4 @@ Never install a global state library to open a modal.
 
 ---
 
-**Next:** [06 ��� Engineering Checklist](./06-engineering-checklist.md)
+**Next:** [06 — Engineering Checklist](./06-engineering-checklist.md)
