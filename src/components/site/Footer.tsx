@@ -126,7 +126,7 @@ export function Footer() {
 
   return (
     <footer className="relative overflow-hidden bg-[#111315] text-white/70">
-      {/* LAYER 1 ��� deep charcoal gradient + soft radial lighting */}
+      {/* LAYER 1 — deep charcoal gradient + soft radial lighting */}
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0"

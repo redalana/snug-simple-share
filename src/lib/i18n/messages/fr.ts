@@ -583,7 +583,7 @@ export const fr: Messages = {
       Other: "Autre",
     },
     interests: {
-      "Cath Lab": "Salle de cathétérisme",
+      "Cath Lab": "Salle de cath��térisme",
       MRI: "IRM",
       CT: "Scanner (TDM)",
       "PET/CT": "TEP/TDM",

@@ -235,7 +235,7 @@ export const MRI_ROOM_PLANNING_AND_SITING_CONTENT: ContentBlock[] = [
   },
   {
     type: "p",
-    text: "A quench is the rapid, sometimes spontaneous loss of superconductivity in the magnet windings, which converts the stored magnetic energy into heat and boils off the liquid helium bath almost instantly. In a room without a quench pipe ��� or with one that is blocked, undersized or improperly terminated — the expanding helium gas could displace breathable oxygen from the scan room in seconds, and could also cause a dangerous positive-pressure event severe enough to obstruct a door. A correctly engineered quench pipe vents that gas directly outside the building, well away from air intakes, pedestrian areas and operable windows, with a burst disc and route sized precisely to the manufacturer's specification.",
+    text: "A quench is the rapid, sometimes spontaneous loss of superconductivity in the magnet windings, which converts the stored magnetic energy into heat and boils off the liquid helium bath almost instantly. In a room without a quench pipe — or with one that is blocked, undersized or improperly terminated — the expanding helium gas could displace breathable oxygen from the scan room in seconds, and could also cause a dangerous positive-pressure event severe enough to obstruct a door. A correctly engineered quench pipe vents that gas directly outside the building, well away from air intakes, pedestrian areas and operable windows, with a burst disc and route sized precisely to the manufacturer's specification.",
   },
   {
     type: "diagram",
