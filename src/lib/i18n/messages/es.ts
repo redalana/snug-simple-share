@@ -360,7 +360,7 @@ export const es: Messages = {
           title: "Litotricia (LEOC)",
           desc: "Sistemas no invasivos de ondas de choque extracorpóreas para tratar eficazmente los cálculos renales con una recuperación mínima.",
           capabilities: ["Terapia no invasiva por ondas de choque", "Localización precisa del cálculo", "Menor tiempo de recuperación"],
-          meta: ["Cálculos renales • Cálculos ureterales", "Centros de urología • Hospitales", "Instalación • Formación • Soporte"],
+          meta: ["Cálculos renales ��� Cálculos ureterales", "Centros de urología • Hospitales", "Instalación • Formación • Soporte"],
         },
       },
     },
