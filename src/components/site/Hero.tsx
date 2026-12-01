@@ -81,7 +81,7 @@ const SLIDES: Slide[] = [
   },
 ];
 
-/** Company proof figures �� identical on every slide so no slide is taller. */
+/** Company proof figures — identical on every slide so no slide is taller. */
 const PROOF = [
   { value: "1999", label: "Delivering Since" },
   { value: "10+", label: "Countries" },

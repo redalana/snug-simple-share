@@ -1053,7 +1053,7 @@ const RAW: Array<
     category: "Mammography Systems",
     coverImage: solXray,
     excerpt:
-      "Tomosynthesis solves one specific problem — overlapping tissue ��� and leaves others untouched. What it changes, and what it costs to run.",
+      "Tomosynthesis solves one specific problem — overlapping tissue — and leaves others untouched. What it changes, and what it costs to run.",
     author: { name: "AbuFarha Clinical & Biomedical Editorial Board", role: "Editorial Team" },
     publishedDate: "July 31, 2026",
     lastUpdated: "July 31, 2026",
