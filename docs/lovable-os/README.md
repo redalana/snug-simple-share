@@ -14,7 +14,7 @@ LOVABLE OS is the permanent engineering operating system for this repository. It
 
 1. Read [00 — Constitution](./00-constitution.md) once to internalize the philosophy.
 2. Before every task, classify it using the [01 — Decision Engine](./01-decision-engine.md) mode matrix.
-3. Follow the [02 — Thinking Engine](./02-thinking-engine.md) sequence: Understand → Inspect → Plan → Predict → Validate → Implement ��� Review.
+3. Follow the [02 — Thinking Engine](./02-thinking-engine.md) sequence: Understand → Inspect → Plan → Predict → Validate → Implement → Review.
 4. Use only tokens from [03 — Design System](./03-design-system.md) and contracts from [04 — Component Library](./04-component-library.md).
 5. Follow [05 — Architecture](./05-architecture.md) for all framework decisions.
 6. Pass the [06 Engineering](./06-engineering-checklist.md), [07 Responsive](./07-responsive-checklist.md), and [08 QA](./08-qa-checklist.md) checklists before declaring the task complete via the [09 Definition of Done](./09-definition-of-done.md).
