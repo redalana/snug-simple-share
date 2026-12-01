@@ -28,7 +28,7 @@ For every page × breakpoint:
 - [ ] Cards intact (aligned, equal height)
 - [ ] Images not stretched
 - [ ] Forms usable (inputs ≥ 48px tall on mobile)
-- [ ] Tables scroll horizontally if needed ��� never shrink below readable size
+- [ ] Tables scroll horizontally if needed — never shrink below readable size
 - [ ] Footer intact
 - [ ] All tap targets ≥ 48×48 on mobile
 
