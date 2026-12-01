@@ -200,7 +200,7 @@ export const MRI_HELIUM_AND_CRYOGEN_MANAGEMENT_CONTENT: ContentBlock[] = [
     type: "tableInsight",
     expertCommentary: "The helium volume trend line has moved consistently downward across three magnet generations, and that trend is a direct response to two decades of helium price volatility rather than a pure engineering preference.",
     clinicalInterpretation: "None of these designs changes image quality; the choice is purely an operating-cost and risk-management decision for the purchasing hospital.",
-    hospitalRecommendation: "When comparing quotations for a new or refurbished system, ask explicitly for the rated helium volume, the manufacturer's boil-off specification, and �� for sealed low-helium designs — the documented response-time guarantee for a cooling-loss event, since the smaller reserve leaves less time to react.",
+    hospitalRecommendation: "When comparing quotations for a new or refurbished system, ask explicitly for the rated helium volume, the manufacturer's boil-off specification, and — for sealed low-helium designs — the documented response-time guarantee for a cooling-loss event, since the smaller reserve leaves less time to react.",
   },
   {
     type: "h2",

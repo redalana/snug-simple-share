@@ -113,7 +113,7 @@ export const aboutFr: typeof aboutEn = {
     viewAll: "Voir toutes les marques",
   },
   leadership: {
-    eyebrow: "Les personnes derrière AbuFarha Medical",
+    eyebrow: "Les personnes derri��re AbuFarha Medical",
     title1: "Une direction qui fait avancer",
     title2: "l'innovation en santé.",
     lead: "Derrière chaque projet de santé réussi se trouve une équipe expérimentée, engagée pour l'excellence en ingénierie, les technologies médicales et des partenariats durables avec ses clients en Afrique et au Moyen-Orient.",
