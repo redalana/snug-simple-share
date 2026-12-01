@@ -225,7 +225,7 @@ export const MRI_INSTALLATION_AND_COMMISSIONING_CONTENT: ContentBlock[] = [
   },
   {
     type: "p",
-    text: "Placement tolerance is tight — typically a few millimetres — because the shim set, gradient coil housing and RF body coil are all manufactured to fit a specific magnet position within the room. After placement, the copper or steel RF shield is closed, waveguides and filtered penetrations for power, network and medical gas lines are sealed, and the room is pressure- and continuity-tested before any electromagnetic commissioning begins.",
+    text: "Placement tolerance is tight �� typically a few millimetres — because the shim set, gradient coil housing and RF body coil are all manufactured to fit a specific magnet position within the room. After placement, the copper or steel RF shield is closed, waveguides and filtered penetrations for power, network and medical gas lines are sealed, and the room is pressure- and continuity-tested before any electromagnetic commissioning begins.",
   },
   {
     type: "callout",
