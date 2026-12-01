@@ -340,7 +340,7 @@ export const CAPITAL_PURCHASING_FRAMEWORK_CONTENT: ContentBlock[] = [
   {
     type: "takeaways",
     items: [
-      "A framework governs sequence and ownership, not brand preference — the same six stages apply to every modality.",
+      "A framework governs sequence and ownership, not brand preference �� the same six stages apply to every modality.",
       "Site and infrastructure assessment belongs before market approach, because it usually defines the critical path.",
       "Specification quality comes from moving activity to capability to requirement, with scoring drafted in parallel.",
       "The funding route constrains the technical decision and must be settled early, not treated as a finance formality.",

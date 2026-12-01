@@ -44,7 +44,7 @@ Each rule was traced to exactly one canonical owner. Downstream files reference 
 | Hero contract | [04 § Hero](./04-component-library.md#hero) | 07 |
 | Mobile header (Logo/Search/Menu) | [04 § Header](./04-component-library.md#header--navigation) | 07 (verification), 15 (history) |
 | Tap targets ≥ 48×48 | [04 § Header + Buttons](./04-component-library.md#header--navigation) | 07 |
-| Card contract (padding 32, radius 16) | [04 �� Card](./04-component-library.md#card) | 06 |
+| Card contract (padding 32, radius 16) | [04 § Card](./04-component-library.md#card) | 06 |
 | Framework standards | [05 Architecture](./05-architecture.md) | 06, 14 |
 | Single source of truth (data) | [05 § Single Source of Truth](./05-architecture.md#single-source-of-truth) | 06, 11, 15 |
 | Head metadata / SEO structure | [05 § Head Metadata](./05-architecture.md#head-metadata) | 06, 08 |

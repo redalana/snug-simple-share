@@ -144,7 +144,7 @@ export const turnkeyFr: typeof turnkeyEn = {
     features: [
       { title: "Trois régions", copy: "Afrique, Moyen-Orient et Asie centrale" },
       { title: "Partenaire de confiance", copy: "Les établissements de santé comptent sur nous" },
-      { title: "Expérience éprouv��e", copy: "Des projets livrés depuis 1999" },
+      { title: "Expérience éprouvée", copy: "Des projets livrés depuis 1999" },
       { title: "Solutions de bout en bout", copy: "De la conception à la mise en service" },
       { title: "Accompagnement à long terme", copy: "Service après-vente et assistance technique 24/7" },
     ],

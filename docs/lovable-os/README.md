@@ -68,7 +68,7 @@ LOVABLE OS is the permanent engineering operating system for this repository. It
 - **Designer:** 00 → 03 → 04 → 11
 - **Engineer:** 05 → 06 → 07 → 08 → 09
 - **QA / Release:** 07 → 08 → 09 → 10
-- **Prompt author / AI operator:** 01 → 13 → 14 �� 15
+- **Prompt author / AI operator:** 01 → 13 → 14 → 15
 
 ---
 
