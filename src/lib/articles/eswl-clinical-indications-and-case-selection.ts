@@ -164,7 +164,7 @@ export const ESWL_INDICATIONS_CONTENT: ContentBlock[] = [
   },
   {
     type: "p",
-    text: "AbuFarha Medical supports lithotripsy services with system supply, installation and commissioning, operator training, and preventive maintenance — so that when selection is correct, the equipment performs as the protocol assumes.",
+    text: "AbuFarha Medical supports lithotripsy services with system supply, installation and commissioning, operator training, and preventive maintenance ��� so that when selection is correct, the equipment performs as the protocol assumes.",
   },
   {
     type: "faq",

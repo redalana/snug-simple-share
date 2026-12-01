@@ -339,7 +339,7 @@ export const es: Messages = {
           title: "Sistemas de arco en C",
           desc: "Fluoroscopia quirúrgica móvil que ofrece imagen en tiempo real con flexibilidad en quirófanos y salas intervencionistas.",
           capabilities: ["Fluoroscopia quirúrgica en tiempo real", "Posicionamiento móvil y flexible", "Imagen en directo de alta nitidez"],
-          meta: ["Ortopedia • Vascular • Tratamiento del dolor", "Quirófanos • Centros quirúrgicos", "Instalación • Formación • Soporte"],
+          meta: ["Ortopedia • Vascular • Tratamiento del dolor", "Quirófanos • Centros quirúrgicos", "Instalación ��� Formación • Soporte"],
         },
         "x-ray": {
           nav: "Rayos X",
