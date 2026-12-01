@@ -212,7 +212,7 @@ export const MEDICAL_IMAGING_IN_NEUROLOGY_CONTENT: ContentBlock[] = [
   },
   {
     type: "p",
-    text: "A dedicated epilepsy protocol uses thin-slice, high-resolution 3D T1 volumetric imaging (allowing reformatting in any plane and volumetric hippocampal measurement), oblique coronal T2 and FLAIR sequences angled along the hippocampal axis, and often high-resolution imaging at 3T to improve grey-white matter contrast. Post-processing tools — hippocampal volumetry, cortical thickness mapping and voxel-based morphometry — increasingly support the radiologist in identifying subtle cortical dysplasia invisible to the naked eye on standard sequences.",
+    text: "A dedicated epilepsy protocol uses thin-slice, high-resolution 3D T1 volumetric imaging (allowing reformatting in any plane and volumetric hippocampal measurement), oblique coronal T2 and FLAIR sequences angled along the hippocampal axis, and often high-resolution imaging at 3T to improve grey-white matter contrast. Post-processing tools ��� hippocampal volumetry, cortical thickness mapping and voxel-based morphometry — increasingly support the radiologist in identifying subtle cortical dysplasia invisible to the naked eye on standard sequences.",
   },
   {
     type: "p",

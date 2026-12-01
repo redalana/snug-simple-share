@@ -3551,7 +3551,7 @@ const CATEGORY_DEFAULTS: Record<string, CategoryDefaults> = {
         label: "ISO 55000 — Asset management overview",
         url: "https://www.iso.org/standard/55088.html",
       },
-      { label: "ECRI ��� Health Devices resources", url: "https://www.ecri.org/" },
+      { label: "ECRI — Health Devices resources", url: "https://www.ecri.org/" },
     ],
   },
   "Imaging Solutions": {

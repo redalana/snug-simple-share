@@ -108,7 +108,7 @@ export const IMAGING_DEPARTMENT_PLANNING_CONTENT: ContentBlock[] = [
       "State planned annual maintenance and quality assurance downtime as room hours removed from availability, not as an afterthought.",
       "Reserve explicit capacity for unscheduled and emergency work rather than assuming it fits into gaps.",
       "Consider single-room redundancy: a single-room service has no continuity plan during any outage, planned or otherwise.",
-      "Check whether extended operating hours are a genuine alternative to an additional room — often cheaper, but constrained by staffing and out-of-hours support.",
+      "Check whether extended operating hours are a genuine alternative to an additional room �� often cheaper, but constrained by staffing and out-of-hours support.",
       "Test the plan at peak-day demand, not annual average, because that is the load the department will be judged on.",
       "Where a fractional room is indicated, decide deliberately between extended hours, workload redistribution and building the additional room.",
     ],

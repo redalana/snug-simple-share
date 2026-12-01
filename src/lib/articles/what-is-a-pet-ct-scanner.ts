@@ -136,7 +136,7 @@ export const WHAT_IS_A_PET_CT_SCANNER_CONTENT: ContentBlock[] = [
       "Recent meal or intravenous glucose — raises blood glucose and suppresses tumour FDG uptake.",
       "Recent strenuous exercise — diffuse muscle uptake obscures disease.",
       "Cold environment before injection — activates brown fat, producing striking uptake that mimics nodal disease.",
-      "Inaccurate recording of injected activity or injection time �� makes SUV meaningless and follow-up comparison impossible.",
+      "Inaccurate recording of injected activity or injection time — makes SUV meaningless and follow-up comparison impossible.",
       "Recent chemotherapy or growth-factor therapy without an agreed interval — causes marrow and inflammatory uptake that can be misread as progression.",
     ],
   },
