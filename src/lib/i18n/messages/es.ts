@@ -639,7 +639,7 @@ export const es: Messages = {
     interestPh: "Seleccione una categoría",
     errInterest: "Seleccione un área de interés.",
     product: "Nombre del producto",
-    productPh: "Empiece a escribir — p. ej. Philips Allura Xper FD20",
+    productPh: "Empiece a escribir ��� p. ej. Philips Allura Xper FD20",
     email: "Correo electrónico *",
     emailPh: "sunombre@hospital.com",
     errEmail: "Introduzca un correo electrónico válido.",

@@ -454,7 +454,7 @@ export const MRI_INSTALLATION_AND_COMMISSIONING_CONTENT: ContentBlock[] = [
     id: "warranty-start",
     number: 14,
     text: "Warranty Start and First Patient",
-    body: "Warranty terms should begin at successful, documented acceptance — not at delivery, not at ramping, and not at an arbitrary calendar date — so the hospital is fully covered through the entire commissioning process.",
+    body: "Warranty terms should begin at successful, documented acceptance �� not at delivery, not at ramping, and not at an arbitrary calendar date — so the hospital is fully covered through the entire commissioning process.",
   },
   {
     type: "p",
