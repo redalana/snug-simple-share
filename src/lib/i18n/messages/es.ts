@@ -311,7 +311,7 @@ export const es: Messages = {
           title: "Equipos de resonancia magnética",
           desc: "Sistemas de resonancia magnética de alto campo con un contraste excepcional de tejidos blandos para un diagnóstico no invasivo fiable.",
           capabilities: ["Imagen de alto campo 1,5 T y 3 T", "Protocolos de adquisición acelerada", "Aplicaciones de cuerpo entero y neurológicas"],
-          meta: ["Neurología • Musculoesquelético • Oncología", "Hospitales �� Centros de diagnóstico por imagen", "Emplazamiento • Puesta en marcha • Soporte"],
+          meta: ["Neurología • Musculoesquelético • Oncología", "Hospitales • Centros de diagnóstico por imagen", "Emplazamiento • Puesta en marcha • Soporte"],
         },
         ct: {
           nav: "TC",

@@ -51,7 +51,7 @@ export const PHILIPS_FD10_VS_FD20_CONTENT: ContentBlock[] = [
     items: [
       "FD10 class detectors are optimised for the heart: a compact field, high frame-rate cardiac acquisition and tight geometry around the patient's chest.",
       "FD20 class detectors cover larger anatomy: abdominal aorta, iliacs, runoff vessels, and interventional oncology or neuro territories where a wide field reduces the number of acquisitions.",
-      "Biplane designations such as FD10/10 and FD20/10 describe two detectors — a frontal and a lateral plane — acquiring simultaneously.",
+      "Biplane designations such as FD10/10 and FD20/10 describe two detectors — a frontal and a lateral plane ��� acquiring simultaneously.",
     ],
   },
   {

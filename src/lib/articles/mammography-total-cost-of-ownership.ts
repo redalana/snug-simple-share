@@ -21,7 +21,7 @@ export const MAMMO_TCO_CONTENT: ContentBlock[] = [
   {
     type: "intro",
     paragraphs: [
-      "Mammography systems are among the least expensive imaging installations to buy and among the easiest to under-budget. The unit itself is a modest capital item compared with computed tomography or magnetic resonance. What surprises finance teams is everything attached to it: reading workstations, archive growth, accessories, quality-control time, and — if tomosynthesis is included — a substantial and permanent increase in reading workload and data storage.",
+      "Mammography systems are among the least expensive imaging installations to buy and among the easiest to under-budget. The unit itself is a modest capital item compared with computed tomography or magnetic resonance. What surprises finance teams is everything attached to it: reading workstations, archive growth, accessories, quality-control time, and — if tomosynthesis is included ��� a substantial and permanent increase in reading workload and data storage.",
       "A total cost of ownership model exists to make those consequences visible at the point of decision rather than at the first budget review after go-live. It also settles arguments that specification documents cannot: whether tomosynthesis is affordable for this service, whether a second unit is cheaper than extended sessions, and whether the biopsy capability is being funded or merely assumed.",
       "This guide sets out the cost structure over a realistic ten-year horizon and the method for building a model that survives scrutiny.",
     ],
