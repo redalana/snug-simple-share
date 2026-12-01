@@ -35,7 +35,7 @@ export const turnkeyFr: typeof turnkeyEn = {
     eyebrow: "Le parcours clés en main",
     line1: "De la vision",
     line2: "à la performance",
-    desc: "Notre processus éprouv�� garantit que chaque service est livré dans les délais, dans le budget et selon les plus hautes exigences cliniques.",
+    desc: "Notre processus éprouvé garantit que chaque service est livré dans les délais, dans le budget et selon les plus hautes exigences cliniques.",
     viewAll: "Voir toutes les étapes",
     phasesAria: "Étapes du projet clés en main",
     phases: [
