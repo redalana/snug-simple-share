@@ -46,7 +46,7 @@ export const MRI_SAFETY_ZONES_AND_SCREENING_CONTENT: ContentBlock[] = [
     id: "overview",
     number: 1,
     text: "The Four-Zone Model in Context",
-    body: "MRI safety is architectural before it is procedural: because the magnet is always on, access itself — not switch state — is the control that keeps people safe.",
+    body: "MRI safety is architectural before it is procedural: because the magnet is always on, access itself — not switch state ��� is the control that keeps people safe.",
   },
   {
     type: "ul",
