@@ -140,7 +140,7 @@ export const EQUIPMENT_EVALUATION_METHODOLOGY_CONTENT: ContentBlock[] = [
     type: "tableInsight",
     expertCommentary: "Move claims into the contract or drop them from the score",
     clinicalInterpretation:
-      "Any statement that materially affects the score — availability, training, upgrade path, consumable pricing — should be capable of appearing in the contract. If a vendor will not commit to it contractually, the panel is scoring an aspiration.",
+      "Any statement that materially affects the score — availability, training, upgrade path, consumable pricing �� should be capable of appearing in the contract. If a vendor will not commit to it contractually, the panel is scoring an aspiration.",
     hospitalRecommendation:
       "Run a pre-award check in which every scored claim above a defined weight is traced to a contractual clause. Claims that cannot be traced are either removed from the evaluation or converted into contract conditions before award.",
   },
