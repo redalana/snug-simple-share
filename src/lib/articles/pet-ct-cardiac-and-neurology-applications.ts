@@ -301,7 +301,7 @@ export const PET_CT_CARDIAC_NEURO_CONTENT: ContentBlock[] = [
     type: "takeaways",
     items: [
       "The same PET/CT supports cardiac viability, perfusion, inflammation and metabolic brain imaging alongside oncology.",
-      "Cardiac viability requires glucose loading; cardiac inflammation requires extended dietary suppression �� both invert the oncology fasting rule.",
+      "Cardiac viability requires glucose loading; cardiac inflammation requires extended dietary suppression — both invert the oncology fasting rule.",
       "PET perfusion adds absolute flow quantification and flow reserve, but depends on very short-lived tracer supply.",
       "Brain FDG differentiates neurodegenerative patterns in atypical presentations and localises epileptic foci, including in MRI-negative cases.",
       "Amino acid tracers, not FDG, are the appropriate agents for most brain tumour questions.",
