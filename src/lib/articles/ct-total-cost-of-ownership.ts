@@ -86,7 +86,7 @@ export const CT_TOTAL_COST_OF_OWNERSHIP_CONTENT: ContentBlock[] = [
   },
   {
     type: "p",
-    text: "A CT tube's anode and bearing assembly degrade with heat load and rotational cycling, and every manufacturer specifies a tube life in terms of scan volume, heat units or estimated years under typical usage — figures that vary by tube design, gantry generation and cooling architecture, and should always be confirmed against the specific tube fitted to the specific scanner rather than assumed generically. High-volume departments, trauma centres and sites running heavy cardiac or dual-energy protocols place disproportionate thermal load on the tube and should expect a shorter practical replacement interval than a low-volume outpatient site running the identical scanner model.",
+    text: "A CT tube's anode and bearing assembly degrade with heat load and rotational cycling, and every manufacturer specifies a tube life in terms of scan volume, heat units or estimated years under typical usage ��� figures that vary by tube design, gantry generation and cooling architecture, and should always be confirmed against the specific tube fitted to the specific scanner rather than assumed generically. High-volume departments, trauma centres and sites running heavy cardiac or dual-energy protocols place disproportionate thermal load on the tube and should expect a shorter practical replacement interval than a low-volume outpatient site running the identical scanner model.",
   },
   {
     type: "table",
