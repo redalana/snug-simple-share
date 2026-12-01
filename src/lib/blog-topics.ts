@@ -762,7 +762,7 @@ export const MEDICAL_TOPICS: Record<string, MedicalTopic> = {
       "Medical equipment reliability directly affects patient safety, clinical throughput and reimbursement. Unplanned downtime on high-value modalities (MRI, CT, cath lab) can cost thousands of dollars per hour.",
     whyMatters: [
       "A CT or MRI down for one day can cancel 20–40 exams.",
-      "Preventive maintenance extends equipment life by 30��50%.",
+      "Preventive maintenance extends equipment life by 30–50%.",
       "Regulatory bodies require documented service programs.",
       "Uptime is a top-3 procurement criterion for modern hospitals.",
     ],

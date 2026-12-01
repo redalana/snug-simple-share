@@ -5,7 +5,7 @@ Never deploy because development finished. Deploy because quality is verified.
 ## Release Pipeline
 
 ```
-Plan → Develop → Self-Review → Engineering → Responsive → QA → Approval → Release → Post-Release Review
+Plan → Develop → Self-Review → Engineering → Responsive �� QA → Approval → Release → Post-Release Review
 ```
 
 Each gate corresponds to a checklist:

@@ -573,7 +573,7 @@ export const MRI_TOTAL_COST_OF_OWNERSHIP_CONTENT: ContentBlock[] = [
   },
   {
     type: "p",
-    text: "The scanner is the most visible line item in an MRI business case, but site preparation, shielding, cooling, power, service contracts, coils, software, staffing and consumables together usually outweigh it across the system's working life. Building a realistic, conservative break-even model before committing capital — and revisiting that model every year — is what separates hospitals that run a financially sustainable MRI service from those that discover the true cost only after the equipment has already arrived.",
+    text: "The scanner is the most visible line item in an MRI business case, but site preparation, shielding, cooling, power, service contracts, coils, software, staffing and consumables together usually outweigh it across the system's working life. Building a realistic, conservative break-even model before committing capital — and revisiting that model every year ��� is what separates hospitals that run a financially sustainable MRI service from those that discover the true cost only after the equipment has already arrived.",
   },
   {
     type: "h2",
