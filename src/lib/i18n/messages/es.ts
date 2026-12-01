@@ -444,7 +444,7 @@ export const es: Messages = {
           tab: "Rehabilitación",
           title: "Rehabilitación del ictus",
           description: "La rehabilitación empieza pronto y continúa tras el alta, con una evaluación funcional y de la movilidad que orienta la fisioterapia, la terapia ocupacional y un seguimiento estructurado para la recuperación neurológica a largo plazo. Las salas de terapia se equipan y ponen en marcha para que evaluación, entrenamiento y seguimiento se realicen con tecnología compatible y mantenible.",
-          highlights: ["Recuperación funcional", "Evaluación de la movilidad", "Seguimiento asistencial", "Recuperación neurológica a largo plazo", "Equipamiento de salas de terapia", "Tecnología de fisioterapia", "Formación de terapeutas"],
+          highlights: ["Recuperación funcional", "Evaluación de la movilidad", "Seguimiento asistencial", "Recuperaci��n neurológica a largo plazo", "Equipamiento de salas de terapia", "Tecnología de fisioterapia", "Formación de terapeutas"],
           note: "Nuestros ingenieros mantienen los equipos de rehabilitación con los mismos contratos de mantenimiento que los sistemas de imagen e intervención — un solo socio en todo el itinerario.",
           cta: "Ver rehabilitación",
           alt: "Fisioterapeuta ayudando a un paciente en el entrenamiento de la marcha entre barras paralelas en una sala de rehabilitación del ictus",
