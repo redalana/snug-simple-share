@@ -175,7 +175,7 @@ const EASE = [0.22, 1, 0.36, 1] as const;
 const AUTOPLAY_MS = 4000;
 const RESUME_DELAY_MS = 2000;
 
-// One coordinated reveal �� children stagger so the panel feels like a single animation.
+// One coordinated reveal — children stagger so the panel feels like a single animation.
 const panelContainer = {
   hidden: {},
   show: { transition: { staggerChildren: 0.06, delayChildren: 0.02 } },

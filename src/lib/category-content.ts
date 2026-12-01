@@ -314,7 +314,7 @@ export const CATEGORY_CONTENT: Record<string, CategoryContent> = {
       {
         question: "Do you also supply the cath-lab imaging platform?",
         answer:
-          "Yes. AbuFarha supplies cath-lab systems, hemodynamic recording and interventional consumables ��� the full stack for a coronary intervention programme.",
+          "Yes. AbuFarha supplies cath-lab systems, hemodynamic recording and interventional consumables — the full stack for a coronary intervention programme.",
       },
       {
         question: "How are stents delivered and stored?",

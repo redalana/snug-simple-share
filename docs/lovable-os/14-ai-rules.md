@@ -29,7 +29,7 @@ Permanent AI behavior rules for every session on this project. These override de
 
 ## Design Discipline
 
-14. Use only tokens from [03 ��� Design System](./03-design-system.md). No hardcoded hex, no magic spacing, no arbitrary radius.
+14. Use only tokens from [03 — Design System](./03-design-system.md). No hardcoded hex, no magic spacing, no arbitrary radius.
 15. Never introduce purple/indigo gradients, generic AI aesthetics, or default fonts (Inter/Poppins) unless explicitly requested.
 16. Never invent statistics, testimonials, or company facts.
 
