@@ -39,7 +39,7 @@ export const MRI_PREVENTIVE_MAINTENANCE_AND_SERVICE_CONTRACTS_CONTENT: ContentBl
     audience:
       "Hospital procurement and finance teams, radiology directors, biomedical/clinical engineering leads and MR technologists",
     readingTime: "16 min read",
-    technology: "Magnetic Resonance Imaging (MRI) ��� service and maintenance",
+    technology: "Magnetic Resonance Imaging (MRI) — service and maintenance",
   },
   {
     type: "h2",
