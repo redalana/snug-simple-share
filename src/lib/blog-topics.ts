@@ -282,7 +282,7 @@ export const MEDICAL_TOPICS: Record<string, MedicalTopic> = {
     overview:
       "PET/CT combines positron emission tomography with computed tomography to visualize metabolism and anatomy in a single exam. It is the reference standard for oncology staging, cardiac viability and neurodegenerative disease assessment.",
     medicalBackground:
-      "PET tracers such as FDG accumulate in metabolically active tissues — including many cancers — allowing physicians to detect disease before anatomic changes are visible. CT provides precise anatomical localization and attenuation correction.",
+      "PET tracers such as FDG accumulate in metabolically active tissues �� including many cancers — allowing physicians to detect disease before anatomic changes are visible. CT provides precise anatomical localization and attenuation correction.",
     whyMatters: [
       "PET/CT changes cancer staging in up to 40% of patients compared with conventional imaging.",
       "Enables early detection of metastases and treatment-response assessment.",
