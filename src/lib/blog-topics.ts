@@ -522,7 +522,7 @@ export const MEDICAL_TOPICS: Record<string, MedicalTopic> = {
       },
       {
         q: "What warranty is typical?",
-        a: "12 months standard, extendable to 24–36 months with a full service contract including helium.",
+        a: "12 months standard, extendable to 24���36 months with a full service contract including helium.",
       },
       {
         q: "Are coils included?",
