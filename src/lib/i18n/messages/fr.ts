@@ -325,7 +325,7 @@ export const fr: Messages = {
           title: "Systèmes TEP/TDM",
           desc: "Imagerie moléculaire et fonctionnelle associant l'information métabolique à la précision anatomique, pour l'oncologie et au-delà.",
           capabilities: ["Imagerie moléculaire et anatomique combinée", "Détecteurs à haute sensibilité", "Évaluation oncologique quantitative"],
-          meta: ["Oncologie �� Cardiologie • Neurologie", "Centres de cancérologie • CHU", "Implantation • Mise en service • Support"],
+          meta: ["Oncologie • Cardiologie • Neurologie", "Centres de cancérologie • CHU", "Implantation • Mise en service • Support"],
         },
         mammography: {
           nav: "Mammographie",
