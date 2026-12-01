@@ -317,7 +317,7 @@ function CompareToggle({ slug, productName }: { slug: string; productName: strin
 /** Builds a compact page list with ellipses: 1 … 4 5 6 … 10 */
 function buildPageList(current: number, total: number): (number | "…")[] {
   if (total <= 7) return Array.from({ length: total }, (_, i) => i + 1);
-  const pages: (number | "��")[] = [1];
+  const pages: (number | "…")[] = [1];
   const start = Math.max(2, current - 1);
   const end = Math.min(total - 1, current + 1);
   if (start > 2) pages.push("…");
