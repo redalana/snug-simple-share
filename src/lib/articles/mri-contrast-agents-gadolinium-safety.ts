@@ -663,7 +663,7 @@ export const MRI_CONTRAST_AGENTS_GADOLINIUM_SAFETY_CONTENT: ContentBlock[] = [
           },
           {
             label:
-              "EU Medical Device Regulation (EU) 2017/745 ��� requirements applicable to MR-conditional power injector systems placed on the EU market.",
+              "EU Medical Device Regulation (EU) 2017/745 — requirements applicable to MR-conditional power injector systems placed on the EU market.",
           },
         ],
       },

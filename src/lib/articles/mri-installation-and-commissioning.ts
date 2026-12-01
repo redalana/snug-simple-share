@@ -53,7 +53,7 @@ export const MRI_INSTALLATION_AND_COMMISSIONING_CONTENT: ContentBlock[] = [
     items: [
       "The critical path usually runs through civil works and shielding, not through the scanner itself — magnets ship on a known schedule, but room construction, structural reinforcement and power upgrades are frequently the true bottleneck and are the items least visible to a hospital board.",
       "Ramping and shimming are largely fixed-duration physics, not schedule-compressible tasks; pushing to shorten them risks a poorly shimmed field that shows up months later as inconsistent image quality across protocols.",
-      "The single most underestimated task on the entire project is applications training and protocol build — a scanner can be clinically and electromagnetically perfect and still deliver poor diagnostic yield for months if technologists are only given generic factory protocols.",
+      "The single most underestimated task on the entire project is applications training and protocol build ��� a scanner can be clinically and electromagnetically perfect and still deliver poor diagnostic yield for months if technologists are only given generic factory protocols.",
     ],
   },
   {
