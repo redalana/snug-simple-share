@@ -84,7 +84,7 @@ export const afterSalesFr: typeof afterSalesEn = {
     eyebrow: "Excellence en ingénierie",
     title1: "Nos ingénieurs.",
     title2: "Votre fiabilité.",
-    lead: "Une équipe interne d'ingénieurs biomédicaux dédiés — form��s sur les plateformes qu'ils prennent en charge, appuyés par un centre d'opérations régional et au service des hôpitaux depuis 1999.",
+    lead: "Une équipe interne d'ingénieurs biomédicaux dédiés — formés sur les plateformes qu'ils prennent en charge, appuyés par un centre d'opérations régional et au service des hôpitaux depuis 1999.",
     features: [
       { t: "Équipe formée aux plateformes fabricants", d: "Formée sur les plateformes Siemens, Philips, GE et Canon." },
       { t: "Procédures d'usine", d: "Chaque intervention suit les spécifications d'origine du fabricant." },
