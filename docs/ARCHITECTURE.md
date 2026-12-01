@@ -35,7 +35,7 @@ src/
 ## Quality gates
 
 - `npx tsgo --noEmit` — TypeScript clean (0 errors).
-- `npx eslint .` ��� 0 errors (7 shadcn `react-refresh` warnings are expected).
+- `npx eslint .` — 0 errors (7 shadcn `react-refresh` warnings are expected).
 - Playwright screenshot diff against `/tmp/browser/audit/before` for visual parity.
 
 ## Accessibility baseline
