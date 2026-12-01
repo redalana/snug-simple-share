@@ -888,7 +888,7 @@ export const MRI_SCANNER_CONTENT: ContentBlock[] = [
       "3T offers roughly double the signal-to-noise ratio of 1.5T",
       "Typical MRI service life is 10–15 years with disciplined maintenance",
       "A busy 1.5T scanner handles 12–20 patients per single shift",
-      "Deep-learning reconstruction commonly cuts scan time by 30–50%",
+      "Deep-learning reconstruction commonly cuts scan time by 30��50%",
     ],
   },
   {
