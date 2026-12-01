@@ -1,5 +1,5 @@
 /**
- * Lithotripsy clinical article ��� ESWL indications and case selection.
+ * Lithotripsy clinical article — ESWL indications and case selection.
  */
 
 import type { ContentBlock, TocItem } from "../blog";
