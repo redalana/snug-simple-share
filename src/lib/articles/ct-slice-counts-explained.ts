@@ -59,7 +59,7 @@ export const CT_SLICE_COUNTS_EXPLAINED_CONTENT: ContentBlock[] = [
   {
     type: "takeaways",
     items: [
-      "Slice count and detector row count are related but not identical — always ask a vendor for true detector row count, not just marketed slice number.",
+      "Slice count and detector row count are related but not identical �� always ask a vendor for true detector row count, not just marketed slice number.",
       "16-slice systems remain viable for low-volume, non-cardiac general diagnostic work in district and community hospitals.",
       "64-slice is the practical general-hospital standard today, covering trauma, stroke, oncology and routine CT angiography.",
       "128-slice and above (including dual-source configurations) are justified primarily by cardiac imaging, high trauma throughput or paediatric sedation-avoidance goals.",
