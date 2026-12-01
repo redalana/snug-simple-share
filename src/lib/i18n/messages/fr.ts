@@ -697,7 +697,7 @@ export const fr: Messages = {
     h1a: "Construisons",
     h1b: "une meilleure santé",
     h1c: "ensemble",
-    intro: "Du conseil au service après-vente, notre équipe est prête à proposer les solutions médicales adaptées à votre établissement de santé.",
+    intro: "Du conseil au service après-vente, notre équipe est prête �� proposer les solutions médicales adaptées à votre établissement de santé.",
     getInTouch: "Nous contacter",
     whatsappUs: "Écrivez-nous sur WhatsApp",
     goToSlide: "Aller à la diapositive {n}",
