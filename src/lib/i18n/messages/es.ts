@@ -350,7 +350,7 @@ export const es: Messages = {
         },
         dexa: {
           nav: "DEXA",
-          title: "Densitometría ��sea (DEXA)",
+          title: "Densitometría ósea (DEXA)",
           desc: "Absorciometría de doble energía precisa para evaluar con exactitud la salud ósea y realizar el seguimiento a largo plazo del paciente.",
           capabilities: ["Medición precisa de la densidad ósea", "Análisis de la composición corporal", "Seguimiento longitudinal con baja dosis"],
           meta: ["Osteoporosis • Composición corporal", "Clínicas • Centros de endocrinología", "Instalación • Formación • Soporte"],

@@ -504,7 +504,7 @@ export const MUSCULOSKELETAL_MRI_CLINICAL_GUIDE_CONTENT: ContentBlock[] = [
   },
   {
     type: "p",
-    text: "Structured reporting templates for the knee, shoulder and hip — covering meniscal/labral status, ligament integrity, cartilage grading and marrow findings in a consistent order — improve completeness and make reports easier for orthopaedic surgeons to scan quickly before a clinic visit. Free-text narrative reporting, while valid, is more prone to omission of a routinely expected data point such as cartilage grade or effusion size.",
+    text: "Structured reporting templates for the knee, shoulder and hip �� covering meniscal/labral status, ligament integrity, cartilage grading and marrow findings in a consistent order — improve completeness and make reports easier for orthopaedic surgeons to scan quickly before a clinic visit. Free-text narrative reporting, while valid, is more prone to omission of a routinely expected data point such as cartilage grade or effusion size.",
   },
   {
     type: "p",
