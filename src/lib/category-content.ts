@@ -24,7 +24,7 @@ export type CategoryContent = {
   buyerConsiderations: string[];
   /** AbuFarha support services relevant to this modality (label + service page hash/anchor). */
   supportServices: { label: string; href: string; anchor?: string }[];
-  /** 4��8 FAQPage-schema questions. */
+  /** 4–8 FAQPage-schema questions. */
   faqs: CategoryFAQ[];
   /** Related category slugs for cross-linking. */
   related: string[];
