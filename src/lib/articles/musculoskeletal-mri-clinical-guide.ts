@@ -47,7 +47,7 @@ export const MUSCULOSKELETAL_MRI_CLINICAL_GUIDE_CONTENT: ContentBlock[] = [
     id: "overview",
     number: 1,
     text: "MSK MRI Defined",
-    body: "Musculoskeletal MRI uses high-resolution, small field-of-view sequences tailored to joints, tendons, ligaments, cartilage and marrow ��� a distinct discipline from routine body MRI because the structures of interest are millimetres thick and highly orientation-dependent.",
+    body: "Musculoskeletal MRI uses high-resolution, small field-of-view sequences tailored to joints, tendons, ligaments, cartilage and marrow — a distinct discipline from routine body MRI because the structures of interest are millimetres thick and highly orientation-dependent.",
   },
   {
     type: "ul",

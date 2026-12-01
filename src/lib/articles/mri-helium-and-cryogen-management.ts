@@ -608,7 +608,7 @@ export const MRI_HELIUM_AND_CRYOGEN_MANAGEMENT_CONTENT: ContentBlock[] = [
       },
       {
         q: "What is the single most preventable cause of an unplanned quench?",
-        a: "Loss of cooling from an undetected chiller fault, cold head nearing end of service life, or an unmitigated power outage ��� all of which are visible in advance through helium level trending, boil-off rate monitoring and disciplined preventive maintenance.",
+        a: "Loss of cooling from an undetected chiller fault, cold head nearing end of service life, or an unmitigated power outage — all of which are visible in advance through helium level trending, boil-off rate monitoring and disciplined preventive maintenance.",
       },
     ],
   },
