@@ -296,7 +296,7 @@ export const WHAT_IS_DIGITAL_XRAY_CONTENT: ContentBlock[] = [
       {
         title: "Installation and facilities",
         items: [
-          { label: "IEC 60364-7-710 — electrical installations in medical locations" },
+          { label: "IEC 60364-7-710 ��� electrical installations in medical locations" },
           { label: "Manufacturer pre-installation, structural and shielding documentation" },
         ],
       },
