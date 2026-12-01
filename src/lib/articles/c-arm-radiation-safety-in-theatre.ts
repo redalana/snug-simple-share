@@ -70,7 +70,7 @@ export const C_ARM_RADIATION_SAFETY_CONTENT: ContentBlock[] = [
   {
     type: "ul",
     items: [
-      "Scatter intensity is highest close to the beam entrance surface of the patient — that is, on the tube side.",
+      "Scatter intensity is highest close to the beam entrance surface of the patient ��� that is, on the tube side.",
       "Scatter falls approximately with the square of distance, so a single step back produces a disproportionate reduction.",
       "An over-couch tube places the highest-intensity scatter at the level of the operator's head, neck and eyes; an under-couch tube directs it towards the floor and the operator's legs, which are more easily shielded.",
       "Steep oblique projections increase both patient entrance dose and the scatter reaching staff.",

@@ -60,7 +60,7 @@ export const afterSalesFr: typeof afterSalesEn = {
     title2: "en sept étapes précises.",
     steps: [
       { t: "Problème signalé", d: "Appel, e-mail ou portail — un dossier est ouvert en quelques minutes.", detail: "Réception multicanale avec tri et routage automatiques des tickets." },
-      { t: "Diagnostic à distance", d: "Nos ingénieurs analysent journaux et télémétrie pour isoler la cause.", detail: "Connexions sécurisées approuvées par les fabricants ; la plupart des probl��mes sont résolus sans déplacement." },
+      { t: "Diagnostic à distance", d: "Nos ingénieurs analysent journaux et télémétrie pour isoler la cause.", detail: "Connexions sécurisées approuvées par les fabricants ; la plupart des problèmes sont résolus sans déplacement." },
       { t: "Ingénieur affecté", d: "L'ingénieur le plus proche est envoyé avec les bonnes pièces.", detail: "Départ depuis le centre régional le plus proche avec les pièces préparées." },
       { t: "Arrivée sur site", d: "Envoi rapide depuis le centre régional le plus proche.", detail: "Heure d'arrivée prévue communiquée à votre équipe biomédicale." },
       { t: "Réparation de précision", d: "Pièces d'origine fabricant, procédures d'usine, aucun raccourci.", detail: "Chaque intervention est consignée pour une traçabilité complète d'audit et de conformité." },

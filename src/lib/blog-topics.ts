@@ -3285,7 +3285,7 @@ const CATEGORY_DEFAULTS: Record<string, CategoryDefaults> = {
     ],
     references: [
       {
-        label: "ACR–SPR–STR Practice Parameter for CT",
+        label: "ACR–SPR��STR Practice Parameter for CT",
         url: "https://www.acr.org/Clinical-Resources/Practice-Parameters-and-Technical-Standards",
       },
       {

@@ -145,7 +145,7 @@ export const servicesFr: typeof servicesEn = {
     serviceType: "Type de service",
     selectService: "Sélectionnez un service",
     equipmentType: "Type d'équipement",
-    selectEquipment: "Sélectionnez un équipement",
+    selectEquipment: "Sélectionnez un ��quipement",
     serial: "Numéro de série de l'équipement",
     visitDate: "Date de visite souhaitée",
     description: "Description du problème",

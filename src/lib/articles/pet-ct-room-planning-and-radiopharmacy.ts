@@ -327,7 +327,7 @@ export const PET_CT_ROOM_PLANNING_CONTENT: ContentBlock[] = [
       {
         title: "Installation and electrical standards",
         items: [
-          { label: "IEC 60364-7-710 — electrical installations in medical locations" },
+          { label: "IEC 60364-7-710 ��� electrical installations in medical locations" },
           { label: "Manufacturer pre-installation, structural load, cooling and delivery documentation" },
         ],
       },
