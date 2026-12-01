@@ -635,7 +635,7 @@ export const fr: Messages = {
     city: "Ville",
     cityPh: "Ville",
     interested: "Intéressé(e) par *",
-    interestAria: "Catégorie d'int��rêt",
+    interestAria: "Catégorie d'intérêt",
     interestPh: "Sélectionnez une catégorie",
     errInterest: "Veuillez sélectionner un domaine d'intérêt.",
     product: "Nom du produit",
