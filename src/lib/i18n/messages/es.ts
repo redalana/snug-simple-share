@@ -732,7 +732,7 @@ export const es: Messages = {
     eyebrow: "Visite AbuFarha",
     beforeYouInvest: "Antes de invertir.",
     intro: "Invitamos a directivos sanitarios, médicos e ingenieros biomédicos a conocer de primera mano cómo se planifican, diseñan, implementan y respaldan {lead}, antes de realizar una de las inversiones tecnológicas más importantes de su hospital.",
-    region: "��frica y Oriente Medio",
+    region: "África y Oriente Medio",
     since: "desde 1999.",
     schedule: "Programar una visita profesional",
     engineers: ["Conozca a nuestro equipo de ingeniería biomédica", "equipo de ingeniería biomédica"],
