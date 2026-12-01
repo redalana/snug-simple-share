@@ -122,7 +122,7 @@ export const aboutEs: typeof aboutEn = {
     paused: "En pausa",
     auto: "Auto",
     years: "Años",
-    countries: "Países",
+    countries: "Pa��ses",
     projects: "Proyectos",
     expertise: "Áreas de especialización",
     portraitPending: (name: string) => `${name} — retrato pendiente`,
