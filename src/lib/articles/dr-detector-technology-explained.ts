@@ -1,5 +1,5 @@
 /**
- * DR detector technology explained ��� X-Ray cluster (supporting).
+ * DR detector technology explained — X-Ray cluster (supporting).
  */
 
 import type { ContentBlock, TocItem } from "../blog";

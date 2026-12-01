@@ -97,7 +97,7 @@ export function buildSearchIndex(): SearchItem[] {
     items.push({
       kind: "Catalog",
       title: e.title,
-      subtitle: [e.manufacturer, e.equipmentType].filter(Boolean).join(" · "),
+      subtitle: [e.manufacturer, e.equipmentType].filter(Boolean).join(" �� "),
       href: `/catalog-library/${e.slug}`,
       primary: `${e.title} ${e.model ?? ""}`,
       secondary: e.manufacturer,
