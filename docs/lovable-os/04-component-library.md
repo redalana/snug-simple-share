@@ -103,7 +103,7 @@ Every form must implement:
 Primary (filled red) / Secondary (outline) / Ghost (text only) / Danger (red) / Disabled (visible difference) / Loading (spinner).
 
 - Never more than **one Primary CTA per visual group**.
-- Tap targets �� 48×48 on mobile.
+- Tap targets ≥ 48×48 on mobile.
 
 ## Modal
 

@@ -1,4 +1,4 @@
-# 10 — Release Manual
+# 10 ��� Release Manual
 
 Never deploy because development finished. Deploy because quality is verified.
 
