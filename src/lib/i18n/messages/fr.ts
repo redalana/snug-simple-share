@@ -243,7 +243,7 @@ export const fr: Messages = {
           title: ["Des suites IRM pensées", "pour des décennies,"],
           accent: "pas pour une livraison.",
           body: "Logistique de l'aimant, blindage RF et magnétique, infrastructure cryogénique, tests de réception et formation aux séquences — toute la chaîne d'ingénierie derrière une suite IRM opérationnelle.",
-          cta: "D��couvrir les systèmes IRM",
+          cta: "Découvrir les systèmes IRM",
           alt: "Ingénieur biomédical à la fenêtre de l'opérateur d'une suite IRM hospitalière pendant les tests de réception",
         },
         {
