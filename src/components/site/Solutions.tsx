@@ -96,7 +96,7 @@ const CATEGORIES: Category[] = [
       "Cardiac & trauma protocols",
     ],
     meta: [
-      { label: "Applications", value: "Trauma �� Cardiac • Oncology" },
+      { label: "Applications", value: "Trauma • Cardiac • Oncology" },
       { label: "Typical Facilities", value: "Hospitals • Emergency Departments" },
       { label: "Service", value: "Installation • Training • Support" },
     ],
