@@ -576,7 +576,7 @@ export const REFURBISHED_MRI_SCANNERS_GUIDE_CONTENT: ContentBlock[] = [
       {
         title: "Scientific publications",
         items: [
-          { label: "International Society for Magnetic Resonance in Medicine (ISMRM) �� technical standards and quality assurance literature" },
+          { label: "International Society for Magnetic Resonance in Medicine (ISMRM) — technical standards and quality assurance literature" },
         ],
       },
       {
