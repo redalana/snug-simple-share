@@ -56,7 +56,7 @@ const BRANDS: Brand[] = [
 
 function LogoItem({ brand }: { brand: Brand }) {
   // Container is a fixed 56px slot; logo renders at its calibrated optical
-  // height and is vertically centered. Width auto �� native aspect ratio,
+  // height and is vertically centered. Width auto → native aspect ratio,
   // no clipping, no distortion.
   return (
     <div className="flex h-14 shrink-0 items-center justify-center">
