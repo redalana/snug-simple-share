@@ -487,7 +487,7 @@ export const fr: Messages = {
     people: {
       eyebrow: "Nos équipes",
       title: "L'équipe derrière chaque projet de santé réussi",
-      body: "Nos ingénieurs biomédicaux, chefs de projet et spécialistes de la santé travaillent ensemble pour réaliser des projets de technologies médicales avancées en Afrique et au Moyen-Orient.",
+      body: "Nos ingénieurs biomédicaux, chefs de projet et sp��cialistes de la santé travaillent ensemble pour réaliser des projets de technologies médicales avancées en Afrique et au Moyen-Orient.",
       meet: "Rencontrer notre équipe",
       viewProfile: "Voir le profil",
       cardAria: (name: string, position: string) => `${name} — ${position}. Rencontrer notre équipe`,

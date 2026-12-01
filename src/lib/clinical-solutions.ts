@@ -4,7 +4,7 @@
  *
  * Content follows established stroke-care terminology (WHO, American Stroke
  * Association, European Stroke Organisation) and describes clinical workflows
- * only — no performance claims, no statistics.
+ * only ��� no performance claims, no statistics.
  */
 
 import strokeWorkflow from "@/assets/stroke-brain-hero.jpg";

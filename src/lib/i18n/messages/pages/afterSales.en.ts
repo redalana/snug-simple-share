@@ -197,7 +197,7 @@ export const afterSalesEn = {
     helpTitle: "Talk to an engineer directly.",
     helpBody: "Our support engineers are on call around the clock for any technical or clinical question.",
     helpCta: "Talk to an Engineer",
-    searchPh: "Search questions ��� e.g. warranty, parts, training",
+    searchPh: "Search questions — e.g. warranty, parts, training",
     searchAria: "Search questions",
     empty: "No questions match your search. Try a different keyword.",
     /** Labels for FAQ_CATS, same order. */

@@ -2359,7 +2359,7 @@ const RAW: Array<
     category: "Imaging Solutions",
     coverImage: solUltrasound,
     excerpt:
-      "From obstetrics to point-of-care and handheld devices ��� how ultrasound has become the most versatile imaging tool in medicine.",
+      "From obstetrics to point-of-care and handheld devices — how ultrasound has become the most versatile imaging tool in medicine.",
     author: { name: "Sara Al-Mansouri", role: "Imaging Applications Lead" },
     publishedDate: "Jul 3, 2026",
     readingTime: "9 min read",
