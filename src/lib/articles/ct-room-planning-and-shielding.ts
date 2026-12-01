@@ -378,7 +378,7 @@ export const CT_ROOM_PLANNING_AND_SHIELDING_CONTENT: ContentBlock[] = [
   },
   {
     type: "p",
-    text: "None of the individual requirements covered in this guide �� room dimensions, structural loading, radiation shielding, control room layout, HVAC, power quality, cable routing, delivery logistics or commissioning testing — is unusually difficult in isolation. What consistently makes CT installation projects run late or over budget is treating them as sequential, siloed tasks rather than a coordinated design process anchored to the specific scanner model's actual technical documentation from the earliest possible stage. Hospitals that engage medical physics, structural engineering and the equipment vendor's site planning team in parallel, well before construction begins, are the ones that reach a smooth, on-schedule commissioning and clinical go-live.",
+    text: "None of the individual requirements covered in this guide — room dimensions, structural loading, radiation shielding, control room layout, HVAC, power quality, cable routing, delivery logistics or commissioning testing — is unusually difficult in isolation. What consistently makes CT installation projects run late or over budget is treating them as sequential, siloed tasks rather than a coordinated design process anchored to the specific scanner model's actual technical documentation from the earliest possible stage. Hospitals that engage medical physics, structural engineering and the equipment vendor's site planning team in parallel, well before construction begins, are the ones that reach a smooth, on-schedule commissioning and clinical go-live.",
   },
   {
     type: "referenceGroups",
