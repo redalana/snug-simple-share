@@ -378,7 +378,7 @@ export const fr: Messages = {
       processA: "Comment chaque projet est ",
       processB: "réalisé",
       process: ["Planification", "Fourniture", "Installation", "Mise en service", "Formation clinique", "Maintenance", "Support 24h/24, 7j/7"],
-      capEyebrow: "Comp��tences clés",
+      capEyebrow: "Compétences clés",
       capA: "Un seul partenaire pour tout le ",
       capB: "cycle de vie des équipements",
       pillars: [

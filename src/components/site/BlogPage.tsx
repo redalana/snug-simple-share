@@ -93,7 +93,7 @@ function KnowledgeLibrary() {
     [navigate, search],
   );
 
-  /* Every list below comes from the knowledge graph — nothing is hardcoded. */
+  /* Every list below comes from the knowledge graph �� nothing is hardcoded. */
   const articles = useMemo(() => queryArticles(filters), [filters]);
   const tabs = useMemo(() => getCategoryTabs(filters), [filters]);
   const facets = useMemo(() => getFacetOptions(filters), [filters]);
