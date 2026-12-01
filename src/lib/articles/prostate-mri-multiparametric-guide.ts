@@ -159,7 +159,7 @@ export const PROSTATE_MRI_MULTIPARAMETRIC_GUIDE_CONTENT: ContentBlock[] = [
       ["DWI slice thickness", "≤3-4 mm", "Matches T2 for accurate lesion correlation across sequences"],
       ["High b-value", "≥1400 s/mm² (acquired or calculated)", "Distinguishes restricted diffusion of tumour from benign tissue"],
       ["ADC map", "Calculated from at least two b-values, one being low (0-100 s/mm²)", "Quantifies diffusion restriction independent of T2 shine-through"],
-      ["DCE temporal resolution", "��15 seconds per phase (where DCE performed)", "Captures early enhancement kinetics used for category 3-to-4 upgrade"],
+      ["DCE temporal resolution", "≤15 seconds per phase (where DCE performed)", "Captures early enhancement kinetics used for category 3-to-4 upgrade"],
     ],
   },
   {

@@ -50,7 +50,7 @@ export const IMAGING_DEPARTMENT_PLANNING_CONTENT: ContentBlock[] = [
     type: "knowledgeBox",
     variant: "planning-tip",
     title: "Find the constraint before sizing the equipment",
-    text: "Walk one day of the department's actual workload and record where patients wait and why. In most under-performing departments the dominant delay is not scan time — it is preparation, transfer or reporting. The planning decision that follows from that observation is usually cheaper than the one the department expected to make.",
+    text: "Walk one day of the department's actual workload and record where patients wait and why. In most under-performing departments the dominant delay is not scan time �� it is preparation, transfer or reporting. The planning decision that follows from that observation is usually cheaper than the one the department expected to make.",
   },
   {
     type: "h2",

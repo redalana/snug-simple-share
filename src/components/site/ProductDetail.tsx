@@ -184,7 +184,7 @@ export function ProductDetail({ product, slug }: { product: Product; slug: strin
   const [loadedMap, setLoadedMap] = useState<Record<string, boolean>>({});
   const isLoaded = !!loadedMap[active];
   // The first photo is server-rendered visible so it shows before scripts load
-  // (it sat at opacity 0 until hydration, ~4���5 s). Later photos keep the fade.
+  // (it sat at opacity 0 until hydration, ~4–5 s). Later photos keep the fade.
   const isFirstPhoto = active === gallery[0];
   const markLoaded = (src: string) => setLoadedMap((m) => (m[src] ? m : { ...m, [src]: true }));
 
