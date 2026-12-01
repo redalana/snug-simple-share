@@ -341,7 +341,7 @@ export const en = {
           title: "C-Arm Systems",
           desc: "Mobile surgical fluoroscopy delivering real-time imaging flexibility across operating rooms and interventional suites.",
           capabilities: ["Real-time surgical fluoroscopy", "Mobile, flexible positioning", "High-clarity live imaging"],
-          meta: ["Orthopedics • Vascular • Pain Management", "Operating Rooms • Surgical Centers", "Installation • Training ��� Support"],
+          meta: ["Orthopedics • Vascular • Pain Management", "Operating Rooms • Surgical Centers", "Installation • Training • Support"],
         },
         "x-ray": {
           nav: "X-Ray",
