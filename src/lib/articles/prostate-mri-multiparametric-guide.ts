@@ -449,7 +449,7 @@ export const PROSTATE_MRI_MULTIPARAMETRIC_GUIDE_CONTENT: ContentBlock[] = [
   },
   {
     type: "tableInsight",
-    expertCommentary: "The evidence base does not show a categorical diagnostic accuracy advantage for 3T once a 1.5T system has adequate gradients and a modern receive coil — the difference shows up more in acquisition time and edge-case resolution than in overall PI-RADS accuracy.",
+    expertCommentary: "The evidence base does not show a categorical diagnostic accuracy advantage for 3T once a 1.5T system has adequate gradients and a modern receive coil �� the difference shows up more in acquisition time and edge-case resolution than in overall PI-RADS accuracy.",
     clinicalInterpretation: "For a general hospital running a mixed pelvic MRI caseload including patients with hip prostheses, 1.5T often provides more consistent image quality across the whole patient population than 3T.",
     hospitalRecommendation: "Choose field strength based on the overall case mix and existing fleet, not on prostate imaging in isolation, then validate the specific gradient and coil combination against PI-RADS v2.1 technical parameters before go-live.",
   },
@@ -660,7 +660,7 @@ export const PROSTATE_MRI_MULTIPARAMETRIC_GUIDE_CONTENT: ContentBlock[] = [
       {
         title: "Manufacturer documentation",
         items: [
-          { label: "Siemens Healthineers, GE HealthCare, Philips and Canon Medical Systems — prostate mpMRI protocol cards, pelvic coil specifications and instructions for use for the installed platform." },
+          { label: "Siemens Healthineers, GE HealthCare, Philips and Canon Medical Systems �� prostate mpMRI protocol cards, pelvic coil specifications and instructions for use for the installed platform." },
           { label: "Fusion biopsy platform vendors — DICOM interoperability and lesion-marking documentation." },
         ],
       },
