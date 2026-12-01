@@ -20,7 +20,7 @@ export const C_ARM_IMAGE_QUALITY_CONTENT: ContentBlock[] = [
   {
     type: "intro",
     paragraphs: [
-      "Image quality complaints about C-arms are unusually difficult to resolve because the reported symptom is almost always the same — \"the picture is poor\" — while the cause may be positioning, technique, patient size, receptor degradation, monitor set-up or theatre lighting.",
+      "Image quality complaints about C-arms are unusually difficult to resolve because the reported symptom is almost always the same ��� \"the picture is poor\" — while the cause may be positioning, technique, patient size, receptor degradation, monitor set-up or theatre lighting.",
       "The diagnostic advantage is that most causes are separable with two simple tests: image the same phantom that was imaged when the system was accepted, and view the resulting image on a known-good display. If the phantom image is good, the equipment is largely exonerated and the investigation moves to practice and environment.",
       "This guide gives a structured sequence for each symptom family, with the practical checks that resolve the majority of complaints before an engineer is required.",
     ],
