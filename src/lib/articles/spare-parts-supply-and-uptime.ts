@@ -19,7 +19,7 @@ export const SPARE_PARTS_CONTENT: ContentBlock[] = [
   {
     type: "intro",
     paragraphs: [
-      "Availability of medical imaging equipment is decided less by how often it fails than by how quickly it is restored ��� and restoration time is dominated by parts. AbuFarha Medical supplies spare parts alongside preventive maintenance and technical support for the systems it installs.",
+      "Availability of medical imaging equipment is decided less by how often it fails than by how quickly it is restored — and restoration time is dominated by parts. AbuFarha Medical supplies spare parts alongside preventive maintenance and technical support for the systems it installs.",
       "A department can hold a comprehensive maintenance contract and still lose weeks of clinical capacity because one component had a long lead time and no local stock. Parts strategy is therefore an uptime decision, not a stores decision.",
       "This guide sets out how to classify parts by clinical consequence, what is worth holding locally, why lead time is the specification that matters, and how to govern provenance and records.",
     ],
