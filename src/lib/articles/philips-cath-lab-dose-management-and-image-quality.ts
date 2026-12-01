@@ -1,5 +1,5 @@
 /**
- * Philips cath lab dose management and image quality ��� Philips cluster (troubleshooting/safety).
+ * Philips cath lab dose management and image quality — Philips cluster (troubleshooting/safety).
  */
 
 import type { ContentBlock, TocItem } from "../blog";

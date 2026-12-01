@@ -86,7 +86,7 @@ export const servicesEs: typeof servicesEn = {
       {
         title: "Formación clínica",
         desc: "Formación presencial y remota para médicos, técnicos e ingenieros biomédicos.",
-        bullets: ["Formación en el uso", "Optimización de protocolos", "Calidad de imagen", "Seguridad y cumplimiento", "Programas de actualización"],
+        bullets: ["Formación en el uso", "Optimizaci��n de protocolos", "Calidad de imagen", "Seguridad y cumplimiento", "Programas de actualización"],
       },
       {
         title: "Suministro de repuestos",
