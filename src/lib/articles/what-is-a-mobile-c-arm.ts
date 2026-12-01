@@ -110,7 +110,7 @@ export const WHAT_IS_A_MOBILE_C_ARM_CONTENT: ContentBlock[] = [
     type: "knowledgeBox",
     variant: "clinical-insight",
     title: "Flat panel is not automatically the right answer",
-    text: "Flat-panel detectors offer distortion-free geometry and better dose efficiency, which matters for vascular work, long spinal cases and quantitative measurement. For routine fracture fixation in a district hospital, a well-specified image-intensifier system with good dose control and reliable service support may deliver more clinical value per unit of capital — and remain serviceable longer.",
+    text: "Flat-panel detectors offer distortion-free geometry and better dose efficiency, which matters for vascular work, long spinal cases and quantitative measurement. For routine fracture fixation in a district hospital, a well-specified image-intensifier system with good dose control and reliable service support may deliver more clinical value per unit of capital �� and remain serviceable longer.",
   },
   {
     type: "h2",
