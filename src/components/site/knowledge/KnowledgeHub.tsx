@@ -120,7 +120,7 @@ export function KnowledgeHub({ categorySlug, productCategories = [], limit = 6 }
           </h2>
           <p className="mt-3 text-sm text-muted-foreground">
             Everything we publish on this modality — guides, comparisons, clinical resources,
-            documentation, services and brands — connected automatically by our knowledge graph.
+            documentation, services and brands ��� connected automatically by our knowledge graph.
           </p>
         </div>
 
