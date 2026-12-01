@@ -215,7 +215,7 @@ export const MRI_TOTAL_COST_OF_OWNERSHIP_CONTENT: ContentBlock[] = [
       "A quench is rare in a well-maintained system but not eliminated by modern zero-boil-off designs — it can still be triggered by cold-head failure or emergency shutdown",
       "Re-ramping a quenched magnet requires a specialist field engineer, a substantial helium fill, and days of downtime before recommissioning and re-shimming",
       "Helium is a finite, price-volatile global commodity; a service contract that fixes cryogen cost removes a meaningful budgeting uncertainty",
-      "Zero-boil-off systems still depend entirely on an uninterrupted cold-head power and cooling supply ��� reduced helium volume does not reduce sensitivity to cooling failure",
+      "Zero-boil-off systems still depend entirely on an uninterrupted cold-head power and cooling supply — reduced helium volume does not reduce sensitivity to cooling failure",
     ],
   },
   {
