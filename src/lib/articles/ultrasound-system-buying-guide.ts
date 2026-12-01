@@ -1,5 +1,5 @@
 /**
- * Ultrasound system buying guide ��� Ultrasound cluster (transactional).
+ * Ultrasound system buying guide — Ultrasound cluster (transactional).
  */
 
 import type { ContentBlock, TocItem } from "../blog";
