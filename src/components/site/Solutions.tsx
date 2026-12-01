@@ -168,7 +168,7 @@ const CATEGORIES: Category[] = [
       "Fixed & mobile configurations",
     ],
     meta: [
-      { label: "Applications", value: "General Radiography • Chest • Skeletal" },
+      { label: "Applications", value: "General Radiography • Chest ��� Skeletal" },
       { label: "Typical Facilities", value: "Hospitals • Clinics • Urgent Care" },
       { label: "Service", value: "Installation • Training • Support" },
     ],
