@@ -43,7 +43,7 @@ Project-specific decisions that shape every future task. Update this file whenev
 
 Each homepage section answers exactly one question. No stat or message duplicated across sections.
 
-- **Hero** ��� What do we do? (3-slide carousel: Medical Equipment / Turnkey Projects / After-Sales)
+- **Hero** — What do we do? (3-slide carousel: Medical Equipment / Turnkey Projects / After-Sales)
 - **Solutions / Products** — What can hospitals buy from us?
 - **Turnkey** — How do we deliver full projects?
 - **After-Sales** — How do we support hospitals long-term?
