@@ -350,7 +350,7 @@ export const es: Messages = {
         },
         dexa: {
           nav: "DEXA",
-          title: "Densitometría ósea (DEXA)",
+          title: "Densitometría ��sea (DEXA)",
           desc: "Absorciometría de doble energía precisa para evaluar con exactitud la salud ósea y realizar el seguimiento a largo plazo del paciente.",
           capabilities: ["Medición precisa de la densidad ósea", "Análisis de la composición corporal", "Seguimiento longitudinal con baja dosis"],
           meta: ["Osteoporosis • Composición corporal", "Clínicas • Centros de endocrinología", "Instalación • Formación • Soporte"],
@@ -435,7 +435,7 @@ export const es: Messages = {
           tab: "UCI neurológica",
           title: "Cuidados neurocríticos",
           description: "Tras el tratamiento, los pacientes se atienden en una unidad de ictus o en cuidados intensivos neurológicos, donde el equipo clínico vigila de forma continua los parámetros hemodinámicos, la ventilación y el estado neurológico. Monitorización, ventilación e integración con la central de monitorización se especifican conjuntamente para que los datos de cada cama lleguen a la misma vista clínica.",
-          highlights: ["Monitorización del paciente", "Soporte hemodinámico", "Integración de la ventilación", "Evaluaci��n neurológica continua", "Red de central de monitorización", "Infusión y equipamiento de cabecera", "Formación del equipo de enfermería"],
+          highlights: ["Monitorización del paciente", "Soporte hemodinámico", "Integración de la ventilación", "Evaluación neurológica continua", "Red de central de monitorización", "Infusión y equipamiento de cabecera", "Formación del equipo de enfermería"],
           note: "Los programas de mantenimiento preventivo y el suministro de repuestos originales mantienen disponibles los equipos de cuidados críticos las 24 horas.",
           cta: "Ver cuidados críticos",
           alt: "Profesional clínico revisando constantes vitales en un monitor junto a un paciente ventilado en una UCI neurológica",
