@@ -71,7 +71,7 @@ export const fr: Messages = {
   },
   footer: {
     tagline:
-      "Technologies médicales de pointe, réalisation de projets clés en main, ingénierie biomédicale et accompagnement durable pour les établissements de santé en Afrique, au Moyen-Orient et sur les marchés de santé émergents.",
+      "Technologies médicales de pointe, réalisation de projets clés en main, ing��nierie biomédicale et accompagnement durable pour les établissements de santé en Afrique, au Moyen-Orient et sur les marchés de santé émergents.",
     cols: {
       products: "Produits",
       services: "Services",
@@ -690,7 +690,7 @@ export const fr: Messages = {
     seoTitle: "Contactez-nous — AbuFarha Medical Supplies",
     seoDescription: "Échangez avec AbuFarha Medical Supplies sur vos équipements médicaux, leur installation, la formation et le service après-vente en Afrique et au Moyen-Orient.",
     ogTitle: "Contacter AbuFarha Medical Supplies",
-    ogDescription: "Joignez nos ��quipes commerciales, support et WhatsApp — réponse habituelle sous un jour ouvré.",
+    ogDescription: "Joignez nos équipes commerciales, support et WhatsApp — réponse habituelle sous un jour ouvré.",
     home: "Accueil",
     breadcrumb: "Contactez-nous",
     eyebrow: "Partenaire de confiance en équipements médicaux",

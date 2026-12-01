@@ -665,7 +665,7 @@ export const MRI_SEQUENCES_EXPLAINED_CONTENT: ContentBlock[] = [
         items: [
           { label: "International Society for Magnetic Resonance in Medicine (ISMRM) — sequence physics and applications resources." },
           { label: "Radiological Society of North America (RSNA) — clinical MRI education material and sequence terminology glossary." },
-          { label: "European Society of Radiology (ESR) ��� imaging referral guidelines and quality standards." },
+          { label: "European Society of Radiology (ESR) — imaging referral guidelines and quality standards." },
         ],
       },
     ],
