@@ -1,4 +1,4 @@
-# 05 ��� Architecture (TanStack Start + React + Vite)
+# 05 — Architecture (TanStack Start + React + Vite)
 
 The only framework-specific section. Everything else in this handbook is framework-agnostic.
 
