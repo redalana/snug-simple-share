@@ -43,7 +43,7 @@ const ADVANTAGES: Advantage[] = [
     id: "biomed",
     label: "Engineering-Led Delivery",
     title: "Biomedical Engineering",
-    desc: "Every successful installation starts with engineering — not equipment delivery.",
+    desc: "Every successful installation starts with engineering �� not equipment delivery.",
     points: [
       "Site readiness assessment",
       "Clinical workflow planning",
