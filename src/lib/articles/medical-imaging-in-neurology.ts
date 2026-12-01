@@ -500,7 +500,7 @@ export const MEDICAL_IMAGING_IN_NEUROLOGY_CONTENT: ContentBlock[] = [
   },
   {
     type: "p",
-    text: "CT remains the fastest way to exclude intracranial haemorrhage and identify a large vessel occlusion, and it is universally available out of hours in a way that a fully staffed 24/7 MRI service often is not, particularly outside major tertiary centres. A well-integrated neurology service uses CT as the first hyperacute triage step and reserves MRI for cases needing greater sensitivity �� mismatch imaging, ambiguous onset time, suspected posterior fossa or brainstem pathology that CT resolves poorly, and virtually all non-emergency neurological work-up.",
+    text: "CT remains the fastest way to exclude intracranial haemorrhage and identify a large vessel occlusion, and it is universally available out of hours in a way that a fully staffed 24/7 MRI service often is not, particularly outside major tertiary centres. A well-integrated neurology service uses CT as the first hyperacute triage step and reserves MRI for cases needing greater sensitivity — mismatch imaging, ambiguous onset time, suspected posterior fossa or brainstem pathology that CT resolves poorly, and virtually all non-emergency neurological work-up.",
   },
   {
     type: "ul",

@@ -140,7 +140,7 @@ export const aboutFr: typeof aboutEn = {
       ibrahim: { role: "Responsable financier", bio: "Dirige la planification financière, la comptabilité de projet et la gouvernance fournisseurs, au service de partenariats durables avec les hôpitaux et les fabricants.", focus: ["Planification financière", "Comptabilité de projet", "Gouvernance"] },
     },
     highlights: {
-      "0": { title: "Une direction expérimentée", desc: "Des décennies d'expérience cumulée en ingénierie de la santé et en technologies médicales." },
+      "0": { title: "Une direction expérimentée", desc: "Des décennies d'exp��rience cumulée en ingénierie de la santé et en technologies médicales." },
       "1": { title: "Excellence en ingénierie", desc: "Des systèmes cliniques avancés installés, mis en service et soutenus selon les normes des fabricants." },
       "2": { title: "Partenariat client", desc: "Des relations durables avec les hôpitaux, fondées sur la confiance, le service et les résultats cliniques." },
       "3": { title: "Un impact mondial en santé", desc: "Au service des hôpitaux en Afrique, au Moyen-Orient et en Asie centrale." },
