@@ -82,7 +82,7 @@ export const OBSTETRIC_ULTRASOUND_CONTENT: ContentBlock[] = [
     items: [
       "A curvilinear abdominal transducer as the primary probe, with frequency range appropriate across body habitus and gestation.",
       "Transvaginal capability where early pregnancy and gynaecological work is performed.",
-      "Doppler capability — colour and spectral ��� where at-risk pregnancy assessment is in scope.",
+      "Doppler capability — colour and spectral — where at-risk pregnancy assessment is in scope.",
       "Measurement and calculation packages appropriate to obstetric practice, with the reference standards the service reports against.",
       "Reporting and archiving workflow that captures images and measurements against the correct patient record.",
       "Ergonomics: obstetric lists are long, and operator musculoskeletal strain is a genuine service risk.",
