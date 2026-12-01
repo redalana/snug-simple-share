@@ -320,7 +320,7 @@ function AssessmentItem({ item }: { item: Item }) {
               <NoteRow icon={AlertCircle} label="Why it matters —" text={item.why} delay={0.05} />
               <NoteRow
                 icon={FileSearch}
-                label="What we evaluate ��"
+                label="What we evaluate —"
                 text={item.evaluates}
                 delay={0.11}
               />
