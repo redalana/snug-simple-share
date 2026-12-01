@@ -175,7 +175,7 @@ export const MRI_INSTALLATION_AND_COMMISSIONING_CONTENT: ContentBlock[] = [
       rows: [
         { label: "Magnet room clear area", value: "~30–35 m²" },
         { label: "Equipment room", value: "~15–20 m²" },
-        { label: "Magnet weight (unshielded)", value: "3.5–5.5 tonnes" },
+        { label: "Magnet weight (unshielded)", value: "3.5��5.5 tonnes" },
         { label: "Minimum ceiling height for rigging", value: "Manufacturer-specific, verify in survey" },
         { label: "Dedicated power supply", value: "Three-phase, manufacturer-specified kVA" },
       ],
