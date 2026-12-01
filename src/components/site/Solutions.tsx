@@ -134,7 +134,7 @@ const CATEGORIES: Category[] = [
     meta: [
       { label: "Applications", value: "Screening • Diagnostic • Biopsy" },
       { label: "Typical Facilities", value: "Women's Health • Screening Clinics" },
-      { label: "Service", value: "Installation • Training �� Support" },
+      { label: "Service", value: "Installation • Training • Support" },
     ],
   },
   {
@@ -170,7 +170,7 @@ const CATEGORIES: Category[] = [
     meta: [
       { label: "Applications", value: "General Radiography • Chest • Skeletal" },
       { label: "Typical Facilities", value: "Hospitals • Clinics • Urgent Care" },
-      { label: "Service", value: "Installation • Training �� Support" },
+      { label: "Service", value: "Installation • Training • Support" },
     ],
   },
   {
