@@ -157,7 +157,7 @@ export const aboutFr: typeof aboutEn = {
       "1": { title: "Expertise en planification hospitalière", desc: "Nous aidons les hôpitaux à définir leurs nouveaux services : plans des salles, listes d'équipements, exigences électriques et CVC et plans de livraison par phases." },
       "2": { title: "Installation et mise en service", desc: "Nos ingénieurs internes installent et mettent en service chaque système selon les normes des fabricants, avec un rapport de réception documenté remis à la mise en service." },
       "3": { title: "Formation clinique", desc: "Nos spécialistes d'application forment manipulateurs, technologues, infirmiers et cliniciens aux protocoles et à une utilisation quotidienne sûre — sur site et après la mise en service." },
-      "4": { title: "Maintenance préventive", desc: "Une maintenance préventive planifiée et conforme aux fabricants maintient les systèmes dans les tolérances du constructeur et prolonge la durée de vie des équipements." },
+      "4": { title: "Maintenance préventive", desc: "Une maintenance préventive planifiée et conforme aux fabricants maintient les systèmes dans les tol��rances du constructeur et prolonge la durée de vie des équipements." },
       "5": { title: "Support technique à long terme", desc: "Diagnostic à distance 24 h/24 et 7 j/7, ingénieurs terrain régionaux et stock de pièces détachées — une intervention rapide, où que se trouve l'hôpital." },
       "6": { title: "Normes des fabricants", desc: "Chaque installation, étalonnage et intervention suit les spécifications du fabricant et est entièrement traçable et documenté." },
     },
