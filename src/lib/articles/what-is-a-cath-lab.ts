@@ -1,5 +1,5 @@
 /**
- * "What Is a Cath Lab?" — Cath Lab cluster pillar article content.
+ * "What Is a Cath Lab?" ��� Cath Lab cluster pillar article content.
  */
 
 import type { ContentBlock, TocItem } from "../blog";

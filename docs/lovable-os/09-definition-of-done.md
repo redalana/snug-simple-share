@@ -77,4 +77,4 @@ Added to the universal gate based on the task's [mode](./01-decision-engine.md#m
 
 ---
 
-**Next:** [10 — Release Manual](./10-release-manual.md)
+**Next:** [10 �� Release Manual](./10-release-manual.md)
