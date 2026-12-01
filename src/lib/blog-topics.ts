@@ -3444,7 +3444,7 @@ const CATEGORY_DEFAULTS: Record<string, CategoryDefaults> = {
         url: "https://www.astro.org/patient-care-and-research/clinical-practice-statements/clinical-practice-guidelines",
       },
       {
-        label: "ESTRO ��� European Society for Radiotherapy and Oncology",
+        label: "ESTRO — European Society for Radiotherapy and Oncology",
         url: "https://www.estro.org/Science/Guidelines",
       },
     ],

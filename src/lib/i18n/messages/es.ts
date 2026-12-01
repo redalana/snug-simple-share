@@ -344,7 +344,7 @@ export const es: Messages = {
         "x-ray": {
           nav: "Rayos X",
           title: "Sistemas de rayos X",
-          desc: "Plataformas de radiograf��a digital que combinan rapidez, calidad de imagen y un rendimiento diagnóstico fiable a diario.",
+          desc: "Plataformas de radiografía digital que combinan rapidez, calidad de imagen y un rendimiento diagnóstico fiable a diario.",
           capabilities: ["Flujo de trabajo de radiografía digital", "Captura y revisión rápidas de imágenes", "Configuraciones fijas y móviles"],
           meta: ["Radiografía general • Tórax • Esqueleto", "Hospitales • Clínicas • Atención urgente", "Instalación • Formación • Soporte"],
         },
