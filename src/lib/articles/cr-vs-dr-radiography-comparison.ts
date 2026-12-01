@@ -139,7 +139,7 @@ export const CR_VS_DR_CONTENT: ContentBlock[] = [
     type: "table",
     headers: ["Cost element", "Computed radiography", "Digital radiography"],
     rows: [
-      ["Initial capital", "Lower — reader plus cassettes, often reusing the existing room", "Higher ��� detector, workstation and integration"],
+      ["Initial capital", "Lower — reader plus cassettes, often reusing the existing room", "Higher — detector, workstation and integration"],
       ["Recurring consumables", "Plate and cassette replacement on a rolling basis", "None in normal operation"],
       ["Detector or plate replacement", "Frequent, low unit cost", "Infrequent, high unit cost"],
       ["Reader service", "Mechanical and laser subsystem requires regular service", "Not applicable"],
