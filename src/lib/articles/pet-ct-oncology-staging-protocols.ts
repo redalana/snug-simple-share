@@ -1,5 +1,5 @@
 /**
- * PET/CT oncology staging protocols — PET/CT cluster (supporting, clinical).
+ * PET/CT oncology staging protocols ��� PET/CT cluster (supporting, clinical).
  */
 
 import type { ContentBlock, TocItem } from "../blog";
