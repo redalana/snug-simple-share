@@ -132,7 +132,7 @@ const CATEGORIES: Category[] = [
       "Patient-comfort positioning",
     ],
     meta: [
-      { label: "Applications", value: "Screening • Diagnostic ��� Biopsy" },
+      { label: "Applications", value: "Screening • Diagnostic • Biopsy" },
       { label: "Typical Facilities", value: "Women's Health • Screening Clinics" },
       { label: "Service", value: "Installation • Training • Support" },
     ],

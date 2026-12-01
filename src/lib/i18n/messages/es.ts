@@ -392,7 +392,7 @@ export const es: Messages = {
         ["Soporte técnico 24/7", "Diagnóstico remoto e ingenieros in situ durante todo el ciclo de vida de cada sistema instalado."],
       ],
       helpAlt: "Ingeniero de campo de AbuFarha disponible para asesorar en la elección del sistema",
-      helpTitle: "��Necesita ayuda para elegir el sistema médico adecuado?",
+      helpTitle: "¿Necesita ayuda para elegir el sistema médico adecuado?",
       helpBody: "Nuestros ingenieros biomédicos y de aplicaciones le ayudan a identificar la tecnología más adecuada para su hospital o centro de diagnóstico — según la carga clínica, las condiciones del sitio, los requisitos de instalación y el presupuesto.",
       consult: "Solicitar consulta",
       team: "Contactar con nuestro equipo",

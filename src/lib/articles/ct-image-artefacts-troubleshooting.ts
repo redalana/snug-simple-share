@@ -426,7 +426,7 @@ export const CT_IMAGE_ARTEFACTS_TROUBLESHOOTING_CONTENT: ContentBlock[] = [
     items: [
       "Step 1 — Reproduce and document: capture the artefact, note the protocol, patient size, kVp/mA, pitch and reconstruction kernel used.",
       "Step 2 — Scan a uniform phantom with identical acquisition parameters: if the artefact disappears, the cause is patient- or protocol-related; if it persists identically, suspect hardware.",
-      "Step 3 — Vary one parameter at a time on the phantom (kVp, mA, pitch, kernel) to see whether the artefact's severity changes, which narrows the physics category.",
+      "Step 3 �� Vary one parameter at a time on the phantom (kVp, mA, pitch, kernel) to see whether the artefact's severity changes, which narrows the physics category.",
       "Step 4 — Check the scanner's own QA and calibration logs for the relevant time period before assuming a new fault; many artefacts correlate with a recent calibration event or software update.",
       "Step 5 — If hardware is suspected, note whether the artefact is a full ring, a partial arc, a fixed-position streak, or randomly positioned — this single observation dramatically narrows the likely failing component for the service engineer.",
       "Step 6 — Escalate to the service engineer with the phantom images, parameter log and QA trend attached, rather than a verbal description alone, to reduce diagnostic time on site.",
