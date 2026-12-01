@@ -728,7 +728,7 @@ export function ProductDetail({ product, slug }: { product: Product; slug: strin
                 Included with every purchase
               </h3>
               <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                Every system ships with full lifecycle support — from installation to long-term
+                Every system ships with full lifecycle support �� from installation to long-term
                 after-sales service.
               </p>
             </div>

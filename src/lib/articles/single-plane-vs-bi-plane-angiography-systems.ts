@@ -155,7 +155,7 @@ export const SINGLE_VS_BIPLANE_CONTENT: ContentBlock[] = [
     specs: {
       title: "Planning deltas versus a single-plane room",
       rows: [
-        { label: "Procedure room area", value: "Larger ��� allow for lateral plane park space" },
+        { label: "Procedure room area", value: "Larger — allow for lateral plane park space" },
         { label: "Ceiling structure", value: "Second suspension rail with dynamic loading" },
         { label: "Electrical supply", value: "Sized for dual-plane simultaneous acquisition" },
         { label: "Shielding calculation", value: "Two primary beam directions modelled" },
