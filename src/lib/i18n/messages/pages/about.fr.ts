@@ -50,7 +50,7 @@ export const aboutFr: typeof aboutEn = {
     items: {
       "01": { title: "Consultation", desc: "Nous rencontrons les équipes cliniques et biomédicales pour comprendre le service, la charge de patients, les flux de travail et les objectifs cliniques à long terme." },
       "02": { title: "Planification et conception", desc: "Nos ingénieurs établissent les plans des salles, les spécifications techniques, les exigences électriques et CVC ainsi que les listes complètes d'équipements adaptées à l'établissement." },
-      "03": { title: "Achat des équipements", desc: "Les systèmes sont achetés directement auprès des fabricants partenaires, avec garantie complète et tra��abilité, conformément à la spécification technique approuvée." },
+      "03": { title: "Achat des équipements", desc: "Les systèmes sont achetés directement auprès des fabricants partenaires, avec garantie complète et traçabilité, conformément à la spécification technique approuvée." },
       "04": { title: "Installation", desc: "Des ingénieurs certifiés gèrent la manutention, l'installation mécanique et électrique et la coordination du chantier selon les normes du fabricant." },
       "05": { title: "Mise en service", desc: "Chaque système est étalonné, testé et réceptionné cliniquement, avec un rapport de mise en service documenté remis au service biomédical." },
       "06": { title: "Formation clinique", desc: "Nos spécialistes d'application forment manipulateurs, technologues, infirmiers et personnel biomédical aux protocoles, aux flux de travail et à une utilisation quotidienne sûre." },

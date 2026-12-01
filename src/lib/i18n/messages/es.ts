@@ -646,7 +646,7 @@ export const es: Messages = {
     phone: "Teléfono / WhatsApp *",
     errPhone: "Introduzca un número de teléfono válido.",
     message: "Mensaje",
-    messagePh: "Cuéntenos su proyecto, el equipo que prefiere, los requisitos de instalaci��n, el país de destino y cualquier información adicional.",
+    messagePh: "Cuéntenos su proyecto, el equipo que prefiere, los requisitos de instalación, el país de destino y cualquier información adicional.",
     preferred: "Contacto preferido",
     consentA: "Acepto que AbuFarha Medical guarde mis datos y me contacte sobre esta solicitud, según se describe en la",
     privacy: "Política de privacidad",
