@@ -231,7 +231,7 @@ export const DEXA_QC_CONTENT: ContentBlock[] = [
         title: "Quality assurance guidance",
         items: [
           { label: "International Atomic Energy Agency — bone densitometry quality assurance", url: "https://www.iaea.org/" },
-          { label: "American Association of Physicists in Medicine — densitometry QC and precision reports", url: "https://www.aapm.org/" },
+          { label: "American Association of Physicists in Medicine �� densitometry QC and precision reports", url: "https://www.aapm.org/" },
         ],
       },
       {
