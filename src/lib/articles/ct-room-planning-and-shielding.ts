@@ -56,7 +56,7 @@ export const CT_ROOM_PLANNING_AND_SHIELDING_CONTENT: ContentBlock[] = [
     type: "takeaways",
     items: [
       "Room dimensions should be set from the specific scanner's footprint plus workflow clearances, not from a generic 'CT room' template applied without checking the chosen model's actual service and access envelopes.",
-      "A qualified medical physicist or radiation protection adviser must calculate shielding thickness from actual workload, use factors and occupancy �� generic thickness tables are a starting estimate only, not a substitute for the formal calculation.",
+      "A qualified medical physicist or radiation protection adviser must calculate shielding thickness from actual workload, use factors and occupancy — generic thickness tables are a starting estimate only, not a substitute for the formal calculation.",
       "Floor loading for CT is a genuine structural engineering question, particularly on upper floors or over basements, and must be checked against the actual point loads of the gantry and table, not just average floor loading capacity.",
       "The control room window and console layout should give the operator direct, unobstructed sightlines to the patient and access to the room door, which shapes room layout as much as the shielding calculation does.",
       "CT heat rejection and power quality are equipment-specific and load-profile-specific; assuming standard hospital HVAC and power infrastructure will suffice is one of the most common causes of post-installation performance issues.",

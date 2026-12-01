@@ -42,7 +42,7 @@ export const WHAT_ARE_DES_CONTENT: ContentBlock[] = [
   },
   {
     type: "p",
-    text: "A drug-eluting stent is a small expandable mesh tube, usually made from a metallic alloy, delivered on a balloon catheter to the site of a coronary narrowing and expanded to restore vessel diameter. Unlike a bare metal stent, its surface carries a drug reservoir — typically embedded in or bonded to a polymer coating — that releases an anti-proliferative agent into the surrounding tissue over a defined period after implantation.",
+    text: "A drug-eluting stent is a small expandable mesh tube, usually made from a metallic alloy, delivered on a balloon catheter to the site of a coronary narrowing and expanded to restore vessel diameter. Unlike a bare metal stent, its surface carries a drug reservoir — typically embedded in or bonded to a polymer coating ��� that releases an anti-proliferative agent into the surrounding tissue over a defined period after implantation.",
   },
   {
     type: "knowledgeBox",
