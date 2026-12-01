@@ -139,7 +139,7 @@ export const PHILIPS_ALLURA_INSTALL_CONTENT: ContentBlock[] = [
       "Mechanical verification: positioner movements, table travel and load, collision protection and emergency stops.",
       "Generator and tube performance verification against specification.",
       "Dose measurement at defined geometries and documented reference air kerma rates for each acquisition mode.",
-      "Image quality baselines ��� resolution, low contrast detectability and uniformity — recorded per plane.",
+      "Image quality baselines — resolution, low contrast detectability and uniformity — recorded per plane.",
       "Radiation survey of the completed room under representative workload conditions.",
       "Network, archive and reporting integration verified end to end with a real study.",
       "In biplane rooms, all of the above performed independently on each plane and then in combined operation.",
