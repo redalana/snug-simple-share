@@ -423,7 +423,7 @@ export const CATEGORY_CONTENT: Record<string, CategoryContent> = {
 
   "mammography-systems": {
     intro:
-      "Mammography is the front-line modality for breast-cancer screening and diagnostic workup. Modern digital mammography systems combine full-field digital detectors with tomosynthesis (3D) capability for improved lesion conspicuity, and integrate with dedicated review workstations, CAD tools and PACS. AbuFarha supplies mammography and tomosynthesis systems from leading OEMs and delivers the full deployment — room design, shielding, installation, physics acceptance, radiographer training and preventive maintenance — supporting national and hospital-level screening programmes.",
+      "Mammography is the front-line modality for breast-cancer screening and diagnostic workup. Modern digital mammography systems combine full-field digital detectors with tomosynthesis (3D) capability for improved lesion conspicuity, and integrate with dedicated review workstations, CAD tools and PACS. AbuFarha supplies mammography and tomosynthesis systems from leading OEMs and delivers the full deployment — room design, shielding, installation, physics acceptance, radiographer training and preventive maintenance ��� supporting national and hospital-level screening programmes.",
     applications: [
       "Screening mammography programmes",
       "Diagnostic mammography and problem-solving workup",
