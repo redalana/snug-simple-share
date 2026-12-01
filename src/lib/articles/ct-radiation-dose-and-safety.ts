@@ -389,7 +389,7 @@ export const CT_RADIATION_DOSE_AND_SAFETY_CONTENT: ContentBlock[] = [
   },
   {
     type: "p",
-    text: "Unintended or accidental medical exposures — for example, a scan performed on the wrong patient, a protocol error resulting in a substantially higher-than-intended dose, or a repeat acquisition due to preventable technical failure — should be logged in a structured incident register, reviewed by the radiation safety or quality committee, and reported to the relevant regulator where a defined severity or dose threshold is met. Root-cause analysis of these events, rather than individual blame, is what allows recurring system-level failure modes such as a mislabelled paediatric protocol or a miscalibrated modulation setting to be identified and corrected across the whole department rather than only for the single affected patient.",
+    text: "Unintended or accidental medical exposures — for example, a scan performed on the wrong patient, a protocol error resulting in a substantially higher-than-intended dose, or a repeat acquisition due to preventable technical failure ��� should be logged in a structured incident register, reviewed by the radiation safety or quality committee, and reported to the relevant regulator where a defined severity or dose threshold is met. Root-cause analysis of these events, rather than individual blame, is what allows recurring system-level failure modes such as a mislabelled paediatric protocol or a miscalibrated modulation setting to be identified and corrected across the whole department rather than only for the single affected patient.",
   },
   {
     type: "p",
