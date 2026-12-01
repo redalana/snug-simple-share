@@ -86,7 +86,7 @@ When a project decision changes:
 
 1. Update the relevant section here.
 2. If it overrides a handbook rule, add an entry to [11 — Exceptions Register](./11-exceptions-register.md).
-3. If it changes framework or architecture, update [05 ��� Architecture](./05-architecture.md).
+3. If it changes framework or architecture, update [05 — Architecture](./05-architecture.md).
 4. Bump the handbook version in [README](./README.md).
 
 ---

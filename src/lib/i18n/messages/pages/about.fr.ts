@@ -154,7 +154,7 @@ export const aboutFr: typeof aboutEn = {
     proven: "Éprouvé depuis 1999",
     items: {
       "0": { title: "Expérience régionale", desc: "Plus de deux décennies au service des hôpitaux du Moyen-Orient et d'Afrique — nous connaissons les infrastructures, les flux de travail et les réalités cliniques de la région." },
-      "1": { title: "Expertise en planification hospitalière", desc: "Nous aidons les hôpitaux �� définir leurs nouveaux services : plans des salles, listes d'équipements, exigences électriques et CVC et plans de livraison par phases." },
+      "1": { title: "Expertise en planification hospitalière", desc: "Nous aidons les hôpitaux à définir leurs nouveaux services : plans des salles, listes d'équipements, exigences électriques et CVC et plans de livraison par phases." },
       "2": { title: "Installation et mise en service", desc: "Nos ingénieurs internes installent et mettent en service chaque système selon les normes des fabricants, avec un rapport de réception documenté remis à la mise en service." },
       "3": { title: "Formation clinique", desc: "Nos spécialistes d'application forment manipulateurs, technologues, infirmiers et cliniciens aux protocoles et à une utilisation quotidienne sûre — sur site et après la mise en service." },
       "4": { title: "Maintenance préventive", desc: "Une maintenance préventive planifiée et conforme aux fabricants maintient les systèmes dans les tolérances du constructeur et prolonge la durée de vie des équipements." },
