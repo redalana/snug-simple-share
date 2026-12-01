@@ -22,7 +22,7 @@ export const servicesEs: typeof servicesEn = {
         line2: "De la planificación al soporte de por vida.",
         desc: "Una entrega integral para sistemas de imagen, hemodinámica y cuidados críticos — planificación, instalación, calibración y disponibilidad a largo plazo, con un único socio responsable.",
         cta: "Ver todos los servicios",
-        highlights: ["Instalación y puesta en marcha", "Formación clínica", "Mantenimiento preventivo", "Repuestos y soporte"],
+        highlights: ["Instalaci��n y puesta en marcha", "Formación clínica", "Mantenimiento preventivo", "Repuestos y soporte"],
       },
       {
         eyebrow: "Capacitación clínica",
