@@ -561,7 +561,7 @@ export const MRI_SCANNER_CONTENT: ContentBlock[] = [
     title: "MRI scanning process inside the magnet room",
     purpose: "Documents the six operational steps performed by the technologist for every examination.",
     alt: "Six-step chevron process diagram: safety screening, patient positioning, receive-coil selection, localiser acquisition, diagnostic sequence acquisition, and image quality assurance with transfer to PACS.",
-    caption: "Figure 8 �� Scanning process. Steps 3 to 5 carry the largest single influence on both image quality and throughput.",
+    caption: "Figure 8 — Scanning process. Steps 3 to 5 carry the largest single influence on both image quality and throughput.",
   },
   {
     type: "knowledgeBox",

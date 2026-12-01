@@ -50,7 +50,7 @@ export const CT_IMAGE_ARTEFACTS_TROUBLESHOOTING_CONTENT: ContentBlock[] = [
   {
     type: "ul",
     items: [
-      "The single most useful diagnostic habit in CT troubleshooting is asking whether the artefact reproduces on every patient, on a phantom scan, and across every protocol ��� a fault that appears on a uniform water phantom with no patient in the bore is unambiguous hardware; one that only appears with a specific patient body habitus or breath-hold pattern is very rarely a machine fault.",
+      "The single most useful diagnostic habit in CT troubleshooting is asking whether the artefact reproduces on every patient, on a phantom scan, and across every protocol — a fault that appears on a uniform water phantom with no patient in the bore is unambiguous hardware; one that only appears with a specific patient body habitus or breath-hold pattern is very rarely a machine fault.",
       "Several CT artefacts are diagnostically informative rather than purely a nuisance to eliminate — beam hardening cupping is expected and correctable, and a technologist who recognises it does not chase a phantom hardware call.",
       "Detector and tube degradation in CT is almost always gradual, not sudden — a slowly drifting detector channel or a tube with early anode wear produces a subtle ring or streak long before it fails outright, which is why a structured QA programme, not incident reports from radiologists, should be the first line of detection.",
     ],
