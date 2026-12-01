@@ -342,7 +342,7 @@ export const CATH_LAB_ROOM_PLANNING_CONTENT: ContentBlock[] = [
       {
         title: "Shielding and radiation protection",
         items: [
-          { label: "NCRP ��� structural shielding design for medical X-ray imaging facilities", url: "https://ncrponline.org" },
+          { label: "NCRP — structural shielding design for medical X-ray imaging facilities", url: "https://ncrponline.org" },
           { label: "IAEA — Radiation Protection of Patients (RPOP)", url: "https://www.iaea.org" },
           { label: "ICRP — radiological protection in interventional procedures", url: "https://www.icrp.org" },
         ],

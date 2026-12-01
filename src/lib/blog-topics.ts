@@ -2165,7 +2165,7 @@ export const MEDICAL_TOPICS: Record<string, MedicalTopic> = {
       },
       {
         q: "Is DEXA safe?",
-        a: "Yes �� radiation dose is very low (about 0.001–0.01 mSv), lower than a chest X-ray.",
+        a: "Yes — radiation dose is very low (about 0.001–0.01 mSv), lower than a chest X-ray.",
       },
       {
         q: "Who should be screened?",

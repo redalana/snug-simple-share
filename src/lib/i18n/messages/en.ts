@@ -148,7 +148,7 @@ export const en = {
   notFound: {
     title: "Page not found",
     body: "The page you're looking for doesn't exist, has been moved, or is temporarily unavailable. Try searching our catalog or head back home.",
-    placeholder: "Search medical equipment��",
+    placeholder: "Search medical equipment…",
     aria: "Search medical equipment",
     goHome: "Go Home",
     browse: "Browse Products",

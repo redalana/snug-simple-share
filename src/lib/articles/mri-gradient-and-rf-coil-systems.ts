@@ -62,7 +62,7 @@ export const MRI_GRADIENT_AND_RF_COIL_SYSTEMS_CONTENT: ContentBlock[] = [
       "Gradient amplitude, slew rate and duty cycle jointly determine achievable sequence speed — not any single number in isolation.",
       "PNS thresholds, not amplifier hardware limits, are usually the real ceiling on how fast a gradient can be driven in clinical use.",
       "Acoustic noise is a direct mechanical consequence of Lorentz forces on the gradient coil, not a design flaw to be eliminated entirely.",
-      "Gradient amplifiers fail predominantly through thermal stress, capacitor ageing and cooling-loop faults — not sudden electrical failure.",
+      "Gradient amplifiers fail predominantly through thermal stress, capacitor ageing and cooling-loop faults ��� not sudden electrical failure.",
       "Digital receive coils with per-element digitisation near the coil have displaced analogue coils because they preserve SNR and support far higher channel counts.",
       "Coil inventory should be planned around actual clinical case mix and utilisation, not around the vendor's default bundle.",
       "Cable and connector fatigue is the leading cause of coil failure, and it is preventable with disciplined handling and routine electrical testing.",
