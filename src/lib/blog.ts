@@ -2126,7 +2126,7 @@ const RAW: Array<
     category: "PET/CT Scanners",
     coverImage: solPetct,
     excerpt:
-      "From radiopharmacy logistics to shielded rooms and reporting workflows — what it takes to launch PET/CT successfully.",
+      "From radiopharmacy logistics to shielded rooms and reporting workflows ��� what it takes to launch PET/CT successfully.",
     author: { name: "Dr. Amir Khaled", role: "Head of Clinical Solutions" },
     publishedDate: "May 10, 2026",
     readingTime: "9 min read",
