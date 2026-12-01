@@ -35,7 +35,7 @@ The single authoritative gate for pre-release quality. Runs after [Engineering](
 - [ ] Route-level code splitting active
 - [ ] Web fonts loaded via `<link>` in root `head()`
 - [ ] No layout shift on hero (CLS ≈ 0)
-- [ ] Bundle size reviewed — no unexpected heavy deps
+- [ ] Bundle size reviewed ��� no unexpected heavy deps
 - [ ] Animations run at 60fps
 
 ## SEO QA
