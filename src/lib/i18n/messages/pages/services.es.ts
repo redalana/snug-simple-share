@@ -76,7 +76,7 @@ export const servicesEs: typeof servicesEn = {
       {
         title: "Instalación y puesta en marcha",
         desc: "Instalación, configuración, calibración y pruebas profesionales según las normas de los fabricantes.",
-        bullets: ["Revisión de la preparación del sitio", "Instalación del sistema", "Calibración y pruebas", "Pruebas de aceptación", "Entrega clínica"],
+        bullets: ["Revisión de la preparación del sitio", "Instalación del sistema", "Calibraci��n y pruebas", "Pruebas de aceptación", "Entrega clínica"],
       },
       {
         title: "Mantenimiento preventivo",
