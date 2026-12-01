@@ -62,7 +62,7 @@ export const afterSalesEs: typeof afterSalesEn = {
       { t: "Problema notificado", d: "Teléfono, correo o portal — se abre un caso en minutos.", detail: "Recepción multicanal con clasificación y asignación automáticas de tickets." },
       { t: "Diagnóstico remoto", d: "Nuestros ingenieros analizan registros y telemetría para aislar la causa.", detail: "Conexiones seguras aprobadas por los fabricantes; la mayoría de los problemas se resuelven sin visita." },
       { t: "Ingeniero asignado", d: "Se envía al ingeniero más cercano con los repuestos adecuados.", detail: "Salida desde el centro regional más cercano con los repuestos preparados." },
-      { t: "Llegada al sitio", d: "Envío rápido desde el centro regional más cercano.", detail: "Hora de llegada prevista comunicada a su equipo biomédico." },
+      { t: "Llegada al sitio", d: "Envío rápido desde el centro regional más cercano.", detail: "Hora de llegada prevista comunicada a su equipo biom��dico." },
       { t: "Reparación de precisión", d: "Repuestos originales del fabricante, procedimientos de fábrica, sin atajos.", detail: "Cada intervención queda registrada para una trazabilidad completa de auditoría y cumplimiento." },
       { t: "Calibración y control de calidad", d: "Control de calidad completo según las especificaciones del fabricante.", detail: "Calidad de imagen, dosis y comprobaciones mecánicas restablecidas a especificación." },
       { t: "Sistema de nuevo en servicio", d: "Entrega, conformidad y seguimiento.", detail: "Informe de servicio firmado y llamada de seguimiento." },
