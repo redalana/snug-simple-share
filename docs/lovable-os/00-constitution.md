@@ -33,7 +33,7 @@ Every role has equal authority. If one role rejects the implementation, the impl
 - Never modify desktop when fixing mobile.
 - Never modify approved layouts, typography, spacing, content, or images without explicit permission.
 - The single source of truth for data lives in `src/lib/` — never duplicate it.
-- The single source of truth for design tokens lives in `src/styles.css` — never hardcode values.
+- The single source of truth for design tokens lives in `src/styles.css` ��� never hardcode values.
 
 ## Design Philosophy
 

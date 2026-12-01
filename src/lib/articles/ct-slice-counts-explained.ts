@@ -355,7 +355,7 @@ export const CT_SLICE_COUNTS_EXPLAINED_CONTENT: ContentBlock[] = [
     id: "conclusion",
     number: 13,
     text: "Conclusion",
-    body: "Slice count is a genuine and useful specification, but it should be selected from documented clinical case mix and volume — not from a competitor's brochure — and always evaluated alongside rotation speed, generator power, detector width and reconstruction software rather than in isolation.",
+    body: "Slice count is a genuine and useful specification, but it should be selected from documented clinical case mix and volume — not from a competitor's brochure ��� and always evaluated alongside rotation speed, generator power, detector width and reconstruction software rather than in isolation.",
   },
   {
     type: "articleCta",
