@@ -72,7 +72,7 @@ export const MAMMO_TROUBLESHOOT_CONTENT: ContentBlock[] = [
     headers: ["Scope of the problem", "Most likely family", "First action"],
     rows: [
       ["One view of one patient", "Positioning, compression or motion", "Review positioning criteria; repeat only if clinically necessary"],
-      ["All views of one patient", "Patient factors — density, implants, limited mobility", "Adapt technique; consider supplementary imaging"],
+      ["All views of one patient", "Patient factors �� density, implants, limited mobility", "Adapt technique; consider supplementary imaging"],
       ["All patients, appeared suddenly", "Hardware fault or calibration loss", "Phantom test; stop list if uniformity fails; call service"],
       ["All patients, appeared gradually", "Drift — detector, tube output or AEC", "Review QC trend; physics investigation"],
       ["Only at the reporting station", "Display calibration or ambient light", "Compare on a second calibrated display"],

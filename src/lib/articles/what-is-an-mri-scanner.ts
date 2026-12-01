@@ -553,7 +553,7 @@ export const MRI_SCANNER_CONTENT: ContentBlock[] = [
     title: "MRI hospital workflow — departmental responsibilities",
     purpose: "Clarifies handovers between referrer, radiology and reporting, where turnaround time is usually lost.",
     alt: "Three-lane swimlane diagram: the referring clinician lane covering clinical question, justification and acting on the report; the radiology department lane covering scheduling and screening, protocol assignment and acquisition with quality assurance; and the reporting and IT lane covering PACS transfer, radiologist reporting and delivery to the RIS or EMR.",
-    caption: "Figure 7 — Departmental workflow. Report turnaround is lost between lanes, not inside them.",
+    caption: "Figure 7 ��� Departmental workflow. Report turnaround is lost between lanes, not inside them.",
   },
   {
     type: "diagram",
