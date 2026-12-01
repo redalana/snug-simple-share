@@ -187,7 +187,7 @@ const CATEGORIES: Category[] = [
     ],
     meta: [
       { label: "Applications", value: "Osteoporosis • Body Composition" },
-      { label: "Typical Facilities", value: "Clinics • Endocrinology Centers" },
+      { label: "Typical Facilities", value: "Clinics �� Endocrinology Centers" },
       { label: "Service", value: "Installation • Training • Support" },
     ],
   },
