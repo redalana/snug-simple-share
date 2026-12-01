@@ -65,7 +65,7 @@ LOVABLE OS is the permanent engineering operating system for this repository. It
 ## Reading Paths by Role
 
 - **New contributor:** 00 → 01 → 02 → 05 → 15
-- **Designer:** 00 → 03 ��� 04 → 11
+- **Designer:** 00 → 03 → 04 → 11
 - **Engineer:** 05 → 06 → 07 → 08 → 09
 - **QA / Release:** 07 → 08 → 09 → 10
 - **Prompt author / AI operator:** 01 → 13 → 14 → 15
