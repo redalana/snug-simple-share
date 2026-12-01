@@ -188,7 +188,7 @@ export const afterSalesEs: typeof afterSalesEn = {
     helpTitle: "Hable directamente con un ingeniero.",
     helpBody: "Nuestros ingenieros de soporte están de guardia las 24 horas para cualquier consulta técnica o clínica.",
     helpCta: "Hablar con un ingeniero",
-    searchPh: "Buscar preguntas — p. ej. garantía, repuestos, formaci��n",
+    searchPh: "Buscar preguntas — p. ej. garantía, repuestos, formación",
     searchAria: "Buscar en las preguntas",
     empty: "Ninguna pregunta coincide con su búsqueda. Pruebe con otra palabra.",
     cats: ["Todas", "Servicio", "Garantía", "Repuestos", "Formación"],
