@@ -1633,7 +1633,7 @@ const RAW: Array<
     category: "C-Arm Systems",
     coverImage: solCarm,
     excerpt:
-      "The lowest purchase price in the fleet and one of the highest lifetime-to-price ratios. Where C-arm money actually goes ��� and how to control it.",
+      "The lowest purchase price in the fleet and one of the highest lifetime-to-price ratios. Where C-arm money actually goes — and how to control it.",
     author: { name: "AbuFarha Clinical & Biomedical Editorial Board", role: "Editorial Team" },
     publishedDate: "July 31, 2026",
     lastUpdated: "July 31, 2026",
