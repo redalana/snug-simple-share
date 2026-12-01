@@ -407,7 +407,7 @@ export const fr: Messages = {
         "stroke-programs": {
           tab: "Programmes AVC",
           title: "Programmes complets de prise en charge de l'AVC",
-          description: "La prise en charge de l'AVC aigu est un parcours dépendant du temps plutôt qu'un dispositif isolé : triage, imagerie, décision thérapeutique et intervention sont coordonnés en un seul flux entre les urgences, la radiologie et la salle d'angiographie. Nous équipons et mettons en service chaque étape de cette chaîne — de la salle de scanner qui confirme le diagnostic à la salle interventionnelle où l'occlusion est traitée — afin que l'équipe clinique travaille avec un niveau technologique homogène.",
+          description: "La prise en charge de l'AVC aigu est un parcours dépendant du temps plutôt qu'un dispositif isolé : triage, imagerie, décision thérapeutique et intervention sont coordonnés en un seul flux entre les urgences, la radiologie et la salle d'angiographie. Nous équipons et mettons en service chaque étape de cette chaîne — de la salle de scanner qui confirme le diagnostic à la salle interventionnelle où l'occlusion est traitée — afin que l'��quipe clinique travaille avec un niveau technologique homogène.",
           highlights: ["Évaluation rapide de l'AVC", "Diagnostic par scanner / IRM", "Filière de thrombectomie", "Aide à la décision clinique", "Coordination urgences–angiographie", "Surveillance en unité neurovasculaire", "Formation des équipes et protocoles"],
           note: "Chaque programme est planifié avec vos équipes cliniques et biomédicales, installé et mis en service par nos ingénieurs, et soutenu pendant tout le cycle de vie de la technologie installée.",
           cta: "Découvrir les programmes AVC",
