@@ -140,7 +140,7 @@ export const REFURBISHED_MRI_SCANNERS_GUIDE_CONTENT: ContentBlock[] = [
     title: "The refurbishment pathway from de-installation to clinical acceptance",
     purpose: "Shows every stage a professionally refurbished MRI system passes through, so buyers can map a supplier's quoted scope of work against an accepted end-to-end standard.",
     alt: "Flow diagram showing six sequential stages: controlled magnet de-ramp and de-installation at the source site, monitored transport, bench testing and component renewal at the refurbishment facility, cosmetic and mechanical refresh, reinstallation and re-ramp at the destination hospital, and final acceptance testing against manufacturer specification.",
-    caption: "Figure 1 ��� The refurbishment pathway. Skipping bench testing or acceptance testing is the most common source of early failures in refurbished systems.",
+    caption: "Figure 1 — The refurbishment pathway. Skipping bench testing or acceptance testing is the most common source of early failures in refurbished systems.",
   },
   {
     type: "callout",

@@ -440,7 +440,7 @@ function RoomPlanning() {
       {/* Magnet room */}
       <rect x={60} y={76} width={360} height={260} rx={12} className="fill-primary/8 stroke-primary/40" strokeWidth={2} />
       <Label x={240} y={104} bold size={13} accent>
-        Zone IV — Magnet room (RF shielded)
+        Zone IV ��� Magnet room (RF shielded)
       </Label>
       <circle cx={240} cy={215} r={78} className="fill-white stroke-border" strokeWidth={1.5} />
       <circle cx={240} cy={215} r={26} className="fill-secondary stroke-primary/40" strokeWidth={1.5} />
