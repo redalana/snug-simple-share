@@ -79,7 +79,7 @@ export const WHAT_IS_A_PET_CT_SCANNER_CONTENT: ContentBlock[] = [
     type: "knowledgeBox",
     variant: "clinical-insight",
     title: "Why PET resolution has a physical floor",
-    text: "Two effects limit PET spatial resolution regardless of detector quality: the distance a positron travels before annihilation, and the small deviation from exactly 180° between the two photons. This is why PET resolution is measured in millimetres while CT resolution is measured in fractions of a millimetre �� and why anatomical localisation comes from the CT, not the PET.",
+    text: "Two effects limit PET spatial resolution regardless of detector quality: the distance a positron travels before annihilation, and the small deviation from exactly 180° between the two photons. This is why PET resolution is measured in millimetres while CT resolution is measured in fractions of a millimetre — and why anatomical localisation comes from the CT, not the PET.",
   },
   {
     type: "h2",
