@@ -116,7 +116,7 @@ const CATEGORIES: Category[] = [
     meta: [
       { label: "Applications", value: "Oncology • Cardiology • Neurology" },
       { label: "Typical Facilities", value: "Cancer Centers • University Hospitals" },
-      { label: "Service", value: "Siting �� Commissioning • Support" },
+      { label: "Service", value: "Siting • Commissioning • Support" },
     ],
   },
   {
@@ -152,7 +152,7 @@ const CATEGORIES: Category[] = [
     meta: [
       { label: "Applications", value: "Orthopedics • Vascular • Pain Management" },
       { label: "Typical Facilities", value: "Operating Rooms • Surgical Centers" },
-      { label: "Service", value: "Installation �� Training • Support" },
+      { label: "Service", value: "Installation • Training • Support" },
     ],
   },
   {

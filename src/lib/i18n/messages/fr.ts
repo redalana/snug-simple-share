@@ -385,7 +385,7 @@ export const fr: Messages = {
         ["Ingénierie biomédicale", "Nos ingénieurs biomédicaux planifient, installent et valident chaque système selon les normes internationales."],
         ["Réalisation clé en main", "De la planification des salles et du blindage jusqu'à l'installation, la mise en service et la remise clinique."],
         ["Applications cliniques", "Des spécialistes d'application optimisent protocoles et flux de travail pour améliorer les résultats pour les patients."],
-        ["Pièces détachées d'origine", "Composants du fabricant d'origine obtenus par des circuits agré��s pour une fiabilité maximale."],
+        ["Pièces détachées d'origine", "Composants du fabricant d'origine obtenus par des circuits agréés pour une fiabilité maximale."],
         ["Maintenance préventive", "Programmes d'entretien planifiés qui réduisent les arrêts imprévus et prolongent la durée de vie des équipements."],
         ["Formation et enseignement", "Formation pratique sur votre site pour radiologues, manipulateurs et ingénieurs biomédicaux."],
         ["Contrats de service", "Les conditions de garantie sont confirmées avec chaque devis, et des contrats de maintenance à long terme sont disponibles."],
