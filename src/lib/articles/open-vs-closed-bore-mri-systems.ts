@@ -660,7 +660,7 @@ export const OPEN_VS_CLOSED_BORE_MRI_SYSTEMS_CONTENT: ContentBlock[] = [
             label: "Radiological Society of North America (RSNA) — clinical MRI education material.",
           },
           {
-            label: "European Society of Radiology (ESR) — imaging referral guidelines and quality standards.",
+            label: "European Society of Radiology (ESR) ��� imaging referral guidelines and quality standards.",
           },
         ],
       },

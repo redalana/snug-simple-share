@@ -305,7 +305,7 @@ export const POCUS_CONTENT: ContentBlock[] = [
         title: "Infection prevention",
         items: [
           { label: "World Health Organization — infection prevention and control", url: "https://www.who.int/" },
-          { label: "International Electrotechnical Commission ��� ultrasonic equipment standards", url: "https://www.iec.ch/" },
+          { label: "International Electrotechnical Commission — ultrasonic equipment standards", url: "https://www.iec.ch/" },
         ],
       },
     ],

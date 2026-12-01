@@ -267,7 +267,7 @@ export const MRI_INSTALLATION_AND_COMMISSIONING_CONTENT: ContentBlock[] = [
   },
   {
     type: "p",
-    text: "Shimming is sensitive to the surrounding steel structure of the building, so it must be performed after the room is in its final state — including any structural steel, door hardware and fixed equipment — and it is one of the reasons a magnet cannot simply be shimmed once at the factory and assumed correct on site.",
+    text: "Shimming is sensitive to the surrounding steel structure of the building, so it must be performed after the room is in its final state �� including any structural steel, door hardware and fixed equipment — and it is one of the reasons a magnet cannot simply be shimmed once at the factory and assumed correct on site.",
   },
   {
     type: "knowledgeBox",

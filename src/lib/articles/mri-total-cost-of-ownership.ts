@@ -95,7 +95,7 @@ export const MRI_TOTAL_COST_OF_OWNERSHIP_CONTENT: ContentBlock[] = [
     nextReview: "July 2027",
     version: "1.0",
     evidenceLevel:
-      "Level A — international standards, peer-reviewed literature and manufacturer documentation",
+      "Level A ��� international standards, peer-reviewed literature and manufacturer documentation",
     disclaimer:
       "This article is written for hospital decision-makers, clinicians and biomedical engineers as educational reference material. It is not a substitute for professional medical advice, diagnosis or treatment, nor for manufacturer instructions for use, national regulations or site-specific engineering assessment.",
   },
