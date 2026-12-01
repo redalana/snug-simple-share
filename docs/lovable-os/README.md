@@ -18,7 +18,7 @@ LOVABLE OS is the permanent engineering operating system for this repository. It
 4. Use only tokens from [03 — Design System](./03-design-system.md) and contracts from [04 — Component Library](./04-component-library.md).
 5. Follow [05 — Architecture](./05-architecture.md) for all framework decisions.
 6. Pass the [06 Engineering](./06-engineering-checklist.md), [07 Responsive](./07-responsive-checklist.md), and [08 QA](./08-qa-checklist.md) checklists before declaring the task complete via the [09 Definition of Done](./09-definition-of-done.md).
-7. If your change conflicts with a rule, propose an entry in the [11 Exceptions Register](./11-exceptions-register.md) — do not silently override.
+7. If your change conflicts with a rule, propose an entry in the [11 Exceptions Register](./11-exceptions-register.md) ��� do not silently override.
 
 ### If you are an AI assistant
 
