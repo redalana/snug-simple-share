@@ -334,7 +334,7 @@ export const en = {
           title: "Mammography",
           desc: "Digital and 3D tomosynthesis systems designed for early detection and superior women's imaging comfort.",
           capabilities: ["3D digital breast tomosynthesis", "Low-dose high-clarity imaging", "Patient-comfort positioning"],
-          meta: ["Screening • Diagnostic • Biopsy", "Women's Health �� Screening Clinics", "Installation • Training • Support"],
+          meta: ["Screening • Diagnostic • Biopsy", "Women's Health • Screening Clinics", "Installation • Training • Support"],
         },
         "c-arm": {
           nav: "C-Arm",

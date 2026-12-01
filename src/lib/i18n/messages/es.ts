@@ -97,7 +97,7 @@ export const es: Messages = {
       turnkey: "Llave en mano",
       brands: "Marcas",
       knowledge: "Recursos",
-      catalog: "Catálogos",
+      catalog: "Cat��logos",
       contact: "Contacto",
       warranty: "Garantía",
       afterSales: "Posventa",
