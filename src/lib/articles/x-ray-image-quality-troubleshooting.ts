@@ -101,7 +101,7 @@ export const XRAY_IMAGE_QUALITY_CONTENT: ContentBlock[] = [
     type: "ul",
     items: [
       "Check exposure index against target before anything else; a systematically high index is overexposure, not a display problem.",
-      "Review whether technique has drifted upward over time — the classic dose creep pattern following a period of noise complaints.",
+      "Review whether technique has drifted upward over time ��� the classic dose creep pattern following a period of noise complaints.",
       "Verify AEC performance and chamber selection; a drifted AEC raises dose silently across every examination that uses it.",
       "Check that scatter control is appropriate: a missing grid on a thicker body part flattens contrast markedly.",
       "Confirm collimation; a wide field admits scatter and reduces contrast even at correct exposure.",
