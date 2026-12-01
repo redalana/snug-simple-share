@@ -48,7 +48,7 @@ export const Route = createFileRoute("/")({
       ],
       links: [
         ...translatedPageLinks("/", locale),
-        // LCP preload — hero image is the largest contentful paint element.
+        // LCP preload ��� hero image is the largest contentful paint element.
         {
           rel: "preload",
           as: "image",
