@@ -505,7 +505,7 @@ export const CT_IMAGE_ARTEFACTS_TROUBLESHOOTING_CONTENT: ContentBlock[] = [
     type: "takeaways",
     items: [
       "Always test artefact reproducibility on a phantom before deciding whether the cause is physics, protocol or hardware.",
-      "Beam hardening, cone-beam effects and partial volume averaging are inherent physics �� manage them with protocol and reconstruction, do not chase them as faults.",
+      "Beam hardening, cone-beam effects and partial volume averaging are inherent physics — manage them with protocol and reconstruction, do not chase them as faults.",
       "Ring artefact and fixed-position step discontinuities are hardware signatures that require a service engineer, not a protocol change.",
       "Photon starvation and truncation are usually solved with technique, positioning and field-of-view choices, not equipment repair.",
       "A structured, trended QA phantom programme catches detector and calibration drift long before it reaches a clinical image-quality complaint.",

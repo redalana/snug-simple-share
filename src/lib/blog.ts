@@ -2197,7 +2197,7 @@ const RAW: Array<
       "Why biomedical engineering underpins equipment safety, uptime and regulatory compliance — and how hospitals structure the function to protect patients.",
     category: "Biomedical",
     coverImage: whyCathlab,
-    excerpt: "Why biomedical engineering underpins equipment safety, uptime and regulatory compliance — and how hospitals structure the function to protect patients.",
+    excerpt: "Why biomedical engineering underpins equipment safety, uptime and regulatory compliance ��� and how hospitals structure the function to protect patients.",
     author: { name: "Fadi Nasser", role: "Service Operations Manager" },
     publishedDate: "May 6, 2026",
     readingTime: "5 min read",

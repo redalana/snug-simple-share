@@ -67,7 +67,7 @@ export const WHAT_IS_A_CT_SCANNER_CONTENT: ContentBlock[] = [
       "Helical (spiral) acquisition with continuous table movement is now the default mode for almost all clinical CT scanning.",
       "Detector rows and reconstructed slices are related but distinct concepts — more on this in the companion slice-count article.",
       "Radiation dose is manageable and shrinking through automatic exposure control and iterative/AI reconstruction, but it must be actively governed, not assumed.",
-      "Siting is simpler than MRI — no magnetic shielding or cryogens — but shielding calculations, power and HVAC are still specialist civil-engineering tasks.",
+      "Siting is simpler than MRI ��� no magnetic shielding or cryogens — but shielding calculations, power and HVAC are still specialist civil-engineering tasks.",
       "Tube and detector wear, not software, are the dominant long-run cost and downtime drivers.",
     ],
   },
