@@ -81,7 +81,7 @@ export const aboutEs: typeof aboutEn = {
     lead: "Equipos de ingeniería locales, existencias regionales de repuestos y soporte remoto 24/7, siempre cerca de donde usted opera.",
     presence: "Nuestra presencia",
     footprint: "Presencia regional",
-    body: "Equipos de ingeniería permanentes en la regi��n MENA y en África realizan la instalación, la formación y el soporte a largo plazo, con existencias regionales de repuestos y envío rápido.",
+    body: "Equipos de ingeniería permanentes en la región MENA y en África realizan la instalación, la formación y el soporte a largo plazo, con existencias regionales de repuestos y envío rápido.",
     highlighting: "País seleccionado:",
     hq: "Sede",
     stats: {

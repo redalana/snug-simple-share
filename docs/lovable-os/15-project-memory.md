@@ -47,7 +47,7 @@ Each homepage section answers exactly one question. No stat or message duplicate
 - **Solutions / Products** — What can hospitals buy from us?
 - **Turnkey** — How do we deliver full projects?
 - **After-Sales** — How do we support hospitals long-term?
-- **Global Presence** ��� Where do we operate?
+- **Global Presence** — Where do we operate?
 - **Statistics** — Trust in numbers (single ownership per number)
 - **CTA** — How to contact us
 
