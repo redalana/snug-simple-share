@@ -203,7 +203,7 @@ export const ESWL_DECISION_FRAMEWORK_CONTENT: ContentBlock[] = [
   },
   {
     type: "p",
-    text: "A defensible lithotripsy acquisition is the product of a structured process — the right stakeholders, a documented needs assessment, an honest new-versus-pre-owned comparison, clear risk allocation and disciplined supplier evaluation — applied before the technical specification is finalised, not after.",
+    text: "A defensible lithotripsy acquisition is the product of a structured process — the right stakeholders, a documented needs assessment, an honest new-versus-pre-owned comparison, clear risk allocation and disciplined supplier evaluation �� applied before the technical specification is finalised, not after.",
   },
   {
     type: "editorialBoard",
