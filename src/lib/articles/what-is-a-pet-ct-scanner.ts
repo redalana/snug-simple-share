@@ -235,7 +235,7 @@ export const WHAT_IS_A_PET_CT_SCANNER_CONTENT: ContentBlock[] = [
   {
     type: "ul",
     items: [
-      "Case mix ��� an oncology-only service has different priorities from one supporting cardiology and neurology, particularly in gating and cardiac software.",
+      "Case mix — an oncology-only service has different priorities from one supporting cardiology and neurology, particularly in gating and cardiac software.",
       "CT specification — decide whether the CT must serve as a diagnostic study or radiotherapy planning tool, because that changes slice count, dose features and table specification.",
       "Time-of-flight and digital detectors — worth specifying where small-lesion detectability, larger patients or shorter scan times matter.",
       "Axial coverage and throughput — model realistic daily patient numbers including preparation and uptake time, not just scan duration.",
