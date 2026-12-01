@@ -56,7 +56,7 @@ export const PET_CT_ONCOLOGY_STAGING_CONTENT: ContentBlock[] = [
     type: "knowledgeBox",
     variant: "important",
     title: "Comparability is the clinical product",
-    text: "A single SUV value in isolation rarely decides anything. What decides management is the change between two studies. That makes protocol consistency �� same preparation, same uptake time, same reconstruction, same scanner calibration — a clinical requirement rather than an administrative preference.",
+    text: "A single SUV value in isolation rarely decides anything. What decides management is the change between two studies. That makes protocol consistency — same preparation, same uptake time, same reconstruction, same scanner calibration — a clinical requirement rather than an administrative preference.",
   },
   {
     type: "h2",
