@@ -215,7 +215,7 @@ export const US_DOPPLER_CONTENT: ContentBlock[] = [
       {
         title: "Practice and safety guidance",
         items: [
-          { label: "World Federation for Ultrasound in Medicine and Biology �� practice statements", url: "https://wfumb.info/" },
+          { label: "World Federation for Ultrasound in Medicine and Biology — practice statements", url: "https://wfumb.info/" },
           { label: "World Health Organization — diagnostic imaging services", url: "https://www.who.int/" },
         ],
       },

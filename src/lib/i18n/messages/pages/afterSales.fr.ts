@@ -102,7 +102,7 @@ export const afterSalesFr: typeof afterSalesEn = {
       { k: "OEM", v: "Pièces d'origine" },
       { k: "Régional", v: "Centres d'expédition" },
     ],
-    eyebrow: "Pi��ces d'origine et logistique",
+    eyebrow: "Pièces d'origine et logistique",
     title1: "Des pièces d'origine.",
     title2: "Disponibles quand vous en avez besoin.",
     lead: "Un stock régional dédié dans nos centres d'Amman et du Caire — sélectionnez un module pour voir la disponibilité.",
