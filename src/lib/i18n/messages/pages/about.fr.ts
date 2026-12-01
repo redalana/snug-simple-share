@@ -151,7 +151,7 @@ export const aboutFr: typeof aboutEn = {
     title: "Une confiance fondée sur l'ingénierie, pas sur le marketing.",
     foundation: "Nos fondations",
     featureTitle: "Une expérience régionale depuis 1999",
-    proven: "Éprouvé depuis 1999",
+    proven: "��prouvé depuis 1999",
     items: {
       "0": { title: "Expérience régionale", desc: "Plus de deux décennies au service des hôpitaux du Moyen-Orient et d'Afrique — nous connaissons les infrastructures, les flux de travail et les réalités cliniques de la région." },
       "1": { title: "Expertise en planification hospitalière", desc: "Nous aidons les hôpitaux à définir leurs nouveaux services : plans des salles, listes d'équipements, exigences électriques et CVC et plans de livraison par phases." },
