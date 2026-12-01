@@ -166,7 +166,7 @@ export const WHAT_IS_A_CT_SCANNER_CONTENT: ContentBlock[] = [
     type: "knowledgeBox",
     variant: "engineer-note",
     title: "Rotation speed drives temporal resolution",
-    text: "Gantry rotation time — commonly in the 0.25 to 0.5 second range on modern systems — sets the temporal resolution of a single acquisition. This matters most for cardiac and paediatric imaging, where a moving heart or a non-cooperative child can blur an otherwise well-designed protocol. Rotation speed is fixed by the mechanical engineering of the gantry and cannot be upgraded after purchase, which is why it belongs in the tender specification, not the post-purchase wish list.",
+    text: "Gantry rotation time ��� commonly in the 0.25 to 0.5 second range on modern systems — sets the temporal resolution of a single acquisition. This matters most for cardiac and paediatric imaging, where a moving heart or a non-cooperative child can blur an otherwise well-designed protocol. Rotation speed is fixed by the mechanical engineering of the gantry and cannot be upgraded after purchase, which is why it belongs in the tender specification, not the post-purchase wish list.",
   },
   {
     type: "h2",
