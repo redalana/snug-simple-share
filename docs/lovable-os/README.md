@@ -2,7 +2,7 @@
 
 **Version:** v2.0
 **Status:** Active
-**Scope:** AbuFarha Medical �� TanStack Start + React + Vite
+**Scope:** AbuFarha Medical — TanStack Start + React + Vite
 
 LOVABLE OS is the permanent engineering operating system for this repository. It defines how every task — by any human contributor or AI assistant — is classified, executed, reviewed, and shipped.
 
@@ -64,7 +64,7 @@ LOVABLE OS is the permanent engineering operating system for this repository. It
 
 ## Reading Paths by Role
 
-- **New contributor:** 00 → 01 → 02 → 05 �� 15
+- **New contributor:** 00 → 01 → 02 → 05 → 15
 - **Designer:** 00 → 03 → 04 → 11
 - **Engineer:** 05 → 06 → 07 → 08 → 09
 - **QA / Release:** 07 → 08 → 09 → 10
