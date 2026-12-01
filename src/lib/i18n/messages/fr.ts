@@ -71,7 +71,7 @@ export const fr: Messages = {
   },
   footer: {
     tagline:
-      "Technologies médicales de pointe, réalisation de projets clés en main, ing��nierie biomédicale et accompagnement durable pour les établissements de santé en Afrique, au Moyen-Orient et sur les marchés de santé émergents.",
+      "Technologies médicales de pointe, réalisation de projets clés en main, ingénierie biomédicale et accompagnement durable pour les établissements de santé en Afrique, au Moyen-Orient et sur les marchés de santé émergents.",
     cols: {
       products: "Produits",
       services: "Services",
