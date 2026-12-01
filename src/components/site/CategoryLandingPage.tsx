@@ -352,7 +352,7 @@ export function CategoryLandingPage({
           )}
         </section>
 
-        {/* Knowledge Hub ��� graph-driven, lazily rendered */}
+        {/* Knowledge Hub — graph-driven, lazily rendered */}
         <KnowledgeHub
           categorySlug={slug}
           productCategories={
