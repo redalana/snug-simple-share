@@ -186,7 +186,7 @@ export const CT_ROOM_PLANNING_AND_SHIELDING_CONTENT: ContentBlock[] = [
     type: "knowledgeBox",
     variant: "important",
     title: "Post-installation radiation survey is not optional",
-    text: "Regardless of how the shielding calculation was performed, a qualified expert should conduct a post-installation radiation survey to confirm that as-built barriers achieve the design protection level, since construction variances — a barrier material substitution, a door or window not built to specification, or an undocumented penetration for cabling �� can silently compromise a correctly calculated design.",
+    text: "Regardless of how the shielding calculation was performed, a qualified expert should conduct a post-installation radiation survey to confirm that as-built barriers achieve the design protection level, since construction variances — a barrier material substitution, a door or window not built to specification, or an undocumented penetration for cabling — can silently compromise a correctly calculated design.",
   },
   {
     type: "h2",
