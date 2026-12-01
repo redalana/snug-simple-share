@@ -57,7 +57,7 @@ export const CATEGORY_CONTENT: Record<string, CategoryContent> = {
       "Neurological imaging — stroke, tumour, MS and epilepsy workups",
       "Musculoskeletal imaging — joints, spine and sports injuries",
       "Body imaging — abdominal, pelvic and oncological staging",
-      "Cardiac MRI �� function, perfusion and viability studies",
+      "Cardiac MRI — function, perfusion and viability studies",
       "Breast MRI as a complement to mammography for high-risk screening",
     ],
     buyerConsiderations: [

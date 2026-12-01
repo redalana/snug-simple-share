@@ -3270,7 +3270,7 @@ const CATEGORY_DEFAULTS: Record<string, CategoryDefaults> = {
       headers: ["Scenario", "Preferred modality"],
       rows: [
         ["Acute trauma / bleeding", "CT"],
-        ["Stroke ��� first hour", "CT (then MRI)"],
+        ["Stroke — first hour", "CT (then MRI)"],
         ["Soft-tissue tumor characterization", "MRI"],
         ["Lung nodule detection", "CT"],
         ["Musculoskeletal internal derangement", "MRI"],
