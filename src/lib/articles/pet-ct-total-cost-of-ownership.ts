@@ -184,7 +184,7 @@ export const PET_CT_TCO_CONTENT: ContentBlock[] = [
     type: "table",
     headers: ["Block", "Contents", "Assumption to state explicitly"],
     rows: [
-      ["Year 0 — capital", "System, software licences, QA phantoms, installation, training", "Configuration and included licences"],
+      ["Year 0 ��� capital", "System, software licences, QA phantoms, installation, training", "Configuration and included licences"],
       ["Year 0 — works", "Shielding, uptake rooms, hot lab, decay store, structural works, delivery route, cooling and power", "Design workload used for shielding, cooling redundancy level"],
       ["Year 0 — regulatory", "Licence application, physics design review, acceptance testing", "Licensing duration and its effect on revenue start"],
       ["Years 1-10 — tracer", "Activity ordered per delivery, deliveries per week, transit decay, cancellation loss, tracer mix", "Utilisation ramp by year, not steady state from day one"],

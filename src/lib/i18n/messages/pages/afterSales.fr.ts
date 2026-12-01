@@ -39,7 +39,7 @@ export const afterSalesFr: typeof afterSalesEn = {
     lead: "Nos ingénieurs biomédicaux surveillent en continu les systèmes installés — ils détectent les problèmes tôt et les résolvent à distance avant que l'arrêt n'atteigne votre hôpital.",
     features: [
       { t: "Diagnostic à distance", d: "Dépannage à distance et détection des problèmes en temps réel sur chaque système connecté." },
-      { t: "Surveillance prédictive", d: "Télémétrie continue de l'état de chaque appareil installé." },
+      { t: "Surveillance prédictive", d: "Télémétrie continue de l'état de chaque appareil install��." },
       { t: "Mises à jour logicielles fabricant", d: "Mises à jour approuvées par le fabricant et aide à la configuration." },
       { t: "Intervention rapide d'un ingénieur", d: "Des ingénieurs biomédicaux disponibles pour le support critique dans toute la région." },
     ],
