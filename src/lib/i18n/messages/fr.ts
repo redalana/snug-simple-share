@@ -804,7 +804,7 @@ export const fr: Messages = {
     browseProducts: "Parcourir les produits",
     continueBrowsing: "Continuer la navigation",
     sources: {
-      contact: { title: "Message reçu", body: "Merci d'avoir contacté AbuFarha Medical Supplies.", eta: "Sous 24 heures ouvrées" },
+      contact: { title: "Message reçu", body: "Merci d'avoir contacté AbuFarha Medical Supplies.", eta: "Sous 24 heures ouvr��es" },
       quote: { title: "Demande de devis reçue", body: "Nos spécialistes préparent une proposition adaptée à vos besoins.", eta: "Sous 24 heures ouvrées" },
       demo: { title: "Demande de démonstration reçue", body: "Un spécialiste produit organisera la démonstration avec votre équipe.", eta: "Sous 1 à 2 jours ouvrés" },
       newsletter: { title: "Vous êtes inscrit", body: "Vous recevrez les analyses cliniques et les actualités produits d'AbuFarha.", eta: "Prochaine édition — mensuelle" },
