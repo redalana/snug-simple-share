@@ -637,7 +637,7 @@ export const fr: Messages = {
     interested: "Intéressé(e) par *",
     interestAria: "Catégorie d'intérêt",
     interestPh: "Sélectionnez une catégorie",
-    errInterest: "Veuillez sélectionner un domaine d'int��rêt.",
+    errInterest: "Veuillez sélectionner un domaine d'intérêt.",
     product: "Nom du produit",
     productPh: "Commencez à saisir — ex. Philips Allura Xper FD20",
     email: "E-mail *",
