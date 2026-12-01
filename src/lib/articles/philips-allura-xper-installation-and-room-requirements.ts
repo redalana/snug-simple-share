@@ -165,7 +165,7 @@ export const PHILIPS_ALLURA_INSTALL_CONTENT: ContentBlock[] = [
     items: [
       {
         q: "How long does a Philips Allura Xper installation take?",
-        a: "System installation and commissioning is typically measured in weeks, but the determining factor is site readiness — shielding, power and structural work — which is usually measured in months.",
+        a: "System installation and commissioning is typically measured in weeks, but the determining factor is site readiness ��� shielding, power and structural work — which is usually measured in months.",
       },
       {
         q: "Can shielding be added after the room is built?",

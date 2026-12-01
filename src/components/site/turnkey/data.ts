@@ -132,7 +132,7 @@ export const REGIONS: Region[] = [
   {
     name: "Iraq",
     iso: "IQ",
-    flag: "������",
+    flag: "🇮🇶",
     top: "38%",
     left: "58%",
     img: project2,

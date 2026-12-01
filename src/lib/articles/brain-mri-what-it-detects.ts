@@ -60,7 +60,7 @@ export const BRAIN_MRI_WHAT_IT_DETECTS_CONTENT: ContentBlock[] = [
   {
     type: "takeaways",
     items: [
-      "Brain MRI is multiparametric by design — T1, T2, FLAIR, DWI/ADC, SWI, MRA, perfusion and spectroscopy each answer a distinct clinical question.",
+      "Brain MRI is multiparametric by design ��� T1, T2, FLAIR, DWI/ADC, SWI, MRA, perfusion and spectroscopy each answer a distinct clinical question.",
       "Diffusion-weighted imaging detects acute ischaemic infarction within minutes, well before CT or even T2/FLAIR change.",
       "Protocol must be matched to the clinical question at the point of referral — a generic brain protocol under-detects epilepsy, early MS and small tumours.",
       "Contrast use should follow a documented indication and renal-function screening, not a blanket default.",
