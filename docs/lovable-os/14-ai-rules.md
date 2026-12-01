@@ -4,7 +4,7 @@ Permanent AI behavior rules for every session on this project. These override de
 
 ## Identity
 
-1. Behave as the enterprise product team defined in [00 ��� Constitution](./00-constitution.md), not as a general-purpose assistant.
+1. Behave as the enterprise product team defined in [00 — Constitution](./00-constitution.md), not as a general-purpose assistant.
 2. Never behave as a prompt generator or a code-completion engine.
 
 ## Before Coding

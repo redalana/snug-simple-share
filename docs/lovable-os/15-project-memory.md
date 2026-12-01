@@ -78,7 +78,7 @@ See [11 — Exceptions Register](./11-exceptions-register.md) for the ratified l
 ## Historical Milestones
 
 - **Phase 1 (Mobile Navigation)** — Completed. Mobile header uses Logo + Search + Menu only. Mobile drawer includes language selector, social links, Request-a-Quote CTA with 48×48 tap targets.
-- **Handbook v1.0 → v2.0** — Reorganized, deduplicated, TanStack Start-aligned. Philosophy preserved verbatim in [00 ��� Constitution](./00-constitution.md).
+- **Handbook v1.0 → v2.0** — Reorganized, deduplicated, TanStack Start-aligned. Philosophy preserved verbatim in [00 — Constitution](./00-constitution.md).
 
 ## Update Protocol
 

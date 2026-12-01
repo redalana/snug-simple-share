@@ -46,7 +46,7 @@ export const MRI_INSTALLATION_AND_COMMISSIONING_CONTENT: ContentBlock[] = [
     id: "overview",
     number: 1,
     text: "From Purchase Order to First Patient",
-    body: "An MRI installation is a defined sequence of civil, mechanical, cryogenic, electromagnetic and clinical milestones, each of which gates the next — meaning a delay anywhere in the chain delays the scan date, not just that one task.",
+    body: "An MRI installation is a defined sequence of civil, mechanical, cryogenic, electromagnetic and clinical milestones, each of which gates the next �� meaning a delay anywhere in the chain delays the scan date, not just that one task.",
   },
   {
     type: "ul",
