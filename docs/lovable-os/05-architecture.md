@@ -22,7 +22,7 @@ src/
   components/site/ → project-specific composed sections
   hooks/           → custom React hooks
   lib/             → single source of truth for data + utilities
-  assets/          �� images, imported via Vite
+  assets/          → images, imported via Vite
   integrations/    → Supabase clients (browser + server)
   styles.css       → Tailwind v4 + design tokens
   router.tsx       → router bootstrap

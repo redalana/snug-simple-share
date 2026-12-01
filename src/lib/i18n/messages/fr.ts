@@ -798,7 +798,7 @@ export const fr: Messages = {
     seoTitle: "Merci | AbuFarha Medical Supplies",
     seoDescription: "Votre demande a bien été reçue. Notre équipe vous contactera sous 24 heures.",
     responseTime: "Délai de réponse",
-    nextStep: "Étape suivante",
+    nextStep: "��tape suivante",
     checkInbox: "Consultez votre boîte de réception pour la confirmation",
     backHome: "Retour à l'accueil",
     browseProducts: "Parcourir les produits",

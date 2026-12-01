@@ -206,7 +206,7 @@ export const CT_SLICE_COUNTS_EXPLAINED_CONTENT: ContentBlock[] = [
     id: "128-plus",
     number: 7,
     text: "128+ Slice: Cardiac and Advanced Trauma",
-    body: "128-slice and above configurations — including dual-source systems that effectively double sampling per rotation — are justified by specific, high-acuity clinical programmes rather than general diagnostic throughput alone.",
+    body: "128-slice and above configurations — including dual-source systems that effectively double sampling per rotation ��� are justified by specific, high-acuity clinical programmes rather than general diagnostic throughput alone.",
   },
   {
     type: "table",
