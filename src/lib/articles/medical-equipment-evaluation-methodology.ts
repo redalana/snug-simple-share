@@ -168,7 +168,7 @@ export const EQUIPMENT_EVALUATION_METHODOLOGY_CONTENT: ContentBlock[] = [
     type: "knowledgeBox",
     variant: "engineer-note",
     title: "The question that reveals real serviceability",
-    text: "Ask a reference site: what was your longest single unplanned outage on this system, and what caused it? Availability percentages hide the outage profile — a hospital can lose two weeks to one parts delay and still report high annual availability. The shape of downtime matters more to a clinical service than its total.",
+    text: "Ask a reference site: what was your longest single unplanned outage on this system, and what caused it? Availability percentages hide the outage profile ��� a hospital can lose two weeks to one parts delay and still report high annual availability. The shape of downtime matters more to a clinical service than its total.",
   },
   {
     type: "h2",

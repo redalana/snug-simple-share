@@ -3766,7 +3766,7 @@ export function makeMedicalContent(a: {
     image: a.coverImage,
     imageAlt: a.title,
     paragraphs: [
-      `${a.title} is one of the most important topics in modern healthcare. This educational guide is written for hospital leaders, physicians, biomedical engineers and patients who want a clear, evidence-based understanding of ${subject.toLowerCase()} — the underlying clinical need, how modern technology addresses it, and what it means for patients and hospitals alike.`,
+      `${a.title} is one of the most important topics in modern healthcare. This educational guide is written for hospital leaders, physicians, biomedical engineers and patients who want a clear, evidence-based understanding of ${subject.toLowerCase()} ��� the underlying clinical need, how modern technology addresses it, and what it means for patients and hospitals alike.`,
       `We focus on medical knowledge first, then explain how equipment and workflow support better outcomes. Our goal is that every reader finishes this article with a stronger understanding of the topic — not a sales pitch.`,
     ],
   });
