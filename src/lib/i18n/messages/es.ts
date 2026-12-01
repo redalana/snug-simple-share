@@ -522,7 +522,7 @@ export const es: Messages = {
       searchAria: "Buscar países",
       none: "No se encontraron países",
       number: "Número de teléfono",
-      detecting: "Detectando país…",
+      detecting: "Detectando país��",
       chooseFirst: "Elija primero un prefijo",
     },
   },
