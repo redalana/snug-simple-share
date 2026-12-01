@@ -157,7 +157,7 @@ export const CATEGORY_SOLUTIONS: Record<string, CategorySolution> = {
     title: "Multi-Slice CT Solutions",
     subtitle: "High Throughput Imaging With Dose Confidence",
     description:
-      "Multi-slice CT delivered turnkey — room design and lead shielding, installation, dose-optimisation setup, radiographer training and biomedical engineering support for the life of the system.",
+      "Multi-slice CT delivered turnkey ��� room design and lead shielding, installation, dose-optimisation setup, radiographer training and biomedical engineering support for the life of the system.",
     image: ct,
     imageAlt: "Multi-slice CT scanner room delivered by AbuFarha Medical",
     features: [
