@@ -508,7 +508,7 @@ export const es: Messages = {
     emailRequired: "Introduzca su correo electrónico",
     emailInvalid: "Introduzca un correo electrónico válido",
     phoneRequired: "Introduzca su número de teléfono",
-    phoneInvalid: "Introduzca un número de teléfono válido para el país seleccionado",
+    phoneInvalid: "Introduzca un n��mero de teléfono válido para el país seleccionado",
     rateLimited:
       "Hemos recibido varios envíos suyos en poco tiempo. Espere unos minutos y vuelva a intentarlo, o contáctenos por teléfono o WhatsApp.",
     failed: "No hemos podido guardar su solicitud. Vuelva a intentarlo, o contáctenos por teléfono o WhatsApp.",
