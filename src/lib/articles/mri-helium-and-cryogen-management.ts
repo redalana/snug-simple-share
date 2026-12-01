@@ -114,7 +114,7 @@ export const MRI_HELIUM_AND_CRYOGEN_MANAGEMENT_CONTENT: ContentBlock[] = [
   },
   {
     type: "p",
-    text: "This is a genuine duty cycle: the cold head runs continuously, around the clock, every day of the year, for the entire service life of the magnet — typically 10 to 20 years. It has moving parts, most importantly a displacer and seals inside the cold head assembly, that wear with use. Manufacturers publish a rated service interval, commonly in the range of 10,000 to 20,000 operating hours (roughly one to two years of continuous running), after which the cold head should be rebuilt or replaced regardless of whether it has yet shown symptoms of degradation.",
+    text: "This is a genuine duty cycle: the cold head runs continuously, around the clock, every day of the year, for the entire service life of the magnet ��� typically 10 to 20 years. It has moving parts, most importantly a displacer and seals inside the cold head assembly, that wear with use. Manufacturers publish a rated service interval, commonly in the range of 10,000 to 20,000 operating hours (roughly one to two years of continuous running), after which the cold head should be rebuilt or replaced regardless of whether it has yet shown symptoms of degradation.",
   },
   {
     type: "knowledgeBox",

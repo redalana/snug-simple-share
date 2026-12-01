@@ -391,7 +391,7 @@ export const CARDIAC_CT_ANGIOGRAPHY_GUIDE_CONTENT: ContentBlock[] = [
         title: "Radiation protection and dose optimisation",
         items: [
           { label: "American Association of Physicists in Medicine (AAPM) — CT Dose Resources", url: "https://www.aapm.org/pubs/CTProtocols/" },
-          { label: "International Atomic Energy Agency (IAEA) — Radiation Protection in Medicine", url: "https://www.iaea.org/resources/rpop" },
+          { label: "International Atomic Energy Agency (IAEA) ��� Radiation Protection in Medicine", url: "https://www.iaea.org/resources/rpop" },
         ],
       },
     ],
