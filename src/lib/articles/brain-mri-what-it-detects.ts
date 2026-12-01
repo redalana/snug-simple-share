@@ -372,7 +372,7 @@ export const BRAIN_MRI_WHAT_IT_DETECTS_CONTENT: ContentBlock[] = [
     type: "knowledgeBox",
     variant: "clinical-insight",
     title: "Dementia MRI is a test of exclusion as much as detection",
-    text: "A large part of the clinical value of dementia MRI lies in excluding a structural, vascular or treatable cause of cognitive decline �� subdural haematoma, normal pressure hydrocephalus, tumour — rather than in positively confirming Alzheimer's pathology, which remains fundamentally a clinical and biomarker diagnosis.",
+    text: "A large part of the clinical value of dementia MRI lies in excluding a structural, vascular or treatable cause of cognitive decline — subdural haematoma, normal pressure hydrocephalus, tumour — rather than in positively confirming Alzheimer's pathology, which remains fundamentally a clinical and biomarker diagnosis.",
   },
   {
     type: "h2",

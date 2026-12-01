@@ -353,7 +353,7 @@ export const fr: Messages = {
           title: "Densitométrie osseuse (DEXA)",
           desc: "Absorptiométrie biphotonique précise pour une évaluation fiable de la santé osseuse et un suivi à long terme des patients.",
           capabilities: ["Mesure précise de la densité osseuse", "Analyse de la composition corporelle", "Suivi longitudinal à faible dose"],
-          meta: ["Ostéoporose • Composition corporelle", "Cliniques • Centres d'endocrinologie", "Installation • Formation • Support"],
+          meta: ["Ostéoporose �� Composition corporelle", "Cliniques • Centres d'endocrinologie", "Installation • Formation • Support"],
         },
         lithotripsy: {
           nav: "Lithotripsie",

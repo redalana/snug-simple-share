@@ -2173,7 +2173,7 @@ export const MEDICAL_TOPICS: Record<string, MedicalTopic> = {
       },
     ],
     takeaways: [
-      "Osteoporosis is preventable and treatable �� but only when diagnosed on time.",
+      "Osteoporosis is preventable and treatable — but only when diagnosed on time.",
       "DEXA is the international standard and one of the highest-value imaging investments per patient impact.",
       "Fracture prevention pathways depend on DEXA plus a fracture liaison service.",
     ],

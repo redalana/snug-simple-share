@@ -114,7 +114,7 @@ export const MRI_SEQUENCES_EXPLAINED_CONTENT: ContentBlock[] = [
   { type: "h3", text: "Conventional Spin Echo" },
   {
     type: "p",
-    text: "The classic spin echo sequence excites the net magnetisation with a 90° RF pulse, then applies a 180° refocusing pulse partway through TE to rephase spins that have dephased due to fixed field inhomogeneities. Because the refocusing pulse cancels these static field errors, spin echo images are relatively immune to susceptibility artefact from metal, air-tissue interfaces and magnet imperfections — a property no gradient echo sequence shares. The price is time: each 180° pulse deposits significant RF energy and each line of k-space typically requires its own TR period, so conventional spin echo is now rarely used clinically outside specific low-field or research contexts.",
+    text: "The classic spin echo sequence excites the net magnetisation with a 90° RF pulse, then applies a 180�� refocusing pulse partway through TE to rephase spins that have dephased due to fixed field inhomogeneities. Because the refocusing pulse cancels these static field errors, spin echo images are relatively immune to susceptibility artefact from metal, air-tissue interfaces and magnet imperfections — a property no gradient echo sequence shares. The price is time: each 180° pulse deposits significant RF energy and each line of k-space typically requires its own TR period, so conventional spin echo is now rarely used clinically outside specific low-field or research contexts.",
   },
   { type: "h3", text: "Fast (Turbo) Spin Echo" },
   {
