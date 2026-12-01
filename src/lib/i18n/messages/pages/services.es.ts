@@ -30,7 +30,7 @@ export const servicesEs: typeof servicesEn = {
         line2: "soporte de aplicaciones.",
         desc: "Nuestros especialistas de aplicaciones forman a sus radiólogos, técnicos y equipos biomédicos con protocolos reales — para convertir equipos avanzados en una práctica diaria segura.",
         cta: "Solicitar un programa de formación",
-        highlights: ["Formación en el uso", "Optimización de protocolos", "Seguridad y cumplimiento", "Sesiones de actualización"],
+        highlights: ["Formaci��n en el uso", "Optimización de protocolos", "Seguridad y cumplimiento", "Sesiones de actualización"],
       },
       {
         eyebrow: "Mantenimiento preventivo",
