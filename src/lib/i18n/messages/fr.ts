@@ -673,7 +673,7 @@ export const fr: Messages = {
       "X-Ray": "Radiologie",
       "C-Arm": "Arceau chirurgical",
       Mammography: "Mammographie",
-      Ultrasound: "��chographie",
+      Ultrasound: "Échographie",
       "Operating Room": "Bloc opératoire",
       "Turnkey Project": "Projet clé en main",
       Other: "Autre",

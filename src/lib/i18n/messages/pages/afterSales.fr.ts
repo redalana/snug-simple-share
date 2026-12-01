@@ -122,7 +122,7 @@ export const afterSalesFr: typeof afterSalesEn = {
     eyebrow: "Demander une intervention",
     title1: "Dites-nous ce dont vous avez besoin.",
     title2: "Nous nous occupons du reste.",
-    lead: "Envoyez une demande et notre équipe de support vous contactera au sujet de votre équipement. En cas d'arrêt critique, appelez-nous également directement.",
+    lead: "Envoyez une demande et notre équipe de support vous contactera au sujet de votre équipement. En cas d'arr��t critique, appelez-nous également directement.",
     doneTitle: "Demande reçue.",
     doneBody: "Votre demande d'intervention a été enregistrée et notre équipe de support vous contactera. Pour partager des photos du problème, envoyez-les-nous sur WhatsApp. En cas d'arrêt critique, appelez-nous également directement.",
     callEmergency: "Appeler la ligne d'urgence",
