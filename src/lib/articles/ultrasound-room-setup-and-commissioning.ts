@@ -238,7 +238,7 @@ export const US_ROOM_SETUP_CONTENT: ContentBlock[] = [
       {
         title: "Standards and interoperability",
         items: [
-          { label: "International Electrotechnical Commission ��� medical electrical equipment standards", url: "https://www.iec.ch/" },
+          { label: "International Electrotechnical Commission — medical electrical equipment standards", url: "https://www.iec.ch/" },
           { label: "DICOM Standard — worklist and storage services", url: "https://www.dicomstandard.org/" },
         ],
       },

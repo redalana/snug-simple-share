@@ -142,7 +142,7 @@ export const afterSalesFr: typeof afterSalesEn = {
     descriptionPh: "Décrivez le problème en détail — symptômes, codes d'erreur, date d'apparition",
     photosA: "Vous avez des photos du problème ? L'envoi de photos en ligne n'est pas encore disponible —",
     photosLink: "envoyez-les sur WhatsApp",
-    photosB: "après l'envoi du formulaire.",
+    photosB: "apr��s l'envoi du formulaire.",
     consentA: "J'accepte qu'AbuFarha Medical conserve mes coordonnées et me contacte au sujet de cette demande, comme décrit dans la",
     privacy: "Politique de confidentialité",
     consentError: "Veuillez donner votre accord pour que nous puissions vous contacter.",
