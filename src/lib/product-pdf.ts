@@ -367,7 +367,7 @@ function pageFooter(doc: Doc, page: number, product: Product) {
   linkText(doc, CONTACT.website, fx, PAGE_H - 28, LINKS.website);
   const fx2 = fx + doc.getTextWidth(`${CONTACT.website}`);
   doc.text(" · ", fx2, PAGE_H - 28);
-  linkText(doc, CONTACT.email, fx2 + doc.getTextWidth(" �� "), PAGE_H - 28, LINKS.email);
+  linkText(doc, CONTACT.email, fx2 + doc.getTextWidth(" · "), PAGE_H - 28, LINKS.email);
   doc.text(`${product.name} — Page ${page} of 2`, PAGE_W - M, PAGE_H - 28, { align: "right" });
 }
 

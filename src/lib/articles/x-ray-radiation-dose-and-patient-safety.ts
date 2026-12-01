@@ -77,7 +77,7 @@ export const XRAY_DOSE_SAFETY_CONTENT: ContentBlock[] = [
   {
     type: "knowledgeBox",
     variant: "important",
-    title: "Patient dose limits do not exist — and that is deliberate",
+    title: "Patient dose limits do not exist ��� and that is deliberate",
     text: "Applying a numerical dose limit to a justified diagnostic examination could deny a patient the image their treatment depends on. Patients are protected by justification and optimisation; dose limits protect staff and the public. Diagnostic reference levels are optimisation benchmarks, not limits.",
   },
   {

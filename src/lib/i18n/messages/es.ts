@@ -434,7 +434,7 @@ export const es: Messages = {
         "neuro-icu": {
           tab: "UCI neurológica",
           title: "Cuidados neurocríticos",
-          description: "Tras el tratamiento, los pacientes se atienden en una unidad de ictus o en cuidados intensivos neurológicos, donde el equipo clínico vigila de forma continua los parámetros hemodinámicos, la ventilación y el estado neurológico. Monitorización, ventilación e integración con la central de monitorización se especifican conjuntamente para que los datos de cada cama lleguen a la misma vista clínica.",
+          description: "Tras el tratamiento, los pacientes se atienden en una unidad de ictus o en cuidados intensivos neurológicos, donde el equipo clínico vigila de forma continua los par��metros hemodinámicos, la ventilación y el estado neurológico. Monitorización, ventilación e integración con la central de monitorización se especifican conjuntamente para que los datos de cada cama lleguen a la misma vista clínica.",
           highlights: ["Monitorización del paciente", "Soporte hemodinámico", "Integración de la ventilación", "Evaluación neurológica continua", "Red de central de monitorización", "Infusión y equipamiento de cabecera", "Formación del equipo de enfermería"],
           note: "Los programas de mantenimiento preventivo y el suministro de repuestos originales mantienen disponibles los equipos de cuidados críticos las 24 horas.",
           cta: "Ver cuidados críticos",
