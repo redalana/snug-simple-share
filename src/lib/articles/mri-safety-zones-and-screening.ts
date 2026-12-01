@@ -195,7 +195,7 @@ export const MRI_SAFETY_ZONES_AND_SCREENING_CONTENT: ContentBlock[] = [
   },
   {
     type: "p",
-    text: "The static field's spatial gradient — not its peak strength �� determines projectile force, and that gradient is steepest in the last one to two metres before the bore. An object that feels like a light pull at the Zone III threshold can accelerate to lethal velocity in the final approach. Reported projectile injuries and fatalities have involved oxygen cylinders, floor buffers, IV poles, wheelchairs, hairpins, tool trolleys and even firearms carried by uninformed visitors — almost never scanner faults.",
+    text: "The static field's spatial gradient — not its peak strength — determines projectile force, and that gradient is steepest in the last one to two metres before the bore. An object that feels like a light pull at the Zone III threshold can accelerate to lethal velocity in the final approach. Reported projectile injuries and fatalities have involved oxygen cylinders, floor buffers, IV poles, wheelchairs, hairpins, tool trolleys and even firearms carried by uninformed visitors — almost never scanner faults.",
   },
   {
     type: "ul",
