@@ -118,7 +118,7 @@ export const aboutEs: typeof aboutEn = {
     title2: "la innovación sanitaria.",
     lead: "Detrás de cada proyecto sanitario de éxito hay un equipo experimentado comprometido con la excelencia en ingeniería, la tecnología médica y las relaciones a largo plazo con sus clientes en África y Oriente Medio.",
     resume: "Reanudar la rotación",
-    pause: "Pausar la rotación",
+    pause: "Pausar la rotaci��n",
     paused: "En pausa",
     auto: "Auto",
     years: "Años",
