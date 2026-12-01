@@ -1249,7 +1249,7 @@ export const MEDICAL_TOPICS: Record<string, MedicalTopic> = {
     faq: [
       {
         q: "How long does a radiation course take?",
-        a: "Traditional courses run 5–7 weeks; hypofractionated courses take 1–3 weeks; SBRT can be 1���5 sessions.",
+        a: "Traditional courses run 5–7 weeks; hypofractionated courses take 1–3 weeks; SBRT can be 1–5 sessions.",
       },
       {
         q: "Is radiation therapy painful?",
