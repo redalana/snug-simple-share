@@ -3,7 +3,7 @@
 Translation (English / French / Spanish) — proposal: /mnt/documents/translation-proposal.md
 - [x] Phase 1: language addresses, automatic choice, selector (desktop + mobile), header, menus, search box, footer, cookie banner, 404, error page, floating buttons, compare bar
 - [x] Phase 2a: whole homepage (all 15 sections), quote form, contact form, newsletter, phone field — browser-checked; /fr and /es homepage now indexed with hreflang
-- [x] Contact page and Thank-you page — browser-checked; /fr/contact and /es/contact indexed and in the sitemap; the shared "Visit AbuFarha" section is translated for all 6 programs
+- [x] Contact page and Thank-you page �� browser-checked; /fr/contact and /es/contact indexed and in the sitemap; the shared "Visit AbuFarha" section is translated for all 6 programs
 - [x] About page — browser-checked; /fr/about and /es/about indexed with hreflang and in the sitemap
 - [x] Services and After Sales (incl. both request forms) — browser-checked; /fr and /es indexed with hreflang and in the sitemap
 - [x] Turnkey page — FR/ES, indexed with hreflang and in the sitemap
