@@ -1,5 +1,5 @@
 /**
- * Lithotripsy pillar article �� "What Is ESWL (Extracorporeal Shock Wave Lithotripsy)?"
+ * Lithotripsy pillar article — "What Is ESWL (Extracorporeal Shock Wave Lithotripsy)?"
  */
 
 import type { ContentBlock, TocItem } from "../blog";
