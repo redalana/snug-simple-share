@@ -159,7 +159,7 @@ export type ResolvedHub = {
   technologies: TechnologyId[];
   /** Sibling hubs of the same family, for lateral internal linking. */
   siblings: HubDef[];
-  /** Cross-family hubs this hub connects to (technology ↔ product ↔ service). */
+  /** Cross-family hubs this hub connects to (technology ↔ product �� service). */
   crossLinks: HubDef[];
 };
 

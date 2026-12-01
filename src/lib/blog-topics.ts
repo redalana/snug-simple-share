@@ -3000,7 +3000,7 @@ export const MEDICAL_TOPICS: Record<string, MedicalTopic> = {
       },
       {
         q: "Is remote monitoring worthwhile?",
-        a: "Yes ��� for high-value imaging and critical care equipment, it prevents failures and shortens repair cycles.",
+        a: "Yes — for high-value imaging and critical care equipment, it prevents failures and shortens repair cycles.",
       },
       {
         q: "How long should medical equipment last?",
