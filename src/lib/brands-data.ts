@@ -111,7 +111,7 @@ export const BRANDS_LIST: BrandEntry[] = [
  * Partner view of the roster (logo artwork + live product counts).
  *
  * Derived from BRANDS_LIST above so every surface — Brands page, header
- * dropdown, homepage Technology Partners marquee ��� stays in sync. Add or
+ * dropdown, homepage Technology Partners marquee — stays in sync. Add or
  * remove a brand in BRANDS_LIST (plus its artwork entry below) and every
  * surface updates automatically.
  * ---------------------------------------------------------------------- */

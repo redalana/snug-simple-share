@@ -160,7 +160,7 @@ export const ESWL_ROOM_PLANNING_CONTENT: ContentBlock[] = [
     type: "knowledgeBox",
     variant: "did-you-know",
     title: "Commissioning is a documented event, not an informal handover",
-    text: "A proper commissioning record — output verification, interlock testing, and sign-off against the manufacturer's protocol �� is the reference document biomedical engineering will rely on for every subsequent service visit.",
+    text: "A proper commissioning record — output verification, interlock testing, and sign-off against the manufacturer's protocol — is the reference document biomedical engineering will rely on for every subsequent service visit.",
   },
   {
     type: "p",
