@@ -461,7 +461,7 @@ export function BeyondEquipment() {
                     ))}
                   </motion.ul>
 
-                  {/* Hospital Outcome — the emotional anchor */}
+                  {/* Hospital Outcome �� the emotional anchor */}
                   <motion.div
                     variants={panelItem}
                     className="mt-7 rounded-xl border border-primary/15 bg-primary/[0.035] px-5 py-4"
