@@ -668,7 +668,7 @@ export const PROSTATE_MRI_MULTIPARAMETRIC_GUIDE_CONTENT: ContentBlock[] = [
         title: "Medical societies",
         items: [
           { label: "European Society of Radiology (ESR) and European Society of Urogenital Radiology (ESUR) — imaging quality and referral guidance." },
-          { label: "Radiological Society of North America (RSNA) ��� clinical MRI and prostate imaging education material." },
+          { label: "Radiological Society of North America (RSNA) — clinical MRI and prostate imaging education material." },
           { label: "International Society for Magnetic Resonance in Medicine (ISMRM) — MR physics and sequence optimisation resources." },
         ],
       },
