@@ -342,7 +342,7 @@ export const CATH_LAB_MAINTENANCE_CONTENT: ContentBlock[] = [
         title: "Equipment and asset management standards",
         items: [
           { label: "IEC 60601 series — medical electrical equipment safety and performance", url: "https://www.iec.ch" },
-          { label: "WHO �� medical device management and maintenance guidance", url: "https://www.who.int" },
+          { label: "WHO — medical device management and maintenance guidance", url: "https://www.who.int" },
           { label: "ISO 55000 series — asset management", url: "https://www.iso.org" },
         ],
       },

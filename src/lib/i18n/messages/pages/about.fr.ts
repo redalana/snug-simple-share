@@ -103,7 +103,7 @@ export const aboutFr: typeof aboutEn = {
       "5": { title: "Blocs opératoires", desc: "Tables d'opération, éclairages chirurgicaux, appareils d'anesthésie, bistouris électriques et intégration du bloc — installés selon l'agencement et les flux de l'hôpital." },
       "6": { title: "Néonatologie (USIN)", desc: "Incubateurs, tables chauffantes, photothérapie, moniteurs et ventilateurs néonatals pour les soins intensifs néonatals — mis en service selon les normes de sécurité néonatale." },
       "7": { title: "Salles d'accouchement", desc: "Lits d'accouchement, moniteurs fœtaux, unités de réanimation et tables chauffantes pour le travail et l'accouchement — prêts pour une prise en charge immédiate de la mère et du nouveau-né." },
-      "8": { title: "Services centraux de stérilisation", desc: "Autoclaves, laveurs-désinfecteurs et équipements de flux pour la stérilisation centrale ��� installés, validés et documentés selon les normes de stérilisation." },
+      "8": { title: "Services centraux de stérilisation", desc: "Autoclaves, laveurs-désinfecteurs et équipements de flux pour la stérilisation centrale — installés, validés et documentés selon les normes de stérilisation." },
       "9": { title: "Consultations externes", desc: "Équipements d'examen, de diagnostic et de petits actes pour les consultations externes et les cliniques privées, avec formation à l'utilisation quotidienne." },
     },
   },

@@ -288,7 +288,7 @@ export function Header() {
                 );
               })}
 
-              {/* All Brands — collapsible accordion, closed by default */}
+              {/* All Brands ��� collapsible accordion, closed by default */}
               <div className="border-b border-border/60 last:border-0">
                 <button
                   type="button"
