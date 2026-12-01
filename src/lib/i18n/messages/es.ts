@@ -515,7 +515,7 @@ export const es: Messages = {
     sending: "Enviando…",
     phone: {
       selected: (name: string, dial: string) => `País seleccionado: ${name} (+${dial}). Cambiar país`,
-      detectingAria: "Detectando su pa��s. Elegir prefijo",
+      detectingAria: "Detectando su país. Elegir prefijo",
       choose: "Elegir prefijo",
       code: "Prefijo",
       search: "Buscar país, código o +prefijo",
