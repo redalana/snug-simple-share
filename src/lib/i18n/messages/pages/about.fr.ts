@@ -72,7 +72,7 @@ export const aboutFr: typeof aboutEn = {
       "4": { title: "Maintenance corrective", desc: "En cas de panne, nos ingénieurs diagnostiquent, fournissent des pièces détachées certifiées depuis notre stock régional et rétablissent rapidement le fonctionnement — avec une analyse des causes et un rapport correctif pour que la même panne ne se reproduise pas." },
       "5": { title: "Formation clinique", desc: "Des programmes de formation structurés sur site pour manipulateurs, ingénieurs biomédicaux, infirmiers et cliniciens. La formation s'appuie sur les protocoles et des mises en situation, et se poursuit après la mise en service pour que les services restent autonomes malgré la rotation du personnel." },
       "6": { title: "Support technique", desc: "Un diagnostic à distance 24 h/24 et 7 j/7 associé à une intervention rapide sur site par des ingénieurs basés dans la région. Premier niveau de tri, escalade vers l'ingénierie du fabricant et engagements de niveau de service clairs pour chaque client sous contrat." },
-      "7": { title: "Planification hospitalière", desc: "Nous aidons les hôpitaux à planifier de nouveaux services — plans des salles, listes d'��quipements, exigences électriques et CVC, cartographie des flux et livraison par phases — pour que le service fonctionne cliniquement dès le premier jour." },
+      "7": { title: "Planification hospitalière", desc: "Nous aidons les hôpitaux à planifier de nouveaux services — plans des salles, listes d'équipements, exigences électriques et CVC, cartographie des flux et livraison par phases — pour que le service fonctionne cliniquement dès le premier jour." },
     },
   },
   where: {

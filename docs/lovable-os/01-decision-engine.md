@@ -35,4 +35,4 @@ Never modify a component when a prop or variant will do.
 
 ---
 
-**Next:** [02 — Thinking Engine](./02-thinking-engine.md)
+**Next:** [02 �� Thinking Engine](./02-thinking-engine.md)
