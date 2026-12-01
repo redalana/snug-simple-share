@@ -538,7 +538,7 @@ export const MRI_SCANNER_CONTENT: ContentBlock[] = [
       "Protocol library discipline — a curated, named protocol set reviewed quarterly prevents sequence creep, the most common cause of slot overrun",
       "Slot design — match slot length to protocol families (20-minute brain, 30-minute MSK, 45-minute cardiac) rather than one universal slot",
       "Pre-screening at booking — catching implant and claustrophobia issues before arrival protects the schedule",
-      "Coil availability ��� a damaged coil silently removes an entire exam type from the daily list",
+      "Coil availability — a damaged coil silently removes an entire exam type from the daily list",
       "Room turnaround — prepared patients and two changing cubicles recover several slots per day",
       "Reporting capacity — scanning faster than you can report simply moves the bottleneck",
     ],
