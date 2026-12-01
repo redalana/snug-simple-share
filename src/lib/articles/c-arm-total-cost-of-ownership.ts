@@ -258,7 +258,7 @@ export const C_ARM_TCO_CONTENT: ContentBlock[] = [
       {
         title: "Health technology management",
         items: [
-          { label: "WHO medical device technical series ��� health technology management and costing" },
+          { label: "WHO medical device technical series — health technology management and costing" },
           { label: "National guidance on capital medical equipment replacement planning" },
         ],
       },
