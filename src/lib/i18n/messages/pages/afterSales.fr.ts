@@ -153,7 +153,7 @@ export const afterSalesFr: typeof afterSalesEn = {
       phone: "Veuillez saisir un numéro de téléphone valide.",
       email: "Veuillez saisir une adresse e-mail valide.",
       facility: "Veuillez saisir le nom de votre établissement.",
-      equipment: "Veuillez sélectionner le type d'��quipement.",
+      equipment: "Veuillez sélectionner le type d'équipement.",
       description: "Veuillez décrire le problème (10 caractères minimum).",
     },
     toastFix: "Veuillez corriger les champs signalés.",

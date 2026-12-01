@@ -426,7 +426,7 @@ export const fr: Messages = {
           tab: "Neuroradiologie interventionnelle",
           title: "Neuroradiologie interventionnelle",
           description: "Le traitement endovasculaire des occlusions des gros vaisseaux est réalisé en salle d'angiographie, où l'angiographie cérébrale et la fluoroscopie en temps réel guident la navigation des cathéters et le déploiement des dispositifs. Nous livrons la salle complète — système d'angiographie, mur d'écrans, intégration hémodynamique et radioprotection — installée, mise en service et validée avant le premier cas.",
-          highlights: ["Thrombectomie mécanique", "Angiographie cérébrale", "Intervention neurovasculaire", "Guidage par fluoroscopie en temps réel", "Intégration hémodynamique", "Radioprotection", "Fourniture de consommables et de dispositifs"],
+          highlights: ["Thrombectomie mécanique", "Angiographie cérébrale", "Intervention neurovasculaire", "Guidage par fluoroscopie en temps réel", "Int��gration hémodynamique", "Radioprotection", "Fourniture de consommables et de dispositifs"],
           note: "La mise en service comprend la vérification de la dose, une répétition du flux de travail avec l'équipe interventionnelle et une remise documentée pour les dossiers d'achat et d'accréditation.",
           cta: "Découvrir la neuro-intervention",
           alt: "Salle de cathétérisme interventionnel avec système d'angiographie préparée pour une procédure neurovasculaire",
