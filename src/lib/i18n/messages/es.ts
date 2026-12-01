@@ -764,7 +764,7 @@ export const es: Messages = {
       },
       "/programs/interventional-neurology": {
         headline: "Conozca programas de neurología intervencionista",
-        lead: "las salas de neurolog��a intervencionista",
+        lead: "las salas de neurología intervencionista",
         specialistsLabel: "Conozca a nuestros especialistas de aplicaciones",
         specialistsHighlight: "especialistas de aplicaciones",
         workflowLabel: "Observe flujos de trabajo en salas intervencionistas",

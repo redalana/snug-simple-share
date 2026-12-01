@@ -360,7 +360,7 @@ export const fr: Messages = {
           title: "Lithotripsie (LEC)",
           desc: "Systèmes non invasifs de lithotripsie extracorporelle par ondes de choc pour un traitement efficace des calculs rénaux avec une récupération minimale.",
           capabilities: ["Thérapie non invasive par ondes de choc", "Ciblage précis des calculs", "Temps de récupération réduit"],
-          meta: ["Calculs rénaux • Calculs urétéraux", "Centres d'urologie • Hôpitaux", "Installation • Formation • Support"],
+          meta: ["Calculs rénaux • Calculs urétéraux", "Centres d'urologie • Hôpitaux", "Installation �� Formation • Support"],
         },
       },
     },
