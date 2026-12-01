@@ -111,7 +111,7 @@ export const es: Messages = {
       website: "Sitio web",
     },
     legal: {
-      aria: "Informaci��n legal",
+      aria: "Información legal",
       privacy: "Política de privacidad",
       terms: "Términos y condiciones",
       faqs: "Preguntas frecuentes",
