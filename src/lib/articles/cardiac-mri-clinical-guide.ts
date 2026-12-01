@@ -595,7 +595,7 @@ export const CARDIAC_MRI_CLINICAL_GUIDE_CONTENT: ContentBlock[] = [
       [
         "Cardiac software licensing",
         "Cine, LGE, T1/T2/T2* mapping, perfusion, flow packages",
-        "Frequently priced as separate optional licences �� confirm what is bundled before signing",
+        "Frequently priced as separate optional licences — confirm what is bundled before signing",
       ],
       [
         "Cardiac coil and gating hardware",
