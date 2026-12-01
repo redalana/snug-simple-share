@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { HubDirectory } from "@/components/site/knowledge/HubDirectory";
 import { hubDirectoryHead } from "@/lib/content/hub-head";
 
-const TITLE = "Service Hubs — Installation, Maintenance & Support | AbuFarha Medical";
+const TITLE = "Service Hubs ��� Installation, Maintenance & Support | AbuFarha Medical";
 const DESCRIPTION =
   "Dedicated service hubs covering installation and commissioning, preventive maintenance, clinical training, spare parts, technical support, remote diagnostics and turnkey projects.";
 
