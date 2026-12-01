@@ -57,7 +57,7 @@ LOVABLE OS is the permanent engineering operating system for this repository. It
 | 14 | [AI Rules](./14-ai-rules.md) | Permanent AI behavior rules | AI |
 | 15 | [Project Memory](./15-project-memory.md) | Framework, brand, exceptions, decisions | Governance |
 | — | [CHANGELOG](./CHANGELOG.md) | Version history + template | Governance |
-| — | [ROADMAP](./ROADMAP.md) | Planned handbook improvements | Governance |
+| ��� | [ROADMAP](./ROADMAP.md) | Planned handbook improvements | Governance |
 | — | [VALIDATION](./VALIDATION.md) | Internal consistency report | Governance |
 
 ---

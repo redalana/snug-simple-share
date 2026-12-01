@@ -57,7 +57,7 @@ export function Breadcrumbs({
   items?: Crumb[];
   className?: string;
   /**
-   * "bar" ��� the full-width bar used on standalone pages.
+   * "bar" — the full-width bar used on standalone pages.
    * "inline" — bare inline trail used inside page heroes (no chrome),
    * matching the markup previously duplicated across pages.
    */
