@@ -832,7 +832,7 @@ export const MEDICAL_TOPICS: Record<string, MedicalTopic> = {
     ],
     takeaways: [
       "Uptime is a strategic asset — not a maintenance line item.",
-      "Preventive service is 10�� cheaper than emergency repair.",
+      "Preventive service is 10× cheaper than emergency repair.",
       "OEM-grade parts and trained engineers protect clinical value.",
     ],
     relatedTech: ["Biomedical engineering", "Applications training", "Equipment modernization"],
