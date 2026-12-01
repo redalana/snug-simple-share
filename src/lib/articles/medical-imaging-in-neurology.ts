@@ -263,7 +263,7 @@ export const MEDICAL_IMAGING_IN_NEUROLOGY_CONTENT: ContentBlock[] = [
   {
     type: "ul",
     items: [
-      "Degenerative disease ��� disc herniation, canal and foraminal stenosis, facet arthropathy — remains the single largest volume driver, and is frequently over-requested relative to its clinical yield without prior conservative management.",
+      "Degenerative disease — disc herniation, canal and foraminal stenosis, facet arthropathy — remains the single largest volume driver, and is frequently over-requested relative to its clinical yield without prior conservative management.",
       "Cord compression and myelopathy require urgent same-day or next-day imaging; a delayed diagnosis of cord compression is one of the recognised causes of avoidable permanent neurological disability.",
       "Inflammatory and demyelinating disease of the cord (including MS-related lesions) requires the same 3D, thin-slice, reproducible protocol discipline described for brain MS imaging.",
       "Infective and neoplastic spine disease (discitis-osteomyelitis, metastatic cord compression, primary cord tumours) needs post-contrast sequences and, often, whole-spine coverage rather than a single segment.",
