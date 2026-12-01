@@ -48,7 +48,7 @@ export const CT_PREVENTIVE_MAINTENANCE_AND_TUBE_LIFE_CONTENT: ContentBlock[] = [
   {
     type: "ul",
     items: [
-      "CT tubes fail because of accumulated thermal stress on the anode and bearing wear in the rotating assembly, not primarily because of calendar age �� a lightly used tube can outlast a heavily used one by years even on an identical scanner model.",
+      "CT tubes fail because of accumulated thermal stress on the anode and bearing wear in the rotating assembly, not primarily because of calendar age — a lightly used tube can outlast a heavily used one by years even on an identical scanner model.",
       "Because CT is frequently the emergency and trauma imaging workhorse of a hospital, unplanned tube failure has an outsized clinical impact compared with an equivalent failure on a less time-critical modality.",
       "Every reputable service contract treats the tube differently from the rest of the system — either through a dedicated tube warranty, a pro-rated replacement formula, or an explicit exclusion — because tube replacement cost is too large and too probabilistic to bury silently inside a flat annual fee.",
     ],

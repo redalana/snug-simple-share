@@ -17,7 +17,7 @@ export const afterSalesEs: typeof afterSalesEn = {
     allOk: "TODOS LOS SISTEMAS OK",
     tiles: [
       { k: "24/7", v: "Soporte técnico" },
-      { k: "5", v: "Ingenieros biomédicos" },
+      { k: "5", v: "Ingenieros biom��dicos" },
       { k: "OEM", v: "Repuestos originales" },
       { k: "Desde 1999", v: "Ingeniería sanitaria" },
     ],

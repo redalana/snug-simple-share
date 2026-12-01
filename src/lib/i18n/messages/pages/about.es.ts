@@ -170,7 +170,7 @@ export const aboutEs: typeof aboutEn = {
       "1": { title: "Garantía de calidad", sub: "Procesos documentados", desc: "Cada intervención se registra en un informe de calidad que se entrega al departamento biomédico, para que el hospital disponga de un historial de ingeniería completo de cada sistema." },
       "2": { title: "Instalación profesional", sub: "Ingenieros certificados", desc: "Izado, trabajos mecánicos y eléctricos y pruebas de aceptación clínica realizados por el equipo de ingeniería propio de AbuFarha, no por subcontratistas." },
       "3": { title: "Seguridad clínica", sub: "La seguridad del paciente, primero", desc: "Pruebas de protección radiológica, seguridad eléctrica y aceptación clínica en cada sistema puesto en marcha, conforme a las normas internacionales." },
-      "4": { title: "Excelencia en ingeniería", sub: "Fiabilidad a largo plazo", desc: "Mantenimiento preventivo, servicio correctivo y soporte de ciclo de vida con un estándar de ingeniería constante: el mismo rigor el primer d��a y el décimo año." },
+      "4": { title: "Excelencia en ingeniería", sub: "Fiabilidad a largo plazo", desc: "Mantenimiento preventivo, servicio correctivo y soporte de ciclo de vida con un estándar de ingeniería constante: el mismo rigor el primer día y el décimo año." },
     },
   },
   numbers: {
