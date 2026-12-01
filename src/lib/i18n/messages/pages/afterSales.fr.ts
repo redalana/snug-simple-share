@@ -41,7 +41,7 @@ export const afterSalesFr: typeof afterSalesEn = {
       { t: "Diagnostic à distance", d: "Dépannage à distance et détection des problèmes en temps réel sur chaque système connecté." },
       { t: "Surveillance prédictive", d: "Télémétrie continue de l'état de chaque appareil installé." },
       { t: "Mises à jour logicielles fabricant", d: "Mises à jour approuvées par le fabricant et aide à la configuration." },
-      { t: "Intervention rapide d'un ingénieur", d: "Des ingénieurs biomédicaux disponibles pour le support critique dans toute la région." },
+      { t: "Intervention rapide d'un ingénieur", d: "Des ingénieurs biom��dicaux disponibles pour le support critique dans toute la région." },
     ],
     statusTitle: "État des équipements en direct",
     updated: "Mis à jour · à l'instant",
