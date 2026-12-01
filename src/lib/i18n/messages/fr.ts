@@ -304,7 +304,7 @@ export const fr: Messages = {
           title: "Systèmes de cathétérisme",
           desc: "Salles de cardiologie interventionnelle avancées, conçues pour la précision, la fiabilité et l'efficacité clinique des hôpitaux modernes.",
           capabilities: ["Imagerie interventionnelle haute résolution", "Intégration optimisée au flux de travail clinique", "Gestion avancée de la dose de rayonnement"],
-          meta: ["Coronaire • Cardiopathie structurelle • Périphérique", "Hôpitaux • Centres de cardiologie", "Installation • Formation • Support"],
+          meta: ["Coronaire �� Cardiopathie structurelle • Périphérique", "Hôpitaux • Centres de cardiologie", "Installation • Formation • Support"],
         },
         mri: {
           nav: "IRM",
