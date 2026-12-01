@@ -63,7 +63,7 @@ export const WHAT_ARE_DES_CONTENT: ContentBlock[] = [
       "The polymer coating controls the rate and duration of drug release and, in many contemporary designs, is intended to be biocompatible or fully absorbed over time.",
       "The anti-proliferative drug suppresses the smooth muscle cell proliferation and neointimal growth that drive in-stent restenosis.",
       "The strut design and thickness influence deliverability, vessel healing and the surface area available for drug elution.",
-      "The delivery system — balloon and catheter ��� determines how the device is advanced and deployed at the lesion site.",
+      "The delivery system — balloon and catheter — determines how the device is advanced and deployed at the lesion site.",
     ],
   },
   {

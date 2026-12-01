@@ -84,7 +84,7 @@ export const MOBILE_XRAY_CONTENT: ContentBlock[] = [
     clinicalInterpretation:
       "Output capability and mobility trade against each other. A lightweight portable is easy to move and inadequate for a large abdomen or a heavily built chest; a motor-driven unit handles the full inpatient range but needs storage space, charging provision and lift access.",
     hospitalRecommendation:
-      "Specify from the actual inpatient examination mix and the physical route — corridor lengths, ramps, lifts and door widths �� rather than from a generic category. A unit that cannot reach the ward it was bought for is a common and expensive procurement error.",
+      "Specify from the actual inpatient examination mix and the physical route — corridor lengths, ramps, lifts and door widths — rather than from a generic category. A unit that cannot reach the ward it was bought for is a common and expensive procurement error.",
   },
   {
     type: "h2",

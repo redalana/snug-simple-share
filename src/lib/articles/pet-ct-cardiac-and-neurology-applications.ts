@@ -226,7 +226,7 @@ export const PET_CT_CARDIAC_NEURO_CONTENT: ContentBlock[] = [
       },
       {
         q: "What does PET viability imaging add over cardiac MRI?",
-        a: "Both are established. PET assesses metabolic viability directly and quantifies the perfusion–metabolism mismatch, and it remains available for patients in whom MRI is difficult �� for example some device recipients or patients unable to tolerate a long MRI examination. The choice is normally made locally according to available expertise and equipment.",
+        a: "Both are established. PET assesses metabolic viability directly and quantifies the perfusion–metabolism mismatch, and it remains available for patients in whom MRI is difficult — for example some device recipients or patients unable to tolerate a long MRI examination. The choice is normally made locally according to available expertise and equipment.",
       },
       {
         q: "Is PET perfusion imaging better than SPECT perfusion?",
