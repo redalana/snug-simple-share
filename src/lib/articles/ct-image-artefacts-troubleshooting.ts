@@ -205,7 +205,7 @@ export const CT_IMAGE_ARTEFACTS_TROUBLESHOOTING_CONTENT: ContentBlock[] = [
     items: [
       "Scan a uniform water or air phantom — a true detector-related ring will appear identically on the phantom with no patient present, which rules out any patient-related explanation",
       "Note whether the ring is a complete circle (single channel error) or a partial arc (intermittent or angle-dependent fault)",
-      "Compare against the scanner's own daily QA air-calibration log ��� most modern systems flag channel drift automatically before it becomes visible on clinical images",
+      "Compare against the scanner's own daily QA air-calibration log — most modern systems flag channel drift automatically before it becomes visible on clinical images",
       "Recalibration (air calibration) resolves many early-stage ring artefacts; persistent rings after recalibration usually indicate a detector element or DAS channel requiring replacement",
     ],
   },
