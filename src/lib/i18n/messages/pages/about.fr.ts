@@ -128,7 +128,7 @@ export const aboutFr: typeof aboutEn = {
     portraitPending: (name: string) => `${name} — portrait à venir`,
     envAlt: (role: string) => `Environnement de travail : ${role}`,
     leaders: {
-      walid: { role: "Fondateur et président-directeur général", bio: "Fondateur d'AbuFarha Medical Supplies. Il dirige depuis 1999 des projets d'équipements médicaux avancés et de santé clés en main en Afrique et au Moyen-Orient.", focus: ["Direction en sant��", "Technologies médicales", "Croissance régionale"] },
+      walid: { role: "Fondateur et président-directeur général", bio: "Fondateur d'AbuFarha Medical Supplies. Il dirige depuis 1999 des projets d'équipements médicaux avancés et de santé clés en main en Afrique et au Moyen-Orient.", focus: ["Direction en santé", "Technologies médicales", "Croissance régionale"] },
       "khalid-s": { role: "Directeur commercial", bio: "Dirige la stratégie commerciale et les partenariats fabricants dans la région, en alignant les besoins des hôpitaux sur les technologies cliniques et les engagements de service à long terme.", focus: ["Stratégie commerciale", "Partenariats fabricants", "Programmes hospitaliers"] },
       anwar: { role: "Directeur médical", bio: "Fait le lien entre les équipes cliniques et d'ingénierie, en conseillant les hôpitaux sur les protocoles, la sécurité et l'intégration des flux pour l'imagerie, la salle de cathétérisme, les soins intensifs et les services de chirurgie.", focus: ["Conseil clinique", "Protocoles médicaux", "Intégration des flux"] },
       issam: { role: "Directeur technique", bio: "Dirige le pôle d'ingénierie biomédicale d'AbuFarha : installation, mise en service et maintenance sur tout le cycle de vie des plateformes d'imagerie avancée et interventionnelles.", focus: ["Ingénierie biomédicale", "Mise en service", "Maintenance sur le cycle de vie"] },
@@ -170,7 +170,7 @@ export const aboutFr: typeof aboutEn = {
       "1": { title: "Assurance qualité", sub: "Processus documentés", desc: "Chaque intervention est consignée dans un rapport qualité remis au service biomédical, afin que l'hôpital dispose d'un historique d'ingénierie complet pour chaque système." },
       "2": { title: "Installation professionnelle", sub: "Ingénieurs certifiés", desc: "Manutention, travaux mécaniques et électriques et essais de réception clinique réalisés par l'équipe d'ingénierie interne d'AbuFarha, et non par des sous-traitants." },
       "3": { title: "Sécurité clinique", sub: "La sécurité du patient d'abord", desc: "Essais de radioprotection, de sécurité électrique et de réception clinique sur chaque système mis en service, conformément aux normes internationales." },
-      "4": { title: "Excellence en ingénierie", sub: "Fiabilité à long terme", desc: "Maintenance préventive, maintenance corrective et support sur tout le cycle de vie, assurés selon un standard d'ingénierie constant — la même rigueur la première année comme la dixième." },
+      "4": { title: "Excellence en ingénierie", sub: "Fiabilit�� à long terme", desc: "Maintenance préventive, maintenance corrective et support sur tout le cycle de vie, assurés selon un standard d'ingénierie constant — la même rigueur la première année comme la dixième." },
     },
   },
   numbers: {

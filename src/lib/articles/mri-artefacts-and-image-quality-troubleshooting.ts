@@ -52,7 +52,7 @@ export const MRI_ARTEFACTS_AND_IMAGE_QUALITY_TROUBLESHOOTING_CONTENT: ContentBlo
     type: "ul",
     items: [
       "The single most valuable diagnostic habit in MRI troubleshooting is asking whether an artefact changes between sequences, coils, patients and days. An artefact present on every patient regardless of protocol points to hardware; one that disappears with a different coil points to that coil; one that only appears with a specific sequence is usually physics, not failure.",
-      "Many artefacts are diagnostically useful rather than purely a nuisance — susceptibility artefact localises microhaemorrhage, chemical shift confirms fat content, and truncation ringing at a vertebral endplate is a well-known mimic that experienced radiologists deliberately screen for rather than being fooled by.",
+      "Many artefacts are diagnostically useful rather than purely a nuisance ��� susceptibility artefact localises microhaemorrhage, chemical shift confirms fat content, and truncation ringing at a vertebral endplate is a well-known mimic that experienced radiologists deliberately screen for rather than being fooled by.",
       "Image quality degradation is rarely sudden and total; it is usually a slow drift — an ageing coil element, a degrading door seal, a slightly warped gradient coil — and a structured QA phantom programme is the only reliable way to catch that drift before a referring clinician does.",
     ],
   },

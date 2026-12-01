@@ -780,7 +780,7 @@ export const es: Messages = {
         workflowLabel: "Observe flujos de trabajo de cuidados críticos",
         workflowHighlight: "flujos de trabajo de cuidados críticos",
         bannerLead: "Apoyamos los cuidados neurocríticos en",
-        bannerBody: "Desde la especificación y la integración hasta la instalación, la formación del personal de enfermería, el mantenimiento preventivo y el suministro de repuestos, AbuFarha respalda cada etapa de su programa de cuidados cr��ticos.",
+        bannerBody: "Desde la especificación y la integración hasta la instalación, la formación del personal de enfermería, el mantenimiento preventivo y el suministro de repuestos, AbuFarha respalda cada etapa de su programa de cuidados críticos.",
       },
       "/programs/rehabilitation": {
         headline: "Conozca programas de rehabilitación",
