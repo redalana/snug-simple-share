@@ -30,7 +30,7 @@ export const aboutEs: typeof aboutEn = {
       "2010": { title: "Crecimiento regional", desc: "Crea una red de ingenieros biomédicos y especialistas de aplicaciones al servicio de hospitales de todo Oriente Medio." },
       "2015": { title: "Grandes proyectos sanitarios llave en mano", desc: "Ejecuta proyectos llave en mano de varios departamentos que abarcan imagen, sala de hemodinámica, UCI, quirófano y esterilización con un único socio responsable." },
       "2020": { title: "Expansión por África y Oriente Medio", desc: "Amplía sus operaciones al norte y este de África y a Asia Central, con equipos permanentes de ingenieros de campo y existencias regionales de repuestos." },
-      Today: { year: "Hoy", title: "Un socio integral de ingeniería sanitaria", desc: "Un socio integral de ingeniería sanitaria: suministro, instalación, puesta en marcha, formación clínica y soporte técnico durante toda la vida útil de los equipos." },
+      Today: { year: "Hoy", title: "Un socio integral de ingeniería sanitaria", desc: "Un socio integral de ingeniería sanitaria: suministro, instalación, puesta en marcha, formación clínica y soporte técnico durante toda la vida ��til de los equipos." },
     },
   },
   bento: {
