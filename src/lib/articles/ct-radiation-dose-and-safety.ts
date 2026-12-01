@@ -259,7 +259,7 @@ export const CT_RADIATION_DOSE_AND_SAFETY_CONTENT: ContentBlock[] = [
   },
   {
     type: "p",
-    text: "Justification is especially important in paediatric CT because the same clinical question can often be answered by ultrasound or MRI without ionising radiation, and a structured, radiologist-led justification step before a paediatric CT request is accepted — rather than automatic acceptance of a referral — is a recognised element of paediatric imaging governance. Sedation avoidance strategies, immobilisation aids and fast acquisition protocols that reduce motion-related repeat scanning are also legitimate dose-reduction measures in this population, since a technically failed first acquisition that requires repetition doubles dose for no diagnostic benefit.",
+    text: "Justification is especially important in paediatric CT because the same clinical question can often be answered by ultrasound or MRI without ionising radiation, and a structured, radiologist-led justification step before a paediatric CT request is accepted �� rather than automatic acceptance of a referral — is a recognised element of paediatric imaging governance. Sedation avoidance strategies, immobilisation aids and fast acquisition protocols that reduce motion-related repeat scanning are also legitimate dose-reduction measures in this population, since a technically failed first acquisition that requires repetition doubles dose for no diagnostic benefit.",
   },
   {
     type: "table",
