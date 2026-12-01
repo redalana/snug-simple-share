@@ -13,7 +13,7 @@ export const afterSalesEs: typeof afterSalesEn = {
     request: "Solicitar servicio",
     emergency: "Soporte de emergencia",
     dashboard: "Panel de servicio",
-    live: "En directo · Centro de operaciones de Am��n",
+    live: "En directo · Centro de operaciones de Amán",
     allOk: "TODOS LOS SISTEMAS OK",
     tiles: [
       { k: "24/7", v: "Soporte técnico" },

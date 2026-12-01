@@ -49,7 +49,7 @@ export const afterSalesFr: typeof afterSalesEn = {
     status: [
       { name: "Systèmes IRM", status: "En ligne", last: "il y a 18 s" },
       { name: "Systèmes CT", status: "Opérationnel", last: "il y a 42 s" },
-      { name: "Salle de cath��térisme", status: "Connecté", last: "il y a 9 s" },
+      { name: "Salle de cathétérisme", status: "Connecté", last: "il y a 9 s" },
       { name: "TEP/CT", status: "Maintenance planifiée", last: "Prochaine : demain" },
     ],
     explore: "Découvrir nos services de support",
