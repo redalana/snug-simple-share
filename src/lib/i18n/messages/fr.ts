@@ -393,7 +393,7 @@ export const fr: Messages = {
       ],
       helpAlt: "Ingénieur de terrain d'AbuFarha disponible pour conseiller sur le choix d'un système",
       helpTitle: "Besoin d'aide pour choisir le bon système médical ?",
-      helpBody: "Nos ingénieurs biomédicaux et d'application vous aident à identifier la technologie la plus adaptée à votre h��pital ou centre de diagnostic — selon l'activité clinique, les conditions du site, les exigences d'installation et le budget.",
+      helpBody: "Nos ingénieurs biomédicaux et d'application vous aident à identifier la technologie la plus adaptée à votre hôpital ou centre de diagnostic — selon l'activité clinique, les conditions du site, les exigences d'installation et le budget.",
       consult: "Demander une consultation",
       team: "Contacter notre équipe",
     },
