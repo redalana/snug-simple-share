@@ -365,7 +365,7 @@ export const MRI_ROOM_PLANNING_AND_SITING_CONTENT: ContentBlock[] = [
     type: "knowledgeBox",
     variant: "did-you-know",
     title: "A field-homogeneity shim is calibrated to its surroundings",
-    text: "The magnet is passively and actively shimmed for homogeneity at commissioning based on the specific steel and ferromagnetic mass distribution around it at that time. Significant new ferromagnetic structures built nearby afterwards ��� an extension, new lift, or car park — can require re-shimming.",
+    text: "The magnet is passively and actively shimmed for homogeneity at commissioning based on the specific steel and ferromagnetic mass distribution around it at that time. Significant new ferromagnetic structures built nearby afterwards — an extension, new lift, or car park — can require re-shimming.",
   },
   {
     type: "h2",

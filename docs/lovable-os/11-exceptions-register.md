@@ -27,7 +27,7 @@ A living record of approved deviations from the handbook. Every entry must justi
 - **Review date:** On next major redesign
 
 ### Category SEO routes
-- **Rule overridden:** [05 �� Architecture / Single Source of Truth](./05-architecture.md#single-source-of-truth) ("Filters never duplicate pages")
+- **Rule overridden:** [05 — Architecture / Single Source of Truth](./05-architecture.md#single-source-of-truth) ("Filters never duplicate pages")
 - **Scope:** `src/routes/products.<category>.tsx` files (e.g. `products.mri-scanners.tsx`)
 - **Reason:** Search engines need discrete indexable pages per category. These routes are **thin views** over `src/lib/products.ts` — they never duplicate data, only present a filtered slice with route-specific SEO metadata.
 - **Approved by:** SEO Lead
