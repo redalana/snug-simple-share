@@ -50,7 +50,7 @@ export const servicesEn = {
         eyebrow: "Technical Support",
         line1: "24/7 Technical Support",
         line2: "& On-Site Response.",
-        desc: "A dedicated service desk, remote diagnostics and priority on-site response — minimizing downtime for every critical system in your department.",
+        desc: "A dedicated service desk, remote diagnostics and priority on-site response �� minimizing downtime for every critical system in your department.",
         cta: "Talk to Support Now",
         highlights: ["24/7 Service Desk", "Remote Diagnostics", "On-Site Response", "Corrective Maintenance"],
       },

@@ -3148,7 +3148,7 @@ const CATEGORY_DEFAULTS: Record<string, CategoryDefaults> = {
     ],
     references: [
       {
-        label: "WHO — Cardiovascular Diseases (CVDs) fact sheet",
+        label: "WHO �� Cardiovascular Diseases (CVDs) fact sheet",
         url: "https://www.who.int/news-room/fact-sheets/detail/cardiovascular-diseases-(cvds)",
       },
       {

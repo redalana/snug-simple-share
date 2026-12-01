@@ -367,7 +367,7 @@ export const CT_IMAGE_ARTEFACTS_TROUBLESHOOTING_CONTENT: ContentBlock[] = [
       ["Metal artefact", "Physics — reducible", "Technologist", "MAR algorithm, kVp/mA adjustment, positioning"],
       ["Motion artefact", "Patient/protocol", "Technologist", "Coaching, immobilisation, gating, faster acquisition"],
       ["Ring artefact", "Hardware fault", "Biomedical engineer", "Detector recalibration or channel replacement"],
-      ["Streak ��� dense anatomy", "Protocol/patient", "Technologist", "AEC, higher mA/kVp, iterative reconstruction"],
+      ["Streak — dense anatomy", "Protocol/patient", "Technologist", "AEC, higher mA/kVp, iterative reconstruction"],
       ["Streak — random/non-reproducible", "Hardware fault", "Biomedical engineer", "DAS/detector channel diagnostics"],
       ["Cone-beam artefact", "Physics — inherent to geometry", "Applications/engineer if asymmetric", "Cone-beam reconstruction algorithm; escalate only if row-specific"],
       ["Partial volume averaging", "Physics — inherent", "Technologist/radiologist", "Thinner slices, reformats, plane selection"],
