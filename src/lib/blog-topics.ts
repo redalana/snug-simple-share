@@ -374,7 +374,7 @@ export const MEDICAL_TOPICS: Record<string, MedicalTopic> = {
   "turnkey-hospital-departments-planning-to-commissioning": {
     subject: "turnkey department delivery",
     overview:
-      "A turnkey department delivery hands over a fully functional clinical space �� planning, civil works, medical equipment, IT integration, staff training and commissioning — under a single accountable partner.",
+      "A turnkey department delivery hands over a fully functional clinical space — planning, civil works, medical equipment, IT integration, staff training and commissioning — under a single accountable partner.",
     medicalBackground:
       "Delivering a modern clinical department is a multidisciplinary project involving architects, biomedical engineers, clinicians, IT, radiation-protection experts and vendors. Fragmented procurement is the leading cause of go-live delays.",
     whyMatters: [
