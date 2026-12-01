@@ -111,7 +111,7 @@ export const PET_CT_RADIOTRACERS_CONTENT: ContentBlock[] = [
       ["Post-treatment inflammation", "Surgery, radiotherapy or ablation causes reactive uptake", "Respect the minimum interval after treatment before response assessment"],
       ["Marrow and splenic uptake", "Growth-factor therapy or chemotherapy recovery", "Document therapy timing; interpret against the treatment record"],
       ["Infection and sarcoid", "Activated immune cells are glucose-avid", "Correlate clinically; consider a non-FDG tracer if the question is oncological"],
-      ["Low-avidity tumours", "Some tumours ��� well-differentiated neuroendocrine, some prostate and renal cancers, mucinous tumours — consume little glucose", "Use a receptor- or antigen-targeted tracer instead"],
+      ["Low-avidity tumours", "Some tumours — well-differentiated neuroendocrine, some prostate and renal cancers, mucinous tumours — consume little glucose", "Use a receptor- or antigen-targeted tracer instead"],
       ["Hyperglycaemia", "Competing glucose reduces tumour uptake", "Reschedule or follow the diabetic protocol"],
     ],
     caption: "Recurring FDG interpretation pitfalls and their remedies.",

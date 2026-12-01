@@ -442,7 +442,7 @@ async function drawOverview(doc: Doc, p: Product, qr: string | null, logo: strin
   const descAll: string[] = doc.splitTextToSize(buildDescription(p), CW);
   const desc =
     descAll.length > 6
-      ? [...descAll.slice(0, 5), `${descAll[5].replace(/\s+\S*$/, "")} …`]
+      ? [...descAll.slice(0, 5), `${descAll[5].replace(/\s+\S*$/, "")} ��`]
       : descAll;
   doc.text(desc, M, y, { lineHeightFactor: 1.4 });
   y += desc.length * 11.2 + 12;
