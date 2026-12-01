@@ -254,7 +254,7 @@ export const CATH_LAB_TCO_CONTENT: ContentBlock[] = [
       "X-ray tube replacement, omitted because the year it falls due is beyond the planning horizon.",
       "Protective garment inspection and replacement, a recurring safety-critical cost.",
       "Continuing competency training beyond the handover training included in the purchase.",
-      "The cost of downtime ��� transfers, cancelled lists and reputational effect — in a single-room service.",
+      "The cost of downtime — transfers, cancelled lists and reputational effect — in a single-room service.",
     ],
   },
   {
