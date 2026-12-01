@@ -492,7 +492,7 @@ export function PortfolioBrowser() {
     ...(query.trim()
       ? [
           {
-            label: `��${query.trim()}”`,
+            label: `“${query.trim()}”`,
             onRemove: () => {
               setQuery("");
               resetPage();
