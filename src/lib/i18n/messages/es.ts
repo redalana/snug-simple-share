@@ -420,7 +420,7 @@ export const es: Messages = {
           highlights: ["Imagen cerebral de alta resolución", "TC de perfusión", "RM de difusión", "Visualización neurovascular", "Optimización de protocolos", "Pruebas de aceptación y control de calidad", "Formación de técnicos"],
           note: "Los especialistas en aplicaciones siguen implicados tras la entrega, ajustando secuencias y protocolos de dosis junto con su equipo de radiología.",
           cta: "Ver neuroimagen",
-          alt: "Equipo de resonancia magnética instalado en un servicio de imagen hospitalario para exploraciones neurológicas",
+          alt: "Equipo de resonancia magn��tica instalado en un servicio de imagen hospitalario para exploraciones neurológicas",
         },
         "interventional-neurology": {
           tab: "Neurointervencionismo",
