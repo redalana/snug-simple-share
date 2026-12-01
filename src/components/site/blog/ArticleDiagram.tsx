@@ -345,7 +345,7 @@ function ScanningProcess() {
         );
       })}
       <Label x={450} y={215} size={12} muted>
-        Protocol discipline at steps 3–5 is the single largest determinant of throughput and image quality.
+        Protocol discipline at steps 3���5 is the single largest determinant of throughput and image quality.
       </Label>
     </>
   );
