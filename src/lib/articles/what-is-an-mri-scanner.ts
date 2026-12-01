@@ -327,7 +327,7 @@ export const MRI_SCANNER_CONTENT: ContentBlock[] = [
   },
   {
     type: "p",
-    text: "Decision guidance: if a single scanner must serve a whole hospital, 1.5T is almost always the correct answer. Choose 3T when a defined, funded clinical programme depends on it ��� a prostate cancer pathway, a stroke and epilepsy neuro service, or a sports-medicine MSK practice. Choose open or low-field as a complement to a main scanner, not a substitute for one.",
+    text: "Decision guidance: if a single scanner must serve a whole hospital, 1.5T is almost always the correct answer. Choose 3T when a defined, funded clinical programme depends on it — a prostate cancer pathway, a stroke and epilepsy neuro service, or a sports-medicine MSK practice. Choose open or low-field as a complement to a main scanner, not a substitute for one.",
   },
   {
     type: "knowledgeBox",
