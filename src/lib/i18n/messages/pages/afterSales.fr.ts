@@ -74,7 +74,7 @@ export const afterSalesFr: typeof afterSalesEn = {
     title2: "Toutes les grandes marques.",
     lead: "Siemens, Philips, GE Healthcare, Canon, Hologic et d'autres — nos ingénieurs sont formés sur l'ensemble des systèmes diagnostiques et interventionnels que nous livrons.",
     view: (name: string) => `Voir ${name} dans notre catalogue`,
-    names: ["Systèmes IRM", "Scanners CT", "Salles de cath��térisme", "TEP / CT", "Échographie", "Systèmes de radiologie", "Mammographie", "Arceaux chirurgicaux"],
+    names: ["Systèmes IRM", "Scanners CT", "Salles de cathétérisme", "TEP / CT", "Échographie", "Systèmes de radiologie", "Mammographie", "Arceaux chirurgicaux"],
   },
   engineering: {
     imgAlt: "Équipe d'ingénierie biomédicale AbuFarha en intervention sur un IRM",

@@ -208,7 +208,7 @@ export const fr: Messages = {
     readiness: {
       eyebrow: "Préparation hospitalière",
       title: "Évaluation de la préparation hospitalière",
-      body: "La plupart des retards d'installation viennent du bâtiment, pas de l'équipement. Vérifiez la préparation de vos locaux, de vos équipes cliniques et de votre organisation avant d'investir, pour que votre nouvelle technologie soit opérationnelle dans les délais.",
+      body: "La plupart des retards d'installation viennent du bâtiment, pas de l'équipement. Vérifiez la préparation de vos locaux, de vos ��quipes cliniques et de votre organisation avant d'investir, pour que votre nouvelle technologie soit opérationnelle dans les délais.",
       start: "Commencer l'évaluation",
     },
     project: {

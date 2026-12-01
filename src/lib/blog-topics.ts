@@ -456,7 +456,7 @@ export const MEDICAL_TOPICS: Record<string, MedicalTopic> = {
       "MRI has become indispensable for neurological, musculoskeletal, oncologic and cardiovascular diagnosis. Because of the high capital cost of new systems, certified refurbished MRI has become a mainstream procurement option worldwide.",
     whyMatters: [
       "MRI capacity is a bottleneck in many health systems.",
-      "New systems can cost USD 1��3M, delaying capacity expansion.",
+      "New systems can cost USD 1–3M, delaying capacity expansion.",
       "Refurbished 1.5T and 3T systems provide clinical parity at 30–60% lower cost.",
       "Total cost of ownership depends on service, coils and helium — not just purchase price.",
     ],
