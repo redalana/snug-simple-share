@@ -80,7 +80,7 @@ export const PET_CT_TCO_CONTENT: ContentBlock[] = [
     type: "knowledgeBox",
     variant: "engineer-note",
     title: "Axial coverage buys time, and time buys patients",
-    text: "Longer axial coverage reduces the number of bed positions needed for a whole-body survey, which shortens each acquisition. Where uptake room capacity is the real limit, that gain is partly wasted — so coverage and room programme should be specified together rather than separately.",
+    text: "Longer axial coverage reduces the number of bed positions needed for a whole-body survey, which shortens each acquisition. Where uptake room capacity is the real limit, that gain is partly wasted ��� so coverage and room programme should be specified together rather than separately.",
   },
   {
     type: "h2",
@@ -184,7 +184,7 @@ export const PET_CT_TCO_CONTENT: ContentBlock[] = [
     type: "table",
     headers: ["Block", "Contents", "Assumption to state explicitly"],
     rows: [
-      ["Year 0 ��� capital", "System, software licences, QA phantoms, installation, training", "Configuration and included licences"],
+      ["Year 0 — capital", "System, software licences, QA phantoms, installation, training", "Configuration and included licences"],
       ["Year 0 — works", "Shielding, uptake rooms, hot lab, decay store, structural works, delivery route, cooling and power", "Design workload used for shielding, cooling redundancy level"],
       ["Year 0 — regulatory", "Licence application, physics design review, acceptance testing", "Licensing duration and its effect on revenue start"],
       ["Years 1-10 — tracer", "Activity ordered per delivery, deliveries per week, transit decay, cancellation loss, tracer mix", "Utilisation ramp by year, not steady state from day one"],
