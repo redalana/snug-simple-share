@@ -105,7 +105,7 @@ export const ESWL_MAINTENANCE_CONTENT: ContentBlock[] = [
     type: "ul",
     items: [
       "Inspect coupling cushions and membranes for wear, deformation and leakage before each treatment list, not only at scheduled service.",
-      "Follow the manufacturer's specification for coupling media and application technique — trapped air is the most common avoidable energy loss.",
+      "Follow the manufacturer's specification for coupling media and application technique ��� trapped air is the most common avoidable energy loss.",
       "Maintain treatment water to specification; dissolved gas and particulate contamination both degrade energy transmission.",
       "Replace source consumables on the specified impulse interval rather than on failure, since drifting output is not visible at the console.",
       "Record every consumable change with date, impulse count and part reference.",
