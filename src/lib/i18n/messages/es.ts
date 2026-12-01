@@ -417,7 +417,7 @@ export const es: Messages = {
           tab: "Neuroimagen",
           title: "Neuroimagen",
           description: "La TC sin contraste, la angio-TC y la TC de perfusión, junto con las secuencias de RM de difusión, se utilizan para distinguir el ictus isquémico del hemorrágico y caracterizar el tejido cerebral afectado antes del tratamiento. Planificación de salas, blindaje, energía y climatización, pruebas de aceptación y optimización de protocolos se entregan como un único paquete de ingeniería para que la calidad de imagen sea reproducible desde el primer paciente.",
-          highlights: ["Imagen cerebral de alta resolución", "TC de perfusión", "RM de difusión", "Visualización neurovascular", "Optimización de protocolos", "Pruebas de aceptación y control de calidad", "Formación de técnicos"],
+          highlights: ["Imagen cerebral de alta resolución", "TC de perfusión", "RM de difusi��n", "Visualización neurovascular", "Optimización de protocolos", "Pruebas de aceptación y control de calidad", "Formación de técnicos"],
           note: "Los especialistas en aplicaciones siguen implicados tras la entrega, ajustando secuencias y protocolos de dosis junto con su equipo de radiología.",
           cta: "Ver neuroimagen",
           alt: "Equipo de resonancia magnética instalado en un servicio de imagen hospitalario para exploraciones neurológicas",
