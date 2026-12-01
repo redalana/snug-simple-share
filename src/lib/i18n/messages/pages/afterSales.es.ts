@@ -88,7 +88,7 @@ export const afterSalesEs: typeof afterSalesEn = {
     features: [
       { t: "Equipo formado en plataformas de fabricantes", d: "Formado en plataformas de Siemens, Philips, GE y Canon." },
       { t: "Procedimientos de fábrica", d: "Cada servicio sigue las especificaciones originales del fabricante." },
-      { t: "Soporte clínico", d: "Formación práctica para técnicos radiólogos y equipos biomédicos." },
+      { t: "Soporte clínico", d: "Formación práctica para técnicos radi��logos y equipos biomédicos." },
     ],
     badges: [
       { k: "24/7", v: "Soporte técnico" },

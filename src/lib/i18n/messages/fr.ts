@@ -141,7 +141,7 @@ export const fr: Messages = {
     marketing: "Marketing",
     marketingDesc: "Contenus et campagnes personnalisés.",
     functional: "Fonctionnels",
-    functionalDesc: "Fonctionnalités et pr��férences avancées.",
+    functionalDesc: "Fonctionnalités et préférences avancées.",
   },
   notFound: {
     title: "Page introuvable",
@@ -673,7 +673,7 @@ export const fr: Messages = {
       "X-Ray": "Radiologie",
       "C-Arm": "Arceau chirurgical",
       Mammography: "Mammographie",
-      Ultrasound: "Échographie",
+      Ultrasound: "��chographie",
       "Operating Room": "Bloc opératoire",
       "Turnkey Project": "Projet clé en main",
       Other: "Autre",
