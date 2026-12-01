@@ -45,7 +45,7 @@ export const CT_IMAGE_ARTEFACTS_TROUBLESHOOTING_CONTENT: ContentBlock[] = [
     id: "overview",
     number: 1,
     text: "Why CT Artefacts Matter",
-    body: "An artefact is any image feature that does not represent the anatomy scanned. In CT, artefacts can mimic disease, obscure real pathology, or simply be a persistent quality complaint — and the corrective action differs sharply depending on the cause.",
+    body: "An artefact is any image feature that does not represent the anatomy scanned. In CT, artefacts can mimic disease, obscure real pathology, or simply be a persistent quality complaint �� and the corrective action differs sharply depending on the cause.",
   },
   {
     type: "ul",

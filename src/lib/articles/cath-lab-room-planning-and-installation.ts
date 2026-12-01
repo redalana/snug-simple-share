@@ -290,7 +290,7 @@ export const CATH_LAB_ROOM_PLANNING_CONTENT: ContentBlock[] = [
       },
       {
         q: "Does a cath lab need a UPS and a generator?",
-        a: "For any lab supporting emergency or unscheduled work, yes. A UPS keeps imaging, monitoring and lighting alive through a supply transfer so a procedure already under way is never left unsupported, while generator backup sustains the room through an extended outage. Local regulations for interventional rooms may mandate specific arrangements — confirm them during design.",
+        a: "For any lab supporting emergency or unscheduled work, yes. A UPS keeps imaging, monitoring and lighting alive through a supply transfer so a procedure already under way is never left unsupported, while generator backup sustains the room through an extended outage. Local regulations for interventional rooms may mandate specific arrangements �� confirm them during design.",
       },
       {
         q: "How long does a cath lab project take from order to first patient?",
