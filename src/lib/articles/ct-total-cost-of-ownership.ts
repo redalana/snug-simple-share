@@ -258,7 +258,7 @@ export const CT_TOTAL_COST_OF_OWNERSHIP_CONTENT: ContentBlock[] = [
     type: "knowledgeBox",
     variant: "planning-tip",
     title: "Ask about upgrade modularity during procurement, not at year five",
-    text: "Whether a specific CT platform supports a mid-life detector, software or slice-count upgrade �� and at what indicative cost — is a legitimate and answerable procurement question. Building this into the initial evaluation avoids discovering, several years into ownership, that the only upgrade path available is a full system replacement.",
+    text: "Whether a specific CT platform supports a mid-life detector, software or slice-count upgrade — and at what indicative cost — is a legitimate and answerable procurement question. Building this into the initial evaluation avoids discovering, several years into ownership, that the only upgrade path available is a full system replacement.",
   },
   {
     type: "h2",

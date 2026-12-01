@@ -135,7 +135,7 @@ export const MRI_HELIUM_AND_CRYOGEN_MANAGEMENT_CONTENT: ContentBlock[] = [
   },
   {
     type: "p",
-    text: "The practical consequence for a facilities team is that boil-off rate is a leading health indicator for the whole cryogenic system. A magnet that is boiling off helium faster than its historical baseline is telling you, well before any alarm triggers, that something in the chain — cold head efficiency, chiller water temperature, vacuum integrity, ambient room temperature ��� has degraded and needs investigation.",
+    text: "The practical consequence for a facilities team is that boil-off rate is a leading health indicator for the whole cryogenic system. A magnet that is boiling off helium faster than its historical baseline is telling you, well before any alarm triggers, that something in the chain — cold head efficiency, chiller water temperature, vacuum integrity, ambient room temperature — has degraded and needs investigation.",
   },
   {
     type: "diagram",
