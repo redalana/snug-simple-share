@@ -146,7 +146,7 @@ export const REGIONS: Region[] = [
   {
     name: "Yemen",
     iso: "YE",
-    flag: "🇾🇪",
+    flag: "🇾����",
     top: "66%",
     left: "58%",
     img: project3,
