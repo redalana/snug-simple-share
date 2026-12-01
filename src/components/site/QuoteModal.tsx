@@ -306,7 +306,7 @@ export function QuoteModal() {
             <div className="grid grid-cols-1 gap-x-7 gap-y-4 md:grid-cols-2 [@media(max-height:800px)]:gap-y-3">
               {/* LEFT COLUMN — identity & contact */}
               <div className="space-y-4 [@media(max-height:800px)]:space-y-3">
-                {/* Full Name �� always rendered, never replaced. */}
+                {/* Full Name — always rendered, never replaced. */}
                 <div>
                   <label htmlFor="qm-name" className={fieldLabel}>
                     {q.fullName}

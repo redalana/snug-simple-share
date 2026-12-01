@@ -169,6 +169,6 @@ export const servicesFr: typeof servicesEn = {
     call: "Appelez-nous",
     whatsapp: "WhatsApp",
     chat: "Discutez avec notre équipe",
-    email: "��crivez-nous",
+    email: "Écrivez-nous",
   },
 };
