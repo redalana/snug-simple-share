@@ -156,7 +156,7 @@ export const turnkeyFr: typeof turnkeyEn = {
     items: [
       { title: "Maintenance préventive", copy: "Une maintenance régulière pour des performances optimales." },
       { title: "Assistance technique 24/7", copy: "Des ingénieurs expérimentés disponibles à toute heure." },
-      { title: "Pièces détach��es", copy: "Des pièces d'origine livrées rapidement dans le monde entier." },
+      { title: "Pièces détachées", copy: "Des pièces d'origine livrées rapidement dans le monde entier." },
       { title: "Formation clinique", copy: "Une formation continue des équipes cliniques et techniques." },
       { title: "Mises à niveau et modernisation", copy: "Des mises à niveau pour garder vos systèmes à la pointe." },
       { title: "Contrats de service", copy: "Des contrats de service flexibles adaptés à vos besoins." },

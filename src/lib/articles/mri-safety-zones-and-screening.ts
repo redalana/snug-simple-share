@@ -210,7 +210,7 @@ export const MRI_SAFETY_ZONES_AND_SCREENING_CONTENT: ContentBlock[] = [
     type: "knowledgeBox",
     variant: "safety-alert",
     title: "Oxygen cylinders are a recurring fatal-incident category",
-    text: "Standard steel oxygen cylinders are among the most frequently implicated objects in fatal MRI projectile events worldwide. Only non-ferromagnetic, MR-Conditional cylinders correctly labelled and dedicated to the MR environment may be brought past Zone III, and they should be physically distinguishable — by colour or tagging — from general-ward cylinders so staff cannot substitute one for the other under pressure.",
+    text: "Standard steel oxygen cylinders are among the most frequently implicated objects in fatal MRI projectile events worldwide. Only non-ferromagnetic, MR-Conditional cylinders correctly labelled and dedicated to the MR environment may be brought past Zone III, and they should be physically distinguishable �� by colour or tagging — from general-ward cylinders so staff cannot substitute one for the other under pressure.",
   },
   {
     type: "callout",
