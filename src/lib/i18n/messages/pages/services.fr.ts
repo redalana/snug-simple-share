@@ -81,7 +81,7 @@ export const servicesFr: typeof servicesEn = {
       {
         title: "Maintenance préventive",
         desc: "Une maintenance planifiée assure la fiabilité de vos équipements et prolonge leur durée de vie.",
-        bullets: ["Inspections régulières", "Contrôle des performances", "Étalonnage", "Essais de sécurité", "Rapports et suivi"],
+        bullets: ["Inspections r��gulières", "Contrôle des performances", "Étalonnage", "Essais de sécurité", "Rapports et suivi"],
       },
       {
         title: "Formation clinique",
