@@ -309,7 +309,7 @@ export const fr: Messages = {
         mri: {
           nav: "IRM",
           title: "Systèmes IRM",
-          desc: "Systèmes de r��sonance magnétique à haut champ offrant un contraste exceptionnel des tissus mous pour un diagnostic non invasif fiable.",
+          desc: "Systèmes de résonance magnétique à haut champ offrant un contraste exceptionnel des tissus mous pour un diagnostic non invasif fiable.",
           capabilities: ["Imagerie haut champ 1,5 T et 3 T", "Protocoles d'acquisition accélérés", "Applications corps entier et neurologiques"],
           meta: ["Neurologie • Musculosquelettique • Oncologie", "Hôpitaux • Centres d'imagerie diagnostique", "Implantation • Mise en service • Support"],
         },
