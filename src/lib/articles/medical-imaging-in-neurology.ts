@@ -532,7 +532,7 @@ export const MEDICAL_IMAGING_IN_NEUROLOGY_CONTENT: ContentBlock[] = [
     items: [
       "Co-locating or closely linking the imaging suite and the neuro-interventional cath lab shortens transfer time more reliably than any single technology upgrade.",
       "A shared, real-time image transfer link between the MRI/CT workstation and the cath lab lets the interventional team review vessel anatomy before the patient even arrives in the room.",
-      "A standing multidisciplinary stroke protocol — pre-agreed activation criteria, a single phone call that mobilises imaging, neurology and the cath lab team simultaneously — removes sequential handover delay.",
+      "A standing multidisciplinary stroke protocol — pre-agreed activation criteria, a single phone call that mobilises imaging, neurology and the cath lab team simultaneously �� removes sequential handover delay.",
       "Biplane angiography systems used for thrombectomy should be maintained and serviced on the same rigorous uptime standard as the imaging equipment feeding the pathway, since a cath lab outage stalls the entire stroke service regardless of imaging performance.",
     ],
   },
