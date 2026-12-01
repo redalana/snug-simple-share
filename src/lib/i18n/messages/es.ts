@@ -627,7 +627,7 @@ export const es: Messages = {
     orgDefault: ["Hospital / empresa", "Nombre del hospital o de la empresa"],
     errOrg: "Introduzca su organización.",
     department: "Servicio",
-    departmentPh: "Radiología, cardiología, biomédica…",
+    departmentPh: "Radiología, cardiolog��a, biomédica…",
     country: "País *",
     selectCountry: "Seleccione un país",
     searchCountry: "Buscar país",
