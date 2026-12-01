@@ -189,7 +189,7 @@ export const aboutEs: typeof aboutEn = {
     eyebrow: "Hablemos",
     title: "Construyamos juntos una mejor",
     titleAccent: "sanidad.",
-    body: "No solo vendemos equipos: nos convertimos en su socio de ingeniería sanitaria a largo plazo. Desde la planificación y la instalación hasta la formación clínica y el soporte técnico durante toda la vida útil, AbuFarha acompaña a su hospital en cada paso.",
+    body: "No solo vendemos equipos: nos convertimos en su socio de ingeniería sanitaria a largo plazo. Desde la planificación y la instalación hasta la formación clínica y el soporte técnico durante toda la vida ��til, AbuFarha acompaña a su hospital en cada paso.",
     ctaEngineer: "Hablar con un ingeniero",
     ctaConsult: "Solicitar una consulta",
     trust: {
