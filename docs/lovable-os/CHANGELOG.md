@@ -14,7 +14,7 @@ Every rule change is recorded here. Use the template at the bottom for new entri
 
 ### Added
 - [11 — Exceptions Register](./11-exceptions-register.md) for approved deviations (JourneyScene3D, category SEO routes, mobile footer accordion).
-- [12 — Glossary](./12-glossary.md) with a canonical terms table.
+- [12 �� Glossary](./12-glossary.md) with a canonical terms table.
 - [13 — Prompts](./13-prompts.md) with reusable mode templates.
 - [14 — AI Rules](./14-ai-rules.md) as a permanent behavior contract.
 - [15 — Project Memory](./15-project-memory.md) as the project fact sheet.

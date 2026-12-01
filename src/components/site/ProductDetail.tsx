@@ -689,7 +689,7 @@ export function ProductDetail({ product, slug }: { product: Product; slug: strin
             ))}
           </div>
 
-          {/* SYSTEM SNAPSHOT �� premium highlight strip */}
+          {/* SYSTEM SNAPSHOT — premium highlight strip */}
           <div className="mt-16 overflow-hidden rounded-3xl border border-border/60 bg-card shadow-[0_20px_50px_-34px_rgba(0,0,0,0.3)]">
             <div className="flex items-center justify-between gap-4 border-b border-border/50 bg-secondary/40 px-7 py-5 lg:px-9">
               <h3 className="font-display text-xl font-bold text-foreground">System Snapshot</h3>

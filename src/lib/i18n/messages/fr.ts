@@ -123,7 +123,7 @@ export const fr: Messages = {
   cookie: {
     region: "Consentement aux cookies",
     title: "Votre vie privée compte pour nous",
-    body: "Nous utilisons des cookies pour améliorer votre exp��rience.",
+    body: "Nous utilisons des cookies pour améliorer votre expérience.",
     privacy: "Politique de confidentialité",
     customize: "Personnaliser",
     reject: "Refuser",
