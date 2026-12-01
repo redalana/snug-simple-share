@@ -100,7 +100,7 @@ function KnowledgeHubsIndex() {
             </h1>
             <p className="mt-4 max-w-3xl text-base leading-relaxed text-muted-foreground">
               Four hub families give every technology, manufacturer, product category and service a
-              dedicated home ��� and connect each published article to all four.
+              dedicated home — and connect each published article to all four.
             </p>
             <Link
               to="/blog"
