@@ -459,7 +459,7 @@ export const MRI_GRADIENT_AND_RF_COIL_SYSTEMS_CONTENT: ContentBlock[] = [
   },
   {
     type: "p",
-    text: "The clinical consequence of coil damage is rarely a hard failure that stops a scan outright; more often it is a partial degradation — one element dropping out, increased noise in part of the field of view, or a localised signal void — that can be mistaken for a patient-related artefact unless the coil itself is tested. This makes routine coil QA, not just reactive troubleshooting after a complaint, the more effective control.",
+    text: "The clinical consequence of coil damage is rarely a hard failure that stops a scan outright; more often it is a partial degradation — one element dropping out, increased noise in part of the field of view, or a localised signal void ��� that can be mistaken for a patient-related artefact unless the coil itself is tested. This makes routine coil QA, not just reactive troubleshooting after a complaint, the more effective control.",
   },
   {
     type: "knowledgeBox",
