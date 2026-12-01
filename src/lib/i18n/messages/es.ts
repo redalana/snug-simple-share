@@ -318,7 +318,7 @@ export const es: Messages = {
           title: "Tomógrafos (TC)",
           desc: "Tomografía computarizada rápida y de alta resolución, diseñada para un alto volumen de pacientes y precisión diagnóstica con baja dosis.",
           capabilities: ["Adquisición multicorte de alta velocidad", "Tecnología de imagen de baja dosis", "Protocolos cardíacos y de trauma"],
-          meta: ["Trauma • Cardiología ��� Oncología", "Hospitales • Servicios de urgencias", "Instalación • Formación • Soporte"],
+          meta: ["Trauma • Cardiología • Oncología", "Hospitales • Servicios de urgencias", "Instalación • Formación • Soporte"],
         },
         "pet-ct": {
           nav: "PET/TC",

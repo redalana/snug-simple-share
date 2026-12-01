@@ -26,7 +26,7 @@ The single authoritative gate for pre-release quality. Runs after [Engineering](
 - [ ] Every icon-only button has `aria-label`
 - [ ] Every image has meaningful `alt` (or `alt=""` if decorative)
 - [ ] Every form field has an associated label
-- [ ] Heading hierarchy is monotonic (H1 → H2 → H3, no skips)
+- [ ] Heading hierarchy is monotonic (H1 → H2 ��� H3, no skips)
 - [ ] Screen reader can navigate every page
 
 ## Performance QA

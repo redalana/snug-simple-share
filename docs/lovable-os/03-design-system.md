@@ -80,7 +80,7 @@ Small / Medium / Large. Defined in tokens. No custom `box-shadow` in components.
 Sections must alternate. Forbidden pattern:
 
 ```
-Cards → Cards ��� Cards → Cards
+Cards → Cards → Cards → Cards
 ```
 
 Preferred pattern:
