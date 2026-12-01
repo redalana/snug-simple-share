@@ -291,7 +291,7 @@ export const C_ARM_RADIATION_SAFETY_CONTENT: ContentBlock[] = [
       },
       {
         q: "Does newer equipment remove the need for technique discipline?",
-        a: "It lowers the dose required for a given image, which is a genuine and substantial benefit. It does not change the physics of scatter or the value of collimation, pulse rate reduction, geometry and distance �� poor technique on modern equipment still produces avoidable dose.",
+        a: "It lowers the dose required for a given image, which is a genuine and substantial benefit. It does not change the physics of scatter or the value of collimation, pulse rate reduction, geometry and distance — poor technique on modern equipment still produces avoidable dose.",
       },
     ],
   },

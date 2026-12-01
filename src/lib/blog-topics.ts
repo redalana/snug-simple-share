@@ -3108,7 +3108,7 @@ export const MEDICAL_TOPICS: Record<string, MedicalTopic> = {
     clinicalTip:
       "Write the clinical brief before meeting any vendor — it prevents the specification from being shaped by whoever presents first.",
     importantNote:
-      "Include a formal after-sales service and training plan in every purchase evaluation — a scanner without service is a liability, not an asset.",
+      "Include a formal after-sales service and training plan in every purchase evaluation �� a scanner without service is a liability, not an asset.",
   },
 };
 

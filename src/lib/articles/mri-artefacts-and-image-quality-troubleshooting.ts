@@ -112,7 +112,7 @@ export const MRI_ARTEFACTS_AND_IMAGE_QUALITY_TROUBLESHOOTING_CONTENT: ContentBlo
   },
   {
     type: "p",
-    text: "Almost every artefact discussed in this guide acts on SNR or CNR in one of three ways: it adds structured or random noise (spike noise, RF leak), it removes true signal (susceptibility dropout, coil failure, shading) or it displaces signal from its correct spatial location (motion, aliasing, chemical shift, gradient nonlinearity). Framing troubleshooting this way — which of the three mechanisms is at work — narrows the list of plausible causes before a single test is run.",
+    text: "Almost every artefact discussed in this guide acts on SNR or CNR in one of three ways: it adds structured or random noise (spike noise, RF leak), it removes true signal (susceptibility dropout, coil failure, shading) or it displaces signal from its correct spatial location (motion, aliasing, chemical shift, gradient nonlinearity). Framing troubleshooting this way — which of the three mechanisms is at work �� narrows the list of plausible causes before a single test is run.",
   },
   {
     type: "knowledgeBox",
