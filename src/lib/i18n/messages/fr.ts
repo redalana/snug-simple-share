@@ -554,7 +554,7 @@ export const fr: Messages = {
     reassurance: ["Réponse habituelle sous un jour ouvré.", "Transmis directement à notre équipe solutions santé.", "Consultation sans engagement."],
     fullName: "Nom complet",
     fullNamePh: "ex. Dr Omar AbuFarha",
-    iAm: "Je suis���",
+    iAm: "Je suis…",
     profilePh: "Sélectionnez votre profil",
     interested: "Je suis intéressé(e) par",
     solutionPh: "Sélectionnez une solution",
