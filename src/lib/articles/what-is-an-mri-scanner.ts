@@ -445,7 +445,7 @@ export const MRI_SCANNER_CONTENT: ContentBlock[] = [
       "Two-stage written screening for every patient and every accompanying person",
       "Ferromagnetic detection at the Zone III/IV threshold",
       "Documented MR-conditional implant verification before scanning",
-      "MR-conditional-only equipment inside Zone IV — monitors, infusion pumps, trolleys, fire extinguishers",
+      "MR-conditional-only equipment inside Zone IV �� monitors, infusion pumps, trolleys, fire extinguishers",
       "SAR monitoring for RF heating and removal of transdermal patches with metallic backing",
       "Hearing protection for every patient and anyone remaining in the room",
       "Quench procedure training, oxygen monitoring in the magnet room and a documented evacuation drill",

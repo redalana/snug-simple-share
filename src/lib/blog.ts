@@ -2476,7 +2476,7 @@ const RAW: Array<
     slug: "medical-imaging-in-oncology",
     title: "Medical Imaging in Oncology",
     metaDescription:
-      "From screening to staging, response and surveillance �� how multi-modality imaging drives modern cancer care.",
+      "From screening to staging, response and surveillance — how multi-modality imaging drives modern cancer care.",
     category: "PET/CT Scanners",
     coverImage: solPetct,
     excerpt:
