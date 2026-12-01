@@ -108,7 +108,7 @@ export const servicesFr: typeof servicesEn = {
   equipment: {
     title: "Équipements pris en charge",
     learnDetails: "Voir les détails",
-    names: ["Systèmes IRM", "Scanners CT", "Salles de cathétérisme", "Systèmes TEP/CT", "Radiologie et fluoroscopie", "Systèmes d'échographie"],
+    names: ["Systèmes IRM", "Scanners CT", "Salles de cath��térisme", "Systèmes TEP/CT", "Radiologie et fluoroscopie", "Systèmes d'échographie"],
     services: ["Installation", "Étalonnage", "Maintenance", "Mises à jour logicielles", "Formation clinique"],
   },
   why: {

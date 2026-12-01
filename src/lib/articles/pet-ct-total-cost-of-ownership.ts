@@ -189,7 +189,7 @@ export const PET_CT_TCO_CONTENT: ContentBlock[] = [
       ["Year 0 — regulatory", "Licence application, physics design review, acceptance testing", "Licensing duration and its effect on revenue start"],
       ["Years 1-10 — tracer", "Activity ordered per delivery, deliveries per week, transit decay, cancellation loss, tracer mix", "Utilisation ramp by year, not steady state from day one"],
       ["Years 1-10 — service", "Contract cost, CT tube provision, chiller maintenance, out-of-scope allowance", "Scope normalised across vendors"],
-      ["Years 1-10 — staffing", "Physician, technologist, radiopharmacy, physics, administrative", "Whether posts are new or reallocated"],
+      ["Years 1-10 ��� staffing", "Physician, technologist, radiopharmacy, physics, administrative", "Whether posts are new or reallocated"],
       ["Years 1-10 — energy and estate", "Continuous power and cooling load, estate recharge", "Local tariff and cooling efficiency"],
       ["Years 1-10 — QA and accreditation", "Physics QA programme, harmonisation or accreditation scheme fees", "Whether serial response reporting is offered"],
       ["Year 5-8 — refresh", "Major software or hardware refresh, tube replacement if excluded", "Support horizon and refresh policy"],

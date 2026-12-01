@@ -740,7 +740,7 @@ function BrandsPage() {
                               <Check className="h-3 w-3" strokeWidth={3} />
                             </span>
                           ) : (
-                            <span className="text-muted-foreground">—</span>
+                            <span className="text-muted-foreground">��</span>
                           )}
                         </td>
                       ))}
