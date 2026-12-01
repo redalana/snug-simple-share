@@ -284,7 +284,7 @@ export const MRI_ARTEFACTS_AND_IMAGE_QUALITY_TROUBLESHOOTING_CONTENT: ContentBlo
   },
   {
     type: "p",
-    text: "The MRI receive chain is exquisitely sensitive — it must detect signals in the microvolt range — which is precisely why the scan room is built as a continuous copper or steel Faraday enclosure. A zipper artefact appears when an external RF source at or near the Larmor frequency penetrates that enclosure and is picked up by the receive coil, appearing as a thin line perpendicular to the frequency-encoding direction at a position corresponding to the interfering frequency.",
+    text: "The MRI receive chain is exquisitely sensitive — it must detect signals in the microvolt range ��� which is precisely why the scan room is built as a continuous copper or steel Faraday enclosure. A zipper artefact appears when an external RF source at or near the Larmor frequency penetrates that enclosure and is picked up by the receive coil, appearing as a thin line perpendicular to the frequency-encoding direction at a position corresponding to the interfering frequency.",
   },
   {
     type: "p",
