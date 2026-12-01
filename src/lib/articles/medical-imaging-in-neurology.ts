@@ -130,7 +130,7 @@ export const MEDICAL_IMAGING_IN_NEUROLOGY_CONTENT: ContentBlock[] = [
     type: "ul",
     items: [
       "A dedicated, protocolised stroke MRI sequence (DWI, ADC, FLAIR, susceptibility-weighted, time-of-flight or contrast angiography, and perfusion where available) should run in under ten minutes on the table.",
-      "The single greatest determinant of a successful hyperacute MRI stroke pathway is not the scanner's field strength but whether the scanner is immediately accessible �� kept clear, staffed and prioritised over routine bookings — at 3 a.m. as reliably as at 3 p.m.",
+      "The single greatest determinant of a successful hyperacute MRI stroke pathway is not the scanner's field strength but whether the scanner is immediately accessible — kept clear, staffed and prioritised over routine bookings — at 3 a.m. as reliably as at 3 p.m.",
       "Stroke mimics (seizure, migraine, functional presentations, hypoglycaemia) are common; a fast, sensitive MRI protocol reduces unnecessary thrombolysis and unnecessary anxiety-driven referrals far more effectively than clinical assessment alone.",
     ],
   },

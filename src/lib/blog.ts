@@ -2386,7 +2386,7 @@ const RAW: Array<
     category: "Imaging Solutions",
     coverImage: solCt,
     excerpt:
-      "The eyes of modern medicine �� and how the right imaging strategy translates directly into better patient outcomes.",
+      "The eyes of modern medicine — and how the right imaging strategy translates directly into better patient outcomes.",
     author: { name: "AbuFarha Medical", role: "Editorial Team" },
     publishedDate: "Jul 1, 2026",
     readingTime: "9 min read",

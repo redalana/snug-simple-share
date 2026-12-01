@@ -478,7 +478,7 @@ export const MRI_SAFETY_ZONES_AND_SCREENING_CONTENT: ContentBlock[] = [
   },
   {
     type: "p",
-    text: "A code-blue response inside Zone IV follows a different sequence from anywhere else in the hospital. The patient is moved, on a non-ferromagnetic MR-Conditional trolley wherever possible, out of Zone IV into a designated resuscitation area in Zone III or beyond before standard advanced life support equipment — defibrillator, oxygen cylinder, crash cart �� is applied. Basic life support (airway management, chest compressions) can and should begin immediately using MR-safe technique while the move is arranged, but full equipment-based resuscitation should not be attempted inside the magnet room with non-conditional devices.",
+    text: "A code-blue response inside Zone IV follows a different sequence from anywhere else in the hospital. The patient is moved, on a non-ferromagnetic MR-Conditional trolley wherever possible, out of Zone IV into a designated resuscitation area in Zone III or beyond before standard advanced life support equipment — defibrillator, oxygen cylinder, crash cart — is applied. Basic life support (airway management, chest compressions) can and should begin immediately using MR-safe technique while the move is arranged, but full equipment-based resuscitation should not be attempted inside the magnet room with non-conditional devices.",
   },
   {
     type: "ul",
