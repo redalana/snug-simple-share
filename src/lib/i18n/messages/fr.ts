@@ -93,7 +93,7 @@ export const fr: Messages = {
       maintenance: "Maintenance préventive",
       spareParts: "Pièces détachées",
       techSupport: "Support technique",
-      about: "�� propos",
+      about: "À propos",
       turnkey: "Clés en main",
       brands: "Marques",
       knowledge: "Ressources",
