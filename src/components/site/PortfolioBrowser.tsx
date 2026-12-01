@@ -758,7 +758,7 @@ export function PortfolioBrowser() {
             <p className="mb-6 text-sm text-muted-foreground">
               Showing{" "}
               <span className="font-bold text-foreground">
-                {rangeStart}��{rangeEnd}
+                {rangeStart}–{rangeEnd}
               </span>{" "}
               of <span className="font-bold text-foreground">{total}</span> Medical Systems
             </p>
