@@ -88,7 +88,7 @@ export const APERTO_INSPIRE_CONTENT: ContentBlock[] = [
     expertCommentary:
       "Open lower-field MRI is a complementary capability, not a substitute for a high-field system in a tertiary imaging department.",
     clinicalInterpretation:
-      "For spine and musculoskeletal outpatient workload — the bulk of many MRI lists — diagnostic adequacy is routinely achievable.",
+      "For spine and musculoskeletal outpatient workload — the bulk of many MRI lists �� diagnostic adequacy is routinely achievable.",
     hospitalRecommendation:
       "Define the referral protocol that routes cases to the open system deliberately, rather than using it as overflow capacity.",
   },

@@ -1,4 +1,4 @@
-# 00 — Constitution
+# 00 ��� Constitution
 
 > Philosophy preserved verbatim from LOVABLE OS v1.0. This section is the ideological source of truth for the entire handbook.
 
