@@ -3,7 +3,7 @@
  *
  * Nodes are `Entity` values (see `./entities.ts`); edges are derived, never
  * authored. Two entities are connected when their normalised facet vectors
- * overlap, and the strength of that overlap — weighted by
+ * overlap, and the strength of that overlap ��� weighted by
  * `RELATION_WEIGHTS` — becomes the edge weight. Content-to-content edges reuse
  * the existing relationship engine (`relevanceScore`) so scoring stays
  * consistent with everything already shipped.

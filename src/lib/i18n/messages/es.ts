@@ -233,7 +233,7 @@ export const es: Messages = {
           eyebrow: "AbuFarha Medical Supplies — Desde 1999",
           title: ["Diseñamos departamentos", "de imagen completos."],
           accent: "De la planificación a la puesta en marcha clínica.",
-          body: "Suministro de equipos, planificación del sitio, instalación, puesta en marcha, formación clínica y soporte técnico a largo plazo — a cargo de un único socio responsable en África y Oriente Medio.",
+          body: "Suministro de equipos, planificación del sitio, instalación, puesta en marcha, formación clínica y soporte t��cnico a largo plazo — a cargo de un único socio responsable en África y Oriente Medio.",
           cta: "Ver productos",
           alt: "Departamento de imagen hospitalario moderno con salas de resonancia y TC visibles desde la zona de lectura y control",
         },
