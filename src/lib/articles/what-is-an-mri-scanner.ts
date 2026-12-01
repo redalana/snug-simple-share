@@ -68,7 +68,7 @@ export const MRI_SCANNER_CONTENT: ContentBlock[] = [
   {
     type: "takeaways",
     items: [
-      "MRI images hydrogen behaviour, not tissue density �� hence unmatched soft-tissue contrast with no ionising radiation.",
+      "MRI images hydrogen behaviour, not tissue density — hence unmatched soft-tissue contrast with no ionising radiation.",
       "1.5T is the right choice for most general hospitals; 3T should be justified by a specific, funded clinical programme.",
       "The magnet is permanently energised, so safety must be architectural — the four-zone access model exists for that reason.",
       "Siting (RF shielding, quench vent, cooling, power quality) is a major and frequently underestimated capital line.",
@@ -574,7 +574,7 @@ export const MRI_SCANNER_CONTENT: ContentBlock[] = [
     id: "installation",
     number: 11,
     text: "Installation and Siting Requirements",
-    body: "MRI has the most demanding siting profile of any routine imaging modality. Planning must begin before architectural drawings are finalised ��� and before a purchase commitment is signed.",
+    body: "MRI has the most demanding siting profile of any routine imaging modality. Planning must begin before architectural drawings are finalised — and before a purchase commitment is signed.",
   },
   {
     type: "requirements",
