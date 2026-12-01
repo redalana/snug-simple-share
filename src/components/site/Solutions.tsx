@@ -116,7 +116,7 @@ const CATEGORIES: Category[] = [
     meta: [
       { label: "Applications", value: "Oncology • Cardiology • Neurology" },
       { label: "Typical Facilities", value: "Cancer Centers • University Hospitals" },
-      { label: "Service", value: "Siting �� Commissioning • Support" },
+      { label: "Service", value: "Siting • Commissioning • Support" },
     ],
   },
   {
