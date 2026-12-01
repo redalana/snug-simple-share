@@ -169,7 +169,7 @@ export const aboutFr: typeof aboutEn = {
       "0": { title: "Normes des fabricants", sub: "Alignement constructeur", desc: "Chaque installation, étalonnage et intervention suit les spécifications du fabricant, avec des ingénieurs formés sur les plateformes exactes qu'ils prennent en charge." },
       "1": { title: "Assurance qualité", sub: "Processus documentés", desc: "Chaque intervention est consignée dans un rapport qualité remis au service biomédical, afin que l'hôpital dispose d'un historique d'ingénierie complet pour chaque système." },
       "2": { title: "Installation professionnelle", sub: "Ingénieurs certifiés", desc: "Manutention, travaux mécaniques et électriques et essais de réception clinique réalisés par l'équipe d'ingénierie interne d'AbuFarha, et non par des sous-traitants." },
-      "3": { title: "Sécurité clinique", sub: "La sécurité du patient d'abord", desc: "Essais de radioprotection, de sécurité électrique et de r��ception clinique sur chaque système mis en service, conformément aux normes internationales." },
+      "3": { title: "Sécurité clinique", sub: "La sécurité du patient d'abord", desc: "Essais de radioprotection, de sécurité électrique et de réception clinique sur chaque système mis en service, conformément aux normes internationales." },
       "4": { title: "Excellence en ingénierie", sub: "Fiabilité à long terme", desc: "Maintenance préventive, maintenance corrective et support sur tout le cycle de vie, assurés selon un standard d'ingénierie constant — la même rigueur la première année comme la dixième." },
     },
   },
