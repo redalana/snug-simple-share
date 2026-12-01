@@ -733,7 +733,7 @@ export const MRI_SCANNER_CONTENT: ContentBlock[] = [
         "Runs continuously, not only during scanning",
       ],
       [
-        "Recurring ��� consumables",
+        "Recurring — consumables",
         "Contrast media, cannulae, linen, hearing protection",
         "Scales with volume",
       ],

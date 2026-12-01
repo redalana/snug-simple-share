@@ -220,7 +220,7 @@ export const C_ARM_RADIATION_SAFETY_CONTENT: ContentBlock[] = [
     type: "ul",
     items: [
       "Declared pregnant staff: local policy should define monitoring arrangements, dose constraints and work adjustment, developed with the radiation protection adviser.",
-      "Paediatric patients: dose reduction measures should be pre-configured as a paediatric mode rather than improvised — grid removal, lowest pulse rate, tight collimation and minimal magnification.",
+      "Paediatric patients: dose reduction measures should be pre-configured as a paediatric mode rather than improvised �� grid removal, lowest pulse rate, tight collimation and minimal magnification.",
       "Pregnant patients requiring emergency intervention: shielding, collimation and technique are documented in a defined protocol so decisions are not made under pressure.",
       "Trainees: supervised operation with explicit competence sign-off, since inexperience typically increases screening time substantially.",
       "Visitors, observers and industry representatives: must be included in the room's protection arrangements and accounted for before exposure.",
