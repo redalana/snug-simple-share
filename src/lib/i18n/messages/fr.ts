@@ -496,7 +496,7 @@ export const fr: Messages = {
         founder: { position: "Fondateur et président-directeur général" },
         operations: { position: "Directeur des opérations techniques" },
         biomedical: { name: "Ingénierie biomédicale", position: "Installation et mise en service" },
-        service: { name: "Ing��nierie de maintenance", position: "Maintenance préventive et corrective" },
+        service: { name: "Ingénierie de maintenance", position: "Maintenance préventive et corrective" },
         support: { name: "Support technique", position: "Diagnostic à distance et formation clinique" },
       },
     },

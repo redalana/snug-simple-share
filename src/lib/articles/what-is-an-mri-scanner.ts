@@ -708,7 +708,7 @@ export const MRI_SCANNER_CONTENT: ContentBlock[] = [
         "Frequently underestimated; can be a large fraction of the scanner price",
       ],
       [
-        "Capital — delivery",
+        "Capital ��� delivery",
         "Rigging, crane, transport, insurance",
         "Highly sensitive to building access",
       ],
