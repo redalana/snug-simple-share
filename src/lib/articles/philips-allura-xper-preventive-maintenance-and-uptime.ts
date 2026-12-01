@@ -242,7 +242,7 @@ export const PHILIPS_ALLURA_PM_CONTENT: ContentBlock[] = [
       {
         title: "Manufacturer documentation",
         items: [
-          { label: "Philips — Allura Xper service and maintenance documentation", url: "https://www.philips.com/healthcare" },
+          { label: "Philips �� Allura Xper service and maintenance documentation", url: "https://www.philips.com/healthcare" },
         ],
       },
     ],

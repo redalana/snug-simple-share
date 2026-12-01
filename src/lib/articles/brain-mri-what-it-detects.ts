@@ -598,7 +598,7 @@ export const BRAIN_MRI_WHAT_IT_DETECTS_CONTENT: ContentBlock[] = [
   },
   {
     type: "p",
-    text: "The clinical value of brain MRI is realised only when protocol, contrast use and reporting are all deliberately aligned to the referring question — a stroke pathway built around a one-click diffusion-and-perfusion protocol, an epilepsy service with dedicated hippocampal sequences, a tumour pathway with perfusion and spectroscopy available when needed. Hospitals that invest in a neuro-capable coil configuration, a disciplined protocol library and a reporting workflow that prioritises time-critical studies convert brain MRI from a generic anatomical test into the diagnostic backbone of neurology, neurosurgery and emergency stroke care.",
+    text: "The clinical value of brain MRI is realised only when protocol, contrast use and reporting are all deliberately aligned to the referring question �� a stroke pathway built around a one-click diffusion-and-perfusion protocol, an epilepsy service with dedicated hippocampal sequences, a tumour pathway with perfusion and spectroscopy available when needed. Hospitals that invest in a neuro-capable coil configuration, a disciplined protocol library and a reporting workflow that prioritises time-critical studies convert brain MRI from a generic anatomical test into the diagnostic backbone of neurology, neurosurgery and emergency stroke care.",
   },
   {
     type: "referenceGroups",

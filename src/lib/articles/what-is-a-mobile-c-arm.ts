@@ -173,7 +173,7 @@ export const WHAT_IS_A_MOBILE_C_ARM_CONTENT: ContentBlock[] = [
     items: [
       "Collimate to the region of interest for every projection; nothing else reduces both patient and scatter dose as effectively.",
       "Use pulsed fluoroscopy at the lowest clinically adequate rate, and use last-image hold instead of continuous screening while planning the next step.",
-      "Keep the detector as close to the patient as possible and the tube as far from the patient as the geometry allows �� this reduces skin dose and improves image quality simultaneously.",
+      "Keep the detector as close to the patient as possible and the tube as far from the patient as the geometry allows — this reduces skin dose and improves image quality simultaneously.",
       "Prefer the under-couch tube position; an over-couch tube substantially increases scatter to the operator's head and neck.",
       "Avoid steep obliquity where possible, since it raises both patient entrance dose and scatter.",
       "Wear correctly fitted lead aprons and thyroid shields, use ceiling-suspended or mobile shields where available, and consider protective eyewear for high-volume interventionalists.",
