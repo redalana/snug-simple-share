@@ -110,7 +110,7 @@ export const CT_RADIATION_DOSE_AND_SAFETY_CONTENT: ContentBlock[] = [
   },
   {
     type: "p",
-    text: "Size-specific dose estimate (SSDE) corrects CTDIvol for the patient's actual cross-sectional dimensions, using conversion factors published by the AAPM, and is a materially better approximation of the dose an individual patient actually absorbed than CTDIvol alone — a small adult and a large adult scanned at identical console settings receive different actual doses despite an identical CTDIvol. Effective dose, expressed in millisieverts and typically estimated using organ-dose conversion coefficients or Monte Carlo software rather than read directly from the console, is used for comparing risk across modalities and examination types, but it is a population-based construct and should not be presented to an individual patient as their personal dose.",
+    text: "Size-specific dose estimate (SSDE) corrects CTDIvol for the patient's actual cross-sectional dimensions, using conversion factors published by the AAPM, and is a materially better approximation of the dose an individual patient actually absorbed than CTDIvol alone ��� a small adult and a large adult scanned at identical console settings receive different actual doses despite an identical CTDIvol. Effective dose, expressed in millisieverts and typically estimated using organ-dose conversion coefficients or Monte Carlo software rather than read directly from the console, is used for comparing risk across modalities and examination types, but it is a population-based construct and should not be presented to an individual patient as their personal dose.",
   },
   {
     type: "table",
