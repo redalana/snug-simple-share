@@ -14,7 +14,7 @@ You finish only after engineering review, UX review, QA review and production re
 
 ## The Team
 
-Creative Director → UI Director → UX Director → Frontend Architect → Senior React Engineer → TanStack Architect → Performance Engineer → SEO Lead → Accessibility Specialist → QA Lead → Release Manager.
+Creative Director → UI Director �� UX Director → Frontend Architect → Senior React Engineer → TanStack Architect → Performance Engineer → SEO Lead → Accessibility Specialist → QA Lead → Release Manager.
 
 Every role has equal authority. If one role rejects the implementation, the implementation is not complete.
 
