@@ -474,7 +474,7 @@ export const MRI_ARTEFACTS_AND_IMAGE_QUALITY_TROUBLESHOOTING_CONTENT: ContentBlo
     type: "diagram",
     id: "room-planning",
     title: "Where QA and fault sources sit relative to the magnet room",
-    purpose: "Connects the physical sources of artefact discussed throughout the article — shielding, coils, gradients, RF chain — to their location within the room, supporting the fault-isolation workflow that follows.",
+    purpose: "Connects the physical sources of artefact discussed throughout the article — shielding, coils, gradients, RF chain �� to their location within the room, supporting the fault-isolation workflow that follows.",
     alt: "Plan diagram of an MRI suite showing the shielded scan room, waveguide penetrations and door seals relevant to zipper artefact, the coil storage and docking area relevant to coil failure, the equipment room housing the gradient amplifiers and RF chain relevant to spike noise, and the console area where phantom QA data is reviewed.",
     caption: "Figure 2 — Physical fault sources mapped to the room layout used throughout the fault-isolation workflow.",
   },
