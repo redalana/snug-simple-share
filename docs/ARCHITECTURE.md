@@ -17,7 +17,7 @@ src/
   components/site/  product-specific components, grouped per page folder
   components/ui/    shadcn primitives (library surface, not all in use)
   lib/              data + framework-agnostic helpers (blog, seo, products)
-  config/           companyFacts.ts — single source of truth for company data
+  config/           companyFacts.ts ��� single source of truth for company data
   styles.css        Tailwind entry + @theme inline mapping
   styles/tokens/    design tokens (see DESIGN-SYSTEM.md)
   assets/           bundled images
