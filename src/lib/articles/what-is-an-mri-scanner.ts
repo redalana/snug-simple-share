@@ -924,7 +924,7 @@ export const MRI_SCANNER_CONTENT: ContentBlock[] = [
       },
       {
         q: "How long does an MRI scanner last?",
-        a: "Typically 10–15 years of clinical service, extendable with refurbishment, coil replacement and software upgrades — provided cooling and power infrastructure have been reliable.",
+        a: "Typically 10–15 years of clinical service, extendable with refurbishment, coil replacement and software upgrades �� provided cooling and power infrastructure have been reliable.",
       },
       {
         q: "What is the difference between open MRI and closed MRI?",
