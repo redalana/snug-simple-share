@@ -2357,7 +2357,7 @@ export const MEDICAL_TOPICS: Record<string, MedicalTopic> = {
       "Interventional radiology",
     ],
     clinicalTip:
-      "Locate the CT scanner adjacent to the resuscitation bay ��� every meter reduces time-to-diagnosis in the critically injured.",
+      "Locate the CT scanner adjacent to the resuscitation bay — every meter reduces time-to-diagnosis in the critically injured.",
   },
 
   "interventional-radiology-minimally-invasive": {

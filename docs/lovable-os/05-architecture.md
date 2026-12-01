@@ -26,7 +26,7 @@ src/
   integrations/    → Supabase clients (browser + server)
   styles.css       → Tailwind v4 + design tokens
   router.tsx       → router bootstrap
-  start.ts         → client entry, middleware
+  start.ts         �� client entry, middleware
   server.ts        → server entry
 ```
 

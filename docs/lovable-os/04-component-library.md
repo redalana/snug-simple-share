@@ -139,4 +139,4 @@ If any answer is no — redesign.
 
 ---
 
-**Next:** [05 — Architecture (TanStack Start)](./05-architecture.md)
+**Next:** [05 �� Architecture (TanStack Start)](./05-architecture.md)

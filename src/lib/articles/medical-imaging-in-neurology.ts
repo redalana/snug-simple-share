@@ -514,7 +514,7 @@ export const MEDICAL_IMAGING_IN_NEUROLOGY_CONTENT: ContentBlock[] = [
     type: "callout",
     variant: "note",
     title: "AbuFarha Medical's role",
-    text: "AbuFarha Medical supplies, installs, commissions, trains and services MRI, CT and related diagnostic imaging equipment ��� supporting hospitals in building an integrated neuroimaging pathway across modalities. AbuFarha does not construct hospital buildings; siting and construction remain the responsibility of the hospital's own architectural and construction partners.",
+    text: "AbuFarha Medical supplies, installs, commissions, trains and services MRI, CT and related diagnostic imaging equipment — supporting hospitals in building an integrated neuroimaging pathway across modalities. AbuFarha does not construct hospital buildings; siting and construction remain the responsibility of the hospital's own architectural and construction partners.",
   },
   {
     type: "h2",
