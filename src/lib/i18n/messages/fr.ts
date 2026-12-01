@@ -145,7 +145,7 @@ export const fr: Messages = {
   },
   notFound: {
     title: "Page introuvable",
-    body: "La page que vous recherchez n'existe pas, a été d��placée ou est momentanément indisponible. Effectuez une recherche dans notre catalogue ou revenez à l'accueil.",
+    body: "La page que vous recherchez n'existe pas, a été déplacée ou est momentanément indisponible. Effectuez une recherche dans notre catalogue ou revenez à l'accueil.",
     placeholder: "Rechercher un équipement médical…",
     aria: "Rechercher un équipement médical",
     goHome: "Retour à l'accueil",
