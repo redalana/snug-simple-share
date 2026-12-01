@@ -363,7 +363,7 @@ export const MRI_HELIUM_AND_CRYOGEN_MANAGEMENT_CONTENT: ContentBlock[] = [
   {
     type: "knowledgeBox",
     variant: "procurement",
-    title: "Quench cost exposure �� what to ask your insurer and service provider",
+    title: "Quench cost exposure — what to ask your insurer and service provider",
     items: [
       "Does the service contract cover full quench recovery cost, or only preventive maintenance and reactive parts?",
       "Is helium refill priced at contract signature or at market rate at the time of the event?",
