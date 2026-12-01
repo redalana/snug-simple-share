@@ -80,7 +80,7 @@ export const PET_CT_TCO_CONTENT: ContentBlock[] = [
     type: "knowledgeBox",
     variant: "engineer-note",
     title: "Axial coverage buys time, and time buys patients",
-    text: "Longer axial coverage reduces the number of bed positions needed for a whole-body survey, which shortens each acquisition. Where uptake room capacity is the real limit, that gain is partly wasted ��� so coverage and room programme should be specified together rather than separately.",
+    text: "Longer axial coverage reduces the number of bed positions needed for a whole-body survey, which shortens each acquisition. Where uptake room capacity is the real limit, that gain is partly wasted — so coverage and room programme should be specified together rather than separately.",
   },
   {
     type: "h2",
