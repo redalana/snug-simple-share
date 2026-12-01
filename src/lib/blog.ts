@@ -1886,7 +1886,7 @@ const RAW: Array<
     title: "MRI Gradient and RF Coil Systems: What Really Drives Image Quality",
     seoTitle: "MRI Gradients & RF Coils: What Really Drives Image Quality",
     metaDescription:
-      "Gradient amplitude, slew rate, duty cycle and RF coil channel counts explained �� and how these specifications translate into real clinical image quality.",
+      "Gradient amplitude, slew rate, duty cycle and RF coil channel counts explained — and how these specifications translate into real clinical image quality.",
     category: "MRI Scanners",
     coverImage: solMri,
     excerpt:

@@ -217,7 +217,7 @@ export const fr: Messages = {
       viewAll: "Voir tous les projets",
       badge: "Projet phare",
       location: "Riyad, Arabie saoudite",
-      body: "Salle de cathétérisme Philips Allura Xper FD10 ��� fourniture, installation et mise en service complètes livrées dans les délais, avec remise technique biomédicale complète et formation aux applications cliniques.",
+      body: "Salle de cathétérisme Philips Allura Xper FD10 — fourniture, installation et mise en service complètes livrées dans les délais, avec remise technique biomédicale complète et formation aux applications cliniques.",
       tagCath: "Salle de cathétérisme",
       tagTurnkey: "Installation clé en main",
       viewCase: "Voir l'étude de cas",
