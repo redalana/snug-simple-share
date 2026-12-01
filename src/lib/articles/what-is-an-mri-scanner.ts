@@ -818,7 +818,7 @@ export const MRI_SCANNER_CONTENT: ContentBlock[] = [
     type: "knowledgeBox",
     variant: "expert-recommendation",
     title: "Sequence the investment, do not stack it",
-    text: "For a hospital building cross-sectional imaging capability from a low base, the most defensible order is CT first for emergency and trauma cover, then 1.5T MRI for definitive soft-tissue diagnosis, then modality depth — a second CT, wide-bore or low-field MRI, or PET/CT — once referral volumes and reporting capacity are proven. Building depth before reporting capacity simply relocates the bottleneck.",
+    text: "For a hospital building cross-sectional imaging capability from a low base, the most defensible order is CT first for emergency and trauma cover, then 1.5T MRI for definitive soft-tissue diagnosis, then modality depth — a second CT, wide-bore or low-field MRI, or PET/CT �� once referral volumes and reporting capacity are proven. Building depth before reporting capacity simply relocates the bottleneck.",
   },
   {
     type: "p",

@@ -114,7 +114,7 @@ export const MRI_INSTALLATION_AND_COMMISSIONING_CONTENT: ContentBlock[] = [
     rows: [
       ["Pre-installation survey and room design", "2–4 weeks", "Access to as-built drawings and a site visit"],
       ["Civil works: shielding, floor reinforcement, power, HVAC", "6–14 weeks", "Longest and most variable phase; often the true critical path"],
-      ["Manufacturing, shipping and customs clearance", "8��16 weeks", "Runs in parallel with civil works when planned correctly"],
+      ["Manufacturing, shipping and customs clearance", "8–16 weeks", "Runs in parallel with civil works when planned correctly"],
       ["Delivery, rigging and magnet placement", "1–3 days", "Verified route, crane access and floor loading"],
       ["Ramping", "1–2 days", "Cryogen delivery and cold-head stabilisation"],
       ["Shimming (passive and active)", "2–5 days", "Stable ambient conditions and completed room closure"],
