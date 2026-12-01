@@ -480,7 +480,7 @@ function SafetyZones() {
   const zones = [
     { r: 170, label: "Zone I — public access", tone: "fill-secondary" },
     { r: 132, label: "Zone II — screening", tone: "fill-secondary" },
-    { r: 94, label: "Zone III — controlled", tone: "fill-primary/8" },
+    { r: 94, label: "Zone III �� controlled", tone: "fill-primary/8" },
     { r: 54, label: "Zone IV — magnet room", tone: "fill-primary/15" },
   ];
   return (

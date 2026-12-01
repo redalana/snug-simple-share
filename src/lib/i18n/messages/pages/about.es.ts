@@ -158,7 +158,7 @@ export const aboutEs: typeof aboutEn = {
       "2": { title: "Instalación y puesta en marcha", desc: "Nuestros ingenieros propios instalan y ponen en marcha cada sistema según las normas de los fabricantes, con un informe de aceptación documentado que se entrega en la puesta en marcha." },
       "3": { title: "Formación clínica", desc: "Nuestros especialistas de aplicaciones forman a técnicos de radiología, tecnólogos, personal de enfermería y clínicos en protocolos y uso diario seguro, in situ y tras la puesta en marcha." },
       "4": { title: "Mantenimiento preventivo", desc: "Un mantenimiento preventivo programado y alineado con los fabricantes mantiene los sistemas dentro de las tolerancias del fabricante y prolonga la vida útil de los equipos." },
-      "5": { title: "Soporte técnico a largo plazo", desc: "Diagnóstico remoto 24/7, ingenieros de campo regionales y existencias de repuestos: respuesta rápida dondequiera que esté el hospital." },
+      "5": { title: "Soporte técnico a largo plazo", desc: "Diagn��stico remoto 24/7, ingenieros de campo regionales y existencias de repuestos: respuesta rápida dondequiera que esté el hospital." },
       "6": { title: "Normas de los fabricantes", desc: "Cada instalación, calibración e intervención sigue las especificaciones del fabricante y es totalmente trazable y documentada." },
     },
   },
