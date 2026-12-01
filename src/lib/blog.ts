@@ -2636,7 +2636,7 @@ const RAW: Array<
     category: "Lithotripsy Systems",
     coverImage: solEswl,
     excerpt:
-      "A tight focus and low skin pressure ��� earned by localisation accuracy and coupling discipline.",
+      "A tight focus and low skin pressure — earned by localisation accuracy and coupling discipline.",
     author: { name: "AbuFarha Clinical & Biomedical Editorial Board", role: "Editorial Team" },
     publishedDate: "July 31, 2026",
     lastUpdated: "July 31, 2026",
