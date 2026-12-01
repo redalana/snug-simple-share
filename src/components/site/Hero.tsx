@@ -61,7 +61,7 @@ const SLIDES: Slide[] = [
     eyebrow: "Computed Tomography",
     title: ["Every CT Scan Starts", "With Correct Installation."],
     accent: "We Own That Step.",
-    body: "Site planning, power and cooling, gantry installation, dose calibration and radiographer training ��� CT rooms that hold their image quality years after handover.",
+    body: "Site planning, power and cooling, gantry installation, dose calibration and radiographer training — CT rooms that hold their image quality years after handover.",
     primary: { label: "Explore CT Scanners", href: "/products/ct-scanners" },
     image: heroCt,
     alt: "Complete hospital CT suite showing the full gantry, patient table and control window with a biomedical engineer at the system",

@@ -293,7 +293,7 @@ export const fr: Messages = {
       title: "Des technologies médicales avancées pour chaque spécialité",
       viewAll: "Voir toutes les catégories",
       scrollLeft: "Faire défiler les catégories vers la gauche",
-      scrollRight: "Faire d��filer les catégories vers la droite",
+      scrollRight: "Faire défiler les catégories vers la droite",
       explore: (name: string) => `Découvrir : ${name}`,
       specialist: "Parler à un spécialiste",
       featured: "Catégorie à la une",
