@@ -70,7 +70,7 @@ export const MRI_SCANNER_CONTENT: ContentBlock[] = [
     items: [
       "MRI images hydrogen behaviour, not tissue density — hence unmatched soft-tissue contrast with no ionising radiation.",
       "1.5T is the right choice for most general hospitals; 3T should be justified by a specific, funded clinical programme.",
-      "The magnet is permanently energised, so safety must be architectural �� the four-zone access model exists for that reason.",
+      "The magnet is permanently energised, so safety must be architectural — the four-zone access model exists for that reason.",
       "Siting (RF shielding, quench vent, cooling, power quality) is a major and frequently underestimated capital line.",
       "Power stability, cooling reliability and coil handling determine uptime more than magnet quality does.",
       "AI reconstruction is now a throughput technology, cutting scan times materially at equivalent image quality.",

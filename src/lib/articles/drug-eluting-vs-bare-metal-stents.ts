@@ -20,7 +20,7 @@ export const DES_VS_BMS_CONTENT: ContentBlock[] = [
     type: "intro",
     paragraphs: [
       "Bare metal stents and drug-eluting stents are both used to hold a coronary artery open after balloon angioplasty, and both remain part of the interventional cardiology device landscape even though drug-eluting stents now account for the majority of implants. AbuFarha Medical supplies drug-eluting stents and cath lab systems and supports interventional programmes in understanding how the two device classes differ so that formulary and case-planning decisions are made on a sound technical basis.",
-      "The two device classes share the same underlying mechanical role — a metallic scaffold that resists elastic recoil of the treated vessel — but differ in the presence of a drug-and-polymer coating and, consequently, in restenosis rates, healing timeline and the antiplatelet therapy that follows implantation. These differences shape which patients and clinical circumstances still favour a bare metal device.",
+      "The two device classes share the same underlying mechanical role — a metallic scaffold that resists elastic recoil of the treated vessel �� but differ in the presence of a drug-and-polymer coating and, consequently, in restenosis rates, healing timeline and the antiplatelet therapy that follows implantation. These differences shape which patients and clinical circumstances still favour a bare metal device.",
       "This article compares the two device classes directly: what distinguishes them mechanically and pharmacologically, how restenosis risk differs, how post-implantation medication needs differ, and what a hospital should consider when deciding whether to retain bare metal stents in its formulary at all.",
     ],
   },
