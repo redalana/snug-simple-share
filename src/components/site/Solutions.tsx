@@ -114,7 +114,7 @@ const CATEGORIES: Category[] = [
       "Quantitative oncology assessment",
     ],
     meta: [
-      { label: "Applications", value: "Oncology • Cardiology • Neurology" },
+      { label: "Applications", value: "Oncology �� Cardiology • Neurology" },
       { label: "Typical Facilities", value: "Cancer Centers • University Hospitals" },
       { label: "Service", value: "Siting • Commissioning • Support" },
     ],
