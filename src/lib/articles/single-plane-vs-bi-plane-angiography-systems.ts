@@ -79,7 +79,7 @@ export const SINGLE_VS_BIPLANE_CONTENT: ContentBlock[] = [
     type: "knowledgeBox",
     variant: "clinical-insight",
     title: "The contrast argument is the quantitative one",
-    text: "In procedures where diagnostic certainty requires two orthogonal projections, single-plane acquisition needs two injections. Bi-plane needs one. For a paediatric or renally impaired patient this is not a convenience ��� it is the difference between completing the case and staging it.",
+    text: "In procedures where diagnostic certainty requires two orthogonal projections, single-plane acquisition needs two injections. Bi-plane needs one. For a paediatric or renally impaired patient this is not a convenience — it is the difference between completing the case and staging it.",
   },
   {
     type: "h2",
