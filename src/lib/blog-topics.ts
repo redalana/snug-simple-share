@@ -112,7 +112,7 @@ export const MEDICAL_TOPICS: Record<string, MedicalTopic> = {
     ],
     patientBenefits: [
       "Minimally invasive — no sternotomy, no cardiopulmonary bypass",
-      "Shorter hospital stay (often 24–48 hours vs. days for surgery)",
+      "Shorter hospital stay (often 24���48 hours vs. days for surgery)",
       "Faster return to work and daily activity",
       "Lower complication and infection risk than open surgery",
     ],

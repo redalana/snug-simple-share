@@ -26,7 +26,7 @@ export const WHAT_IS_A_CATH_LAB_CONTENT: ContentBlock[] = [
     type: "intro",
     paragraphs: [
       "A cardiac catheterization laboratory — universally shortened to cath lab — is a procedure room built around a fixed angiography system: a high-output X-ray tube and flat-panel detector mounted on a motorised C-arm, a patient table designed for interventional access, and a bank of displays showing live fluoroscopy alongside haemodynamic and ECG data. It is where a clinician threads a catheter through the vascular system under X-ray guidance to diagnose and, in the same session, treat disease.",
-      "The defining characteristic of a cath lab is not the imaging equipment on its own. It is the combination of real-time imaging, sterile interventional working conditions, continuous physiological monitoring and immediate access to resuscitation ��� in one room, at any hour. That combination is what allows a patient presenting with a heart attack to go from ambulance door to a reopened coronary artery within an hour.",
+      "The defining characteristic of a cath lab is not the imaging equipment on its own. It is the combination of real-time imaging, sterile interventional working conditions, continuous physiological monitoring and immediate access to resuscitation — in one room, at any hour. That combination is what allows a patient presenting with a heart attack to go from ambulance door to a reopened coronary artery within an hour.",
       "This guide explains what a cath lab is, what happens inside it, what equipment and infrastructure it requires, and what a hospital commits to when it decides to run one.",
     ],
   },
