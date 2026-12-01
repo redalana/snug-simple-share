@@ -165,7 +165,7 @@ export const PIEZOLITH_3000_CONTENT: ContentBlock[] = [
       },
       {
         q: "How does the portable configuration differ clinically?",
-        a: "It does not differ in treatment principle. The differences are logistical — transport, setup, water management at each site and cross-site protocol governance.",
+        a: "It does not differ in treatment principle. The differences are logistical ��� transport, setup, water management at each site and cross-site protocol governance.",
       },
       {
         q: "What should be verified when acquiring a pre-owned Piezolith?",
