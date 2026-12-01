@@ -66,7 +66,7 @@ export const CARDIAC_CT_ANGIOGRAPHY_GUIDE_CONTENT: ContentBlock[] = [
       "A calcium score is frequently obtained before or alongside CCTA and independently informs risk stratification even when it does not change the immediate CCTA protocol.",
       "FFR-CT adds a physiological significance estimate to an anatomical stenosis, extending CCTA's value in intermediate-severity lesions without an additional patient visit.",
       "CAD-RADS gives referrers a standardised, actionable severity and management-pathway language, replacing free-text variability in reporting.",
-      "A credible cardiac CT programme needs more than a fast scanner — dedicated protocols, heart-rate management pathway, CAD-RADS-trained reporting, and a route to FFR-CT or invasive referral.",
+      "A credible cardiac CT programme needs more than a fast scanner ��� dedicated protocols, heart-rate management pathway, CAD-RADS-trained reporting, and a route to FFR-CT or invasive referral.",
     ],
   },
   {
