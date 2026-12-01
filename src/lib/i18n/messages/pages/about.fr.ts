@@ -40,7 +40,7 @@ export const aboutFr: typeof aboutEn = {
     items: {
       eng: { title: "L'ingénierie avant tout", desc: "AbuFarha est une entreprise d'ingénierie qui fournit des équipements médicaux, pas un revendeur. Chaque projet est défini, installé et soutenu par nos propres ingénieurs biomédicaux, de la première visite du site au service sur toute la durée de vie." },
       cert: { title: "Ingénieurs biomédicaux certifiés", desc: "Des ingénieurs terrain formés par les fabricants, avec une expérience pratique des systèmes d'IRM, de scanner, de salle de cathétérisme, d'échographie, de monitorage et de réanimation." },
-      turnkey: { title: "Projets de santé clés en main", desc: "Un partenaire unique et responsable pour la planification, l'achat, l'installation, la mise en service, la formation et la remise de services hospitaliers complets." },
+      turnkey: { title: "Projets de santé cl��s en main", desc: "Un partenaire unique et responsable pour la planification, l'achat, l'installation, la mise en service, la formation et la remise de services hospitaliers complets." },
       partner: { title: "Un partenariat à long terme", desc: "Nous restons engagés bien après la mise en service : maintenance préventive, pièces détachées, reformation clinique et mises à niveau technologiques tout au long du cycle de vie des équipements." },
     },
   },
