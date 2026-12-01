@@ -99,7 +99,7 @@ export const SIEMENS_AXIOM_CONTENT: ContentBlock[] = [
   },
   {
     type: "p",
-    text: "An Axiom Artis room supports diagnostic coronary angiography, percutaneous coronary intervention, peripheral and visceral angiography, and interventional radiology procedures. Suitability for a given service is decided by field of view, table access, dose management capability and the availability of the software options a service actually uses — not by platform name.",
+    text: "An Axiom Artis room supports diagnostic coronary angiography, percutaneous coronary intervention, peripheral and visceral angiography, and interventional radiology procedures. Suitability for a given service is decided by field of view, table access, dose management capability and the availability of the software options a service actually uses ��� not by platform name.",
   },
   {
     type: "knowledgeBox",
