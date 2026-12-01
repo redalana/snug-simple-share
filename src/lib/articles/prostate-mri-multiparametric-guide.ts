@@ -502,7 +502,7 @@ export const PROSTATE_MRI_MULTIPARAMETRIC_GUIDE_CONTENT: ContentBlock[] = [
     items: [
       "Routine phantom-based QA (SNR, geometric distortion, ghosting) catches gradual gradient or coil degradation before it silently erodes DWI quality.",
       "Periodic PI-QUAL audit of a random sample of clinical studies gives an objective, sequence-level check that the protocol is still being delivered as specified in daily practice.",
-      "Outcome correlation — tracking PI-RADS category against eventual biopsy or surveillance pathology — is the single most important long-run quality signal and should feed back into both individual reader training and protocol review.",
+      "Outcome correlation — tracking PI-RADS category against eventual biopsy or surveillance pathology �� is the single most important long-run quality signal and should feed back into both individual reader training and protocol review.",
     ],
   },
   {

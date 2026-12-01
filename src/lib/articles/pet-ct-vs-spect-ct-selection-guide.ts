@@ -55,7 +55,7 @@ export const PET_CT_VS_SPECT_CT_CONTENT: ContentBlock[] = [
     type: "knowledgeBox",
     variant: "engineer-note",
     title: "Collimation is the fundamental difference",
-    text: "A SPECT collimator determines direction by absorbing every photon that does not arrive along an accepted path ��� which means throwing away the overwhelming majority of the signal. PET establishes direction electronically, by timing two photons that arrive together. That single design difference explains PET's higher sensitivity, its shorter acquisitions and its far higher hardware cost.",
+    text: "A SPECT collimator determines direction by absorbing every photon that does not arrive along an accepted path — which means throwing away the overwhelming majority of the signal. PET establishes direction electronically, by timing two photons that arrive together. That single design difference explains PET's higher sensitivity, its shorter acquisitions and its far higher hardware cost.",
   },
   {
     type: "h2",
