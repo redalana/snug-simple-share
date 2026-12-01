@@ -124,7 +124,7 @@ export const SINGLE_VS_BIPLANE_CONTENT: ContentBlock[] = [
       ["Resilience of the service", "Easier to duplicate", "Single point of failure if it is the only room"],
     ],
     caption:
-      "Configuration comparison. Read it as a clinical-mandate decision, not a quality ranking �� a bi-plane system is not a better single-plane system.",
+      "Configuration comparison. Read it as a clinical-mandate decision, not a quality ranking — a bi-plane system is not a better single-plane system.",
   },
   {
     type: "tableInsight",
