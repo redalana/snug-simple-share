@@ -381,7 +381,7 @@ export const CLINICAL_PROGRAMS: ClinicalProgram[] = [
     path: "/programs/rehabilitation",
     name: "Rehabilitation",
     eyebrow: "The Rehabilitation Program",
-    headline: "Recovery Is a Pathway —",
+    headline: "Recovery Is a Pathway ���",
     headlineAccent: "Not a Single Session.",
     intro:
       "Rehabilitation begins early and continues after discharge, with mobility and functional assessment guiding physiotherapy, occupational therapy and structured follow-up for long-term neurological recovery. Therapy rooms must be equipped so assessment, training and follow-up take place with compatible, serviceable technology. Each element below explains one part of that pathway — and how AbuFarha helps hospitals deliver it.",

@@ -233,7 +233,7 @@ export const REFURBISHED_MRI_SCANNERS_GUIDE_CONTENT: ContentBlock[] = [
     id: "safety-zones",
     title: "Why re-ramp risk concentrates at the magnet, not the peripherals",
     purpose: "Illustrates that unlike gradient amplifiers or coils, a superconducting magnet cannot be bench-tested to destruction or non-destructively verified before re-ramp, making its documented history the primary risk indicator.",
-    alt: "Diagram contrasting testable subsystems ��� gradient amplifiers, RF chain, receive coils, cooling system — each shown with a bench-test icon, against the superconducting magnet shown with a documentation icon, indicating that magnet condition is inferred from ramp and quench history rather than direct pre-purchase testing.",
+    alt: "Diagram contrasting testable subsystems — gradient amplifiers, RF chain, receive coils, cooling system — each shown with a bench-test icon, against the superconducting magnet shown with a documentation icon, indicating that magnet condition is inferred from ramp and quench history rather than direct pre-purchase testing.",
     caption: "Figure 2 — Testable subsystems versus the magnet. Only the magnet's condition must be inferred from documented history rather than confirmed by direct bench test.",
   },
   {

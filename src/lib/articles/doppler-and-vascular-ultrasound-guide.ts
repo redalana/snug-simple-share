@@ -175,7 +175,7 @@ export const US_DOPPLER_CONTENT: ContentBlock[] = [
     items: [
       {
         q: "Why does a vessel appear occluded on colour but patent on power Doppler?",
-        a: "Power Doppler is more sensitive to low-amplitude, slow flow and is not angle dependent in the same way. Discrepancy usually means colour settings were suppressing genuine slow flow �� check gain, wall filter, scale and angle before reporting occlusion.",
+        a: "Power Doppler is more sensitive to low-amplitude, slow flow and is not angle dependent in the same way. Discrepancy usually means colour settings were suppressing genuine slow flow — check gain, wall filter, scale and angle before reporting occlusion.",
       },
       {
         q: "Does a higher-frequency probe always give better vascular images?",
