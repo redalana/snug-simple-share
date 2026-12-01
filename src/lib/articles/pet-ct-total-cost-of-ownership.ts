@@ -215,7 +215,7 @@ export const PET_CT_TCO_CONTENT: ContentBlock[] = [
       "Utilisation — the dominant lever. Referral pathway development, oncology multidisciplinary team engagement and realistic list construction beat every discount available at purchase.",
       "Cancellation and no-show control — confirmation calls, transport coordination and same-day standby lists directly reduce wasted dose.",
       "Tracer supply terms — transit time, batch contingency, pricing structure and access to targeted tracers.",
-      "Service scope, not service price — detector cover, CT tube treatment and committed response time.",
+      "Service scope, not service price �� detector cover, CT tube treatment and committed response time.",
       "Uptake room capacity — the cheapest way to raise throughput once the scanner is fast enough.",
       "Cooling resilience — a modest capital item that removes one of the most common causes of lost sessions.",
       "Indication breadth — cardiac and neurology capability keeps the system busy when oncology lists fluctuate.",
