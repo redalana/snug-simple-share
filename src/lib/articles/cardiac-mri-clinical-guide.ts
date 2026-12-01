@@ -64,7 +64,7 @@ export const CARDIAC_MRI_CLINICAL_GUIDE_CONTENT: ContentBlock[] = [
   {
     type: "takeaways",
     items: [
-      "CMR is the reference standard for ventricular volumes, mass and ejection fraction ��� more reproducible than echo for serial follow-up.",
+      "CMR is the reference standard for ventricular volumes, mass and ejection fraction — more reproducible than echo for serial follow-up.",
       "Late gadolinium enhancement and T1/T2 mapping give tissue diagnoses (scar pattern, fibrosis, oedema) that no other single modality provides.",
       "ECG gating quality, not magnet field strength, is usually the first thing that limits a CMR programme's diagnostic yield.",
       "Arrhythmia is the most common reason a cardiac study fails; a documented real-time contingency protocol is essential, not optional.",
