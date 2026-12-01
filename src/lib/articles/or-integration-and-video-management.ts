@@ -1,5 +1,5 @@
 /**
- * Operating Room cluster — "OR Integration and Video Management Systems"
+ * Operating Room cluster ��� "OR Integration and Video Management Systems"
  */
 
 import type { ContentBlock, TocItem } from "../blog";
