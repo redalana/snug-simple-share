@@ -29,7 +29,7 @@ export const Route = createFileRoute("/products/pet-ct-scanners")({
     <CategoryLandingPage
       slug="pet-ct-scanners"
       title="PET/CT Scanners"
-      description="Digital PET/CT systems purpose-built for high-throughput oncology and molecular imaging ��� from site planning and installation to clinical training and lifetime service support."
+      description="Digital PET/CT systems purpose-built for high-throughput oncology and molecular imaging — from site planning and installation to clinical training and lifetime service support."
       productCategories={["PET/CT Scanners"]}
     />
   ),

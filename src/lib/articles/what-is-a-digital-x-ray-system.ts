@@ -70,7 +70,7 @@ export const WHAT_IS_DIGITAL_XRAY_CONTENT: ContentBlock[] = [
     items: [
       "X-rays are produced when high-energy electrons strike a metal anode inside the tube, generating both a continuous spectrum and characteristic radiation.",
       "Tube voltage (kV) determines beam energy and penetration, and therefore image contrast; tube current and time (mAs) determine the number of photons, and therefore image noise.",
-      "Attenuation depends on tissue density, atomic number and thickness ��� bone attenuates far more than soft tissue, and air almost none.",
+      "Attenuation depends on tissue density, atomic number and thickness — bone attenuates far more than soft tissue, and air almost none.",
       "Scattered radiation degrades contrast; grids, collimation and air gaps reduce its contribution to the image.",
       "Filtration removes low-energy photons that would be absorbed in the patient without contributing to the image, lowering skin dose.",
       "The detector converts the transmitted photon pattern into an electrical signal, which is digitised and processed into the displayed radiograph.",

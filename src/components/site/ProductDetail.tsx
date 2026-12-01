@@ -655,7 +655,7 @@ export function ProductDetail({ product, slug }: { product: Product; slug: strin
         </div>
       </nav>
 
-      {/* VALUE BLOCK — Why Choose · Snapshot · Included, unified */}
+      {/* VALUE BLOCK �� Why Choose · Snapshot · Included, unified */}
       <section
         id="features"
         className="border-b border-border/60 bg-gradient-to-b from-white to-secondary/40"
