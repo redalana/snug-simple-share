@@ -220,7 +220,7 @@ export function Header() {
           </div>
         </div>
 
-        {/* Search row — tablet & mobile (homepage) */}
+        {/* Search row �� tablet & mobile (homepage) */}
         {isHome && (
           <div className="border-t border-border/50 xl:hidden">
             <div className="mx-auto max-w-[100rem] px-6 py-3 lg:px-10">
