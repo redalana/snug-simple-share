@@ -230,7 +230,7 @@ export const EQUIPMENT_REPLACEMENT_PLANNING_CONTENT: ContentBlock[] = [
     items: [
       "Assign ownership of the programme to biomedical engineering, with clinical and finance membership on the reviewing group.",
       "Review annually against fresh service data, support notices and clinical requirement changes.",
-      "Record every deviation — replacements deferred, brought forward or removed ��� with the reason, so the programme retains credibility.",
+      "Record every deviation — replacements deferred, brought forward or removed — with the reason, so the programme retains credibility.",
       "Report the previous year's unplanned failures against the programme, which is the most direct measure of whether the model is working.",
       "Report contingency use, and adjust the contingency provision on evidence rather than habit.",
       "Feed post-installation experience back into expected life and lifecycle cost assumptions for the same equipment class.",

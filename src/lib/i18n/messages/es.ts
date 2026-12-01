@@ -750,7 +750,7 @@ export const es: Messages = {
         workflowLabel: "Observe flujos de trabajo integrales de atención del ictus",
         workflowHighlight: "flujos de trabajo integrales de atención del ictus",
         bannerLead: "Ayudamos a los hospitales a crear programas integrales de atención del ictus en",
-        bannerBody: "Desde la planificación y la adquisición hasta la instalación, la formación y el soporte a largo plazo, AbuFarha colabora con los hospitales para ofrecer soluciones sostenibles de atención del ictus.",
+        bannerBody: "Desde la planificación y la adquisición hasta la instalación, la formaci��n y el soporte a largo plazo, AbuFarha colabora con los hospitales para ofrecer soluciones sostenibles de atención del ictus.",
       },
       "/programs/neuro-imaging": {
         headline: "Conozca programas de neuroimagen",

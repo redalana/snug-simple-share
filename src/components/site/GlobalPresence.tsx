@@ -32,7 +32,7 @@ const VISIBLE_PINS: Pin[] = PINS.flatMap((p) => {
   return g ? [{ ...p, x: g.x, y: g.y }] : [];
 });
 
-// Country names that show a static map label — all 10 verified countries.
+// Country names that show a static map label ��� all 10 verified countries.
 const LABELLED = new Set(PINS.map((p) => p.name));
 
 export function GlobalPresence() {
