@@ -56,7 +56,7 @@ export const es: Messages = {
     placeholder: "Buscar productos, marcas o categorías…",
     aria: "Buscar productos, marcas o categorías",
     results: "Resultados de búsqueda",
-    searching: "Buscando…",
+    searching: "Buscando���",
     noResults: (q) => `Sin resultados para «${q}»`,
     hint: "Pruebe con un nombre de producto, fabricante o modelo, por ejemplo «MRI», «Philips» o «FD20».",
     kinds: {

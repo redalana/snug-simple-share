@@ -1,5 +1,5 @@
 /**
- * Refurbished PET/CT scanners — PET/CT cluster (buying).
+ * Refurbished PET/CT scanners ��� PET/CT cluster (buying).
  */
 
 import type { ContentBlock, TocItem } from "../blog";
