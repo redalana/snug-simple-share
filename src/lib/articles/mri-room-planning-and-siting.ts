@@ -359,7 +359,7 @@ export const MRI_ROOM_PLANNING_AND_SITING_CONTENT: ContentBlock[] = [
   },
   {
     type: "p",
-    text: "Separately, a ferrous traffic survey assesses whether moving ferromagnetic masses near the site ��� lifts, trolleys, cars in an adjacent car park, trains — will disturb field homogeneity enough to appear as image artefact, since a magnet's shim is calibrated to the static local environment at commissioning. Sites near vehicle ramps, lift shafts or rail lines warrant this survey explicitly rather than assuming the manufacturer's standard shim tolerance will absorb the disturbance.",
+    text: "Separately, a ferrous traffic survey assesses whether moving ferromagnetic masses near the site — lifts, trolleys, cars in an adjacent car park, trains — will disturb field homogeneity enough to appear as image artefact, since a magnet's shim is calibrated to the static local environment at commissioning. Sites near vehicle ramps, lift shafts or rail lines warrant this survey explicitly rather than assuming the manufacturer's standard shim tolerance will absorb the disturbance.",
   },
   {
     type: "knowledgeBox",

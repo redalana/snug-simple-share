@@ -373,7 +373,7 @@ export const MRI_MAGNET_TYPES_EXPLAINED_CONTENT: ContentBlock[] = [
   {
     type: "tableInsight",
     expertCommentary: "Structural loading and fringe field are frequently assessed separately by different consultants, but they interact: a magnet sited to satisfy the fringe-field boundary may sit directly over a floor that cannot bear its weight, or vice versa, and both constraints must be resolved together in the same site survey.",
-    clinicalInterpretation: "None of these siting differences affect diagnostic image quality directly, but a poorly sited magnet room — undersized quench vent, inadequate floor reinforcement, fringe field encroaching on a neighbouring ward — can delay commissioning by months.",
+    clinicalInterpretation: "None of these siting differences affect diagnostic image quality directly, but a poorly sited magnet room — undersized quench vent, inadequate floor reinforcement, fringe field encroaching on a neighbouring ward �� can delay commissioning by months.",
     hospitalRecommendation: "Commission a joint structural and magnetic site survey before finalising room selection, and require the equipment supplier to sign off on the fringe-field and floor-loading calculations for the specific magnet model being purchased, not a generic model of the same field strength.",
   },
   {
