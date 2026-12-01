@@ -36,7 +36,7 @@ export const servicesEs: typeof servicesEn = {
         eyebrow: "Mantenimiento preventivo",
         line1: "Disponibilidad previsible.",
         line2: "Mantenimiento preventivo.",
-        desc: "Inspecci��n, calibración y verificación del rendimiento programadas según las normas de los fabricantes — para proteger la calidad de imagen, la seguridad del paciente y la vida útil de cada sistema.",
+        desc: "Inspección, calibración y verificación del rendimiento programadas según las normas de los fabricantes — para proteger la calidad de imagen, la seguridad del paciente y la vida útil de cada sistema.",
         cta: "Reservar un plan de mantenimiento",
         highlights: ["Inspecciones periódicas", "Calibración según el fabricante", "Pruebas de seguridad", "Informes de cumplimiento"],
       },
