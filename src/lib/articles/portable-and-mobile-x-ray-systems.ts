@@ -212,7 +212,7 @@ export const MOBILE_XRAY_CONTENT: ContentBlock[] = [
       },
       {
         q: "Is image quality worse at the bedside?",
-        a: "Bedside images face real constraints — limited positioning, manual technique, variable distance and the presence of lines and support equipment. Modern detectors and processing narrow the gap substantially, but positioning and technique discipline remain the dominant factors in bedside image quality.",
+        a: "Bedside images face real constraints ��� limited positioning, manual technique, variable distance and the presence of lines and support equipment. Modern detectors and processing narrow the gap substantially, but positioning and technique discipline remain the dominant factors in bedside image quality.",
       },
       {
         q: "How is radiation safety managed on a ward?",
