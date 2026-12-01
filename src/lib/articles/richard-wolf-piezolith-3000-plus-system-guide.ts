@@ -1,5 +1,5 @@
 /**
- * Richard Wolf manufacturer cluster ���
+ * Richard Wolf manufacturer cluster —
  * "Richard Wolf Piezolith 3000 plus: System Guide"
  */
 
