@@ -696,7 +696,7 @@ export const MRI_SAFETY_ZONES_AND_SCREENING_CONTENT: ContentBlock[] = [
         items: [
           {
             label:
-              "American College of Radiology. ACR Manual on MR Safety ��� four-zone access model, MR personnel roles and screening practice.",
+              "American College of Radiology. ACR Manual on MR Safety — four-zone access model, MR personnel roles and screening practice.",
           },
           {
             label:
