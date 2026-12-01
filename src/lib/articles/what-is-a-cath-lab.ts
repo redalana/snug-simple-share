@@ -254,7 +254,7 @@ export const WHAT_IS_A_CATH_LAB_CONTENT: ContentBlock[] = [
     type: "knowledgeBox",
     variant: "planning-tip",
     title: "Design adjacency deliberately",
-    text: "Time-to-treatment in acute coronary syndrome is a pathway property, not an equipment property. Locating the cath lab close to the emergency department, coronary care unit and lifts �� and agreeing a bypass protocol that takes the patient directly to the lab — usually yields larger time savings than any imaging feature on the specification sheet.",
+    text: "Time-to-treatment in acute coronary syndrome is a pathway property, not an equipment property. Locating the cath lab close to the emergency department, coronary care unit and lifts — and agreeing a bypass protocol that takes the patient directly to the lab — usually yields larger time savings than any imaging feature on the specification sheet.",
   },
   {
     type: "h2",

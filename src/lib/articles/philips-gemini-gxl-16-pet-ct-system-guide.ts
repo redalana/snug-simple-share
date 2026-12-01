@@ -49,7 +49,7 @@ export const PHILIPS_GEMINI_GXL_CONTENT: ContentBlock[] = [
     type: "knowledgeBox",
     variant: "did-you-know",
     title: "The CT is not only for pictures",
-    text: "In hybrid imaging the CT dataset performs attenuation correction for the PET data. Without it, standardised uptake values would not be quantitatively usable �� which is why CT quality directly affects PET reliability.",
+    text: "In hybrid imaging the CT dataset performs attenuation correction for the PET data. Without it, standardised uptake values would not be quantitatively usable — which is why CT quality directly affects PET reliability.",
   },
   {
     type: "h2",

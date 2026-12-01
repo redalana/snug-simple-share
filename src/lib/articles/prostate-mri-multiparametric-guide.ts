@@ -239,7 +239,7 @@ export const PROSTATE_MRI_MULTIPARAMETRIC_GUIDE_CONTENT: ContentBlock[] = [
       rows: [
         { label: "Total table time", value: "25-40 minutes (mpMRI), 15-20 minutes (bpMRI)" },
         { label: "Coil", value: "Pelvic phased-array surface coil (endorectal coil no longer routinely required)" },
-        { label: "High b-value", value: "≥1400 s/mm², acquired or calculated" },
+        { label: "High b-value", value: "≥1400 s/mm��, acquired or calculated" },
         { label: "Slice thickness", value: "≤3 mm across T2 and DWI" },
         { label: "Patient prep time", value: "10-15 minutes including antispasmodic administration where used" },
       ],
