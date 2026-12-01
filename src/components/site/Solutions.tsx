@@ -78,7 +78,7 @@ const CATEGORIES: Category[] = [
       "Whole-body & neuro applications",
     ],
     meta: [
-      { label: "Applications", value: "Neuro • Musculoskeletal ��� Oncology" },
+      { label: "Applications", value: "Neuro • Musculoskeletal • Oncology" },
       { label: "Typical Facilities", value: "Hospitals • Diagnostic Imaging Centers" },
       { label: "Service", value: "Siting • Commissioning • Support" },
     ],
