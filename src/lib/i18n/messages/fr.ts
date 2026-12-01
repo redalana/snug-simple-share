@@ -141,7 +141,7 @@ export const fr: Messages = {
     marketing: "Marketing",
     marketingDesc: "Contenus et campagnes personnalisés.",
     functional: "Fonctionnels",
-    functionalDesc: "Fonctionnalités et préférences avancées.",
+    functionalDesc: "Fonctionnalités et pr��férences avancées.",
   },
   notFound: {
     title: "Page introuvable",
