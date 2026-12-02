@@ -79,7 +79,7 @@ export const fr: Messages = {
       support: "Assistance",
     },
     links: {
-      cathLab: "Salles de cathét��risme",
+      cathLab: "Salles de cathétérisme",
       mri: "Systèmes IRM",
       ct: "Scanners (TDM)",
       petct: "TEP-TDM",
