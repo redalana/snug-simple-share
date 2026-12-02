@@ -462,7 +462,7 @@ export function ReadinessAssessment() {
             </div>
           </div>
 
-          {/* RIGHT — editorial + deliverables + CTA */}
+          {/* RIGHT �� editorial + deliverables + CTA */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}

@@ -16,7 +16,7 @@
 | **Mode** | A task classification (Build, Fix, Improve, Refactor, Responsive, SEO, Performance, Accessibility, QA, Release) that dictates allowed and forbidden actions. |
 | **Regression** | Any unintended change to previously working functionality or approved visual output. |
 | **Risk score** | LOW / MEDIUM / HIGH — determines whether a change requires approval before implementation. |
-| **Root cause** | The underlying reason for a bug, reached via the Five Whys ��� not the surface symptom. |
+| **Root cause** | The underlying reason for a bug, reached via the Five Whys — not the surface symptom. |
 | **Single source of truth** | The canonical location for a piece of data or a design decision. Duplication of either is forbidden. |
 | **Source of truth (desktop)** | Approved desktop design and layout — the reference against which regressions are measured. |
 
