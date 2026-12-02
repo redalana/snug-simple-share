@@ -137,7 +137,7 @@ export const servicesFr: typeof servicesEn = {
     doneTitle: "Demande reçue",
     doneBody: "Votre demande a été enregistrée et notre équipe de service vous contactera.",
     fullName: "Nom complet",
-    facility: "Hôpital / ��tablissement",
+    facility: "Hôpital / établissement",
     email: "Adresse e-mail",
     phone: "Numéro de téléphone",
     country: "Pays",

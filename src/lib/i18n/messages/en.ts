@@ -348,7 +348,7 @@ export const en = {
           title: "X-Ray Systems",
           desc: "Digital radiography platforms that combine speed, image quality and dependable everyday diagnostic performance.",
           capabilities: ["Digital radiography workflow", "Rapid image capture & review", "Fixed & mobile configurations"],
-          meta: ["General Radiography • Chest �� Skeletal", "Hospitals • Clinics • Urgent Care", "Installation • Training • Support"],
+          meta: ["General Radiography • Chest • Skeletal", "Hospitals • Clinics • Urgent Care", "Installation • Training • Support"],
         },
         dexa: {
           nav: "DEXA",

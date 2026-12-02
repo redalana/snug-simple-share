@@ -79,7 +79,7 @@ export const es: Messages = {
       support: "Soporte",
     },
     links: {
-      cathLab: "Salas de hemodinámica",
+      cathLab: "Salas de hemodin��mica",
       mri: "Sistemas de RM",
       ct: "Tomógrafos (TC)",
       petct: "PET/TC",

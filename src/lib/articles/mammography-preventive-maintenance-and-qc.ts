@@ -20,7 +20,7 @@ export const MAMMO_PM_CONTENT: ContentBlock[] = [
   {
     type: "intro",
     paragraphs: [
-      "Mammography is the only routine imaging examination in which the target abnormality may be a few hundred microns across and only marginally more attenuating than the tissue around it. That leaves almost no tolerance for drift. A degradation that would be invisible in general radiography — a small loss of contrast, a slowly failing detector element, a compression paddle that no longer sits parallel — can remove exactly the finding the examination exists to detect.",
+      "Mammography is the only routine imaging examination in which the target abnormality may be a few hundred microns across and only marginally more attenuating than the tissue around it. That leaves almost no tolerance for drift. A degradation that would be invisible in general radiography — a small loss of contrast, a slowly failing detector element, a compression paddle that no longer sits parallel �� can remove exactly the finding the examination exists to detect.",
       "For that reason mammography quality control is prescriptive rather than discretionary, and it is shared between three groups: radiographers who test daily, medical physicists who test periodically, and service engineers who maintain the hardware. When any one layer lapses, the other two cannot compensate.",
       "This guide sets out what each layer tests, how the results should be trended, and when a result should stop the list rather than be recorded and ignored.",
     ],
