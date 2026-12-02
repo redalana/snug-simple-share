@@ -35,6 +35,7 @@ export type Database = {
           product: string | null
           source: string
         }
+        ComputedFields: never
         Insert: {
           city?: string | null
           consent?: boolean

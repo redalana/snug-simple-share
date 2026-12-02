@@ -286,7 +286,7 @@ export const XRAY_ROOM_PLANNING_CONTENT: ContentBlock[] = [
       {
         title: "Installation standards",
         items: [
-          { label: "IEC 60364-7-710 — electrical installations in medical locations" },
+          { label: "IEC 60364-7-710 �� electrical installations in medical locations" },
           { label: "IEC 60601-2 series for diagnostic X-ray equipment" },
         ],
       },

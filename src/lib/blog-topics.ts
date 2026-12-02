@@ -2249,7 +2249,7 @@ export const MEDICAL_TOPICS: Record<string, MedicalTopic> = {
     faq: [
       {
         q: "Is more imaging always better?",
-        a: "No — appropriateness matters more than volume. Unnecessary imaging exposes patients to risk without benefit.",
+        a: "No �� appropriateness matters more than volume. Unnecessary imaging exposes patients to risk without benefit.",
       },
       {
         q: "How do hospitals prevent over-imaging?",

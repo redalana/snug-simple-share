@@ -56,7 +56,7 @@ export const C_ARM_PM_CONTENT: ContentBlock[] = [
     type: "knowledgeBox",
     variant: "engineer-note",
     title: "Most C-arm faults are found by hand, not by software",
-    text: "A five-minute physical check — brake hold at the extremes of orbital travel, cable condition at the flex points, wheel and steering behaviour, housing integrity — detects a large share of developing faults before they interrupt a list. Diagnostic logs rarely surface any of them.",
+    text: "A five-minute physical check — brake hold at the extremes of orbital travel, cable condition at the flex points, wheel and steering behaviour, housing integrity �� detects a large share of developing faults before they interrupt a list. Diagnostic logs rarely surface any of them.",
   },
   {
     type: "h2",
