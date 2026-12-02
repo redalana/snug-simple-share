@@ -90,7 +90,7 @@ const BRANDS: Brand[] = [
     color: "#EC6602",
     mark: "square",
     country: "Germany",
-    countryFlag: "🇩🇪",
+    countryFlag: "🇩���",
     description:
       "Pioneers of medical imaging and laboratory diagnostics across clinical and research platforms.",
     categories: ["CT", "MRI", "Angiography", "Mammography", "Lab"],
