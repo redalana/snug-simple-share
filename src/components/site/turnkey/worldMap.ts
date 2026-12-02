@@ -55,7 +55,7 @@ export const COUNTRY_PATHS: { name: string; d: string }[] = rawCountries
 
 // Real geographic locations for every pin. Somaliland is intentionally
 // represented by its capital (Hargeisa) as a city-level marker inside
-// Somalia's territory — Somaliland is not internationally recognized as
+// Somalia's territory �� Somaliland is not internationally recognized as
 // an independent country.
 const LATLON: Record<string, [number, number]> = {
   Jordan: [36.5, 31.24],
