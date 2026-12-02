@@ -599,7 +599,7 @@ export function QuoteModal() {
                                   {p.name}
                                 </span>
                                 <span className="block truncate text-[11px] text-muted-foreground">
-                                  {p.brand} · {p.category}
+                                  {p.brand} �� {p.category}
                                 </span>
                               </span>
                             </button>
