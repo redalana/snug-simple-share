@@ -54,7 +54,7 @@ export const aboutEn = {
   where: {
     eyebrow: "Where We Work",
     title: "Supporting healthcare across Africa & the Middle East.",
-    lead: "Local engineering teams, regional spare-parts stock and 24/7 remote support ��� always close to where you operate.",
+    lead: "Local engineering teams, regional spare-parts stock and 24/7 remote support — always close to where you operate.",
     presence: "Our Presence",
     footprint: "Regional footprint",
     body: "Permanent engineering teams across MENA and Africa deliver installation, training and long-term support with regional spare-parts stock and rapid dispatch.",

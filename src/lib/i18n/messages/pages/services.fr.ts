@@ -157,7 +157,7 @@ export const servicesFr: typeof servicesEn = {
     privacy: "Politique de confidentialité",
     submit: "Envoyer la demande",
     submitting: "Envoi en cours…",
-    phoneInvalid: "Veuillez saisir un numéro de téléphone valide.",
+    phoneInvalid: "Veuillez saisir un numéro de tél��phone valide.",
     serviceTypes: ["Installation et mise en service", "Maintenance préventive", "Maintenance corrective", "Formation clinique", "Diagnostic à distance", "Fourniture de pièces détachées"],
     equipmentTypes: ["IRM", "Scanner CT", "Salle de cathétérisme", "TEP/CT", "Radiologie / fluoroscopie", "Échographie", "Moniteur patient", "Autre"],
   },

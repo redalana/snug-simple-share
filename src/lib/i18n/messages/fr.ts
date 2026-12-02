@@ -444,7 +444,7 @@ export const fr: Messages = {
           tab: "Rééducation",
           title: "Rééducation après AVC",
           description: "La rééducation commence tôt et se poursuit après la sortie : l'évaluation de la mobilité et des capacités fonctionnelles oriente la kinésithérapie, l'ergothérapie et un suivi structuré pour la récupération neurologique à long terme. Les salles de thérapie sont équipées et mises en service afin que l'évaluation, l'entraînement et le suivi s'appuient sur une technologie compatible et maintenable.",
-          highlights: ["Récupération fonctionnelle", "Évaluation de la mobilité", "Suivi des soins", "Récupération neurologique à long terme", "Équipement des salles de thérapie", "Technologies de kinésithérapie", "Formation des thérapeutes"],
+          highlights: ["Récupération fonctionnelle", "Évaluation de la mobilité", "Suivi des soins", "Récupération neurologique à long terme", "Équipement des salles de thérapie", "Technologies de kinésith��rapie", "Formation des thérapeutes"],
           note: "Nos ingénieurs entretiennent les équipements de rééducation dans le cadre des mêmes contrats de maintenance que les systèmes d'imagerie et d'intervention — un seul partenaire sur tout le parcours.",
           cta: "Découvrir la rééducation",
           alt: "Kinésithérapeute aidant un patient à la rééducation de la marche entre des barres parallèles dans une salle de rééducation post-AVC",
