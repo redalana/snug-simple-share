@@ -206,7 +206,7 @@ export const REFURBISHED_MRI_SCANNERS_GUIDE_CONTENT: ContentBlock[] = [
   },
   {
     type: "p",
-    text: "A superconducting magnet is ramped once at commissioning and, under normal operation, stays energised for its entire service life. Every additional ramp — whether for de-installation, transport, or an unplanned quench — is a discrete event that carries real risk: winding stress, shim disturbance, and in the worst case, an inability to re-ramp to full field strength at all. A magnet that has been ramped and de-ramped multiple times across several redeployments is a materially different asset from one moved once, even if both are the same age and model.",
+    text: "A superconducting magnet is ramped once at commissioning and, under normal operation, stays energised for its entire service life. Every additional ramp — whether for de-installation, transport, or an unplanned quench �� is a discrete event that carries real risk: winding stress, shim disturbance, and in the worst case, an inability to re-ramp to full field strength at all. A magnet that has been ramped and de-ramped multiple times across several redeployments is a materially different asset from one moved once, even if both are the same age and model.",
   },
   {
     type: "knowledgeBox",
