@@ -159,7 +159,7 @@ export const DES_PROCUREMENT_CONTENT: ContentBlock[] = [
     type: "knowledgeBox",
     variant: "engineer-note",
     title: "Ask for the consumption data, not just the invoice",
-    text: "Inventory and case-level consumption data — which sizes are actually used, how often stock expires unused, and how often a size has to be substituted mid-procedure — is the most useful input to a re-tender. Biomedical and inventory teams should build this reporting into routine practice well before the next procurement cycle begins.",
+    text: "Inventory and case-level consumption data ��� which sizes are actually used, how often stock expires unused, and how often a size has to be substituted mid-procedure — is the most useful input to a re-tender. Biomedical and inventory teams should build this reporting into routine practice well before the next procurement cycle begins.",
   },
   {
     type: "h2",

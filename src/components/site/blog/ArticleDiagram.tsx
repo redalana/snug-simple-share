@@ -632,7 +632,7 @@ function ExamTimeline() {
         );
       })}
       <Label x={450} y={228} size={12} muted>
-        Only the highlighted block is scanning — non-imaging time is where most capacity is won or lost.
+        Only the highlighted block is scanning ��� non-imaging time is where most capacity is won or lost.
       </Label>
     </>
   );
