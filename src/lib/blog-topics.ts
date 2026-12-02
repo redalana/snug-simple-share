@@ -1139,7 +1139,7 @@ export const MEDICAL_TOPICS: Record<string, MedicalTopic> = {
       "Every medical device has a service life determined by usage, environment and maintenance quality. PM programs turn unpredictable failures into planned interventions.",
     whyMatters: [
       "Preventive service is 5–10× cheaper than emergency repair.",
-      "PM extends equipment life by 30��50%.",
+      "PM extends equipment life by 30–50%.",
       "Accreditation bodies require documented PM programs.",
       "Downtime on major modalities costs thousands per hour.",
     ],
