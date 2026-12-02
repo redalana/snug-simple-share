@@ -80,7 +80,7 @@ const CATEGORIES: Category[] = [
     meta: [
       { label: "Applications", value: "Neuro • Musculoskeletal • Oncology" },
       { label: "Typical Facilities", value: "Hospitals • Diagnostic Imaging Centers" },
-      { label: "Service", value: "Siting • Commissioning • Support" },
+      { label: "Service", value: "Siting • Commissioning ��� Support" },
     ],
   },
   {

@@ -268,7 +268,7 @@ export const CARDIAC_CT_ANGIOGRAPHY_GUIDE_CONTENT: ContentBlock[] = [
     type: "knowledgeBox",
     variant: "important",
     title: "A non-diagnostic segment must be reported as such, not guessed",
-    text: "A structured reporting framework only works if reporters are disciplined about flagging non-diagnostic segments explicitly — due to motion, calcium blooming or poor opacification — rather than assigning a best-guess severity category to a segment that cannot actually be assessed reliably. Under-reporting diagnostic confidence erodes the clinical trust the whole reporting system depends on.",
+    text: "A structured reporting framework only works if reporters are disciplined about flagging non-diagnostic segments explicitly �� due to motion, calcium blooming or poor opacification — rather than assigning a best-guess severity category to a segment that cannot actually be assessed reliably. Under-reporting diagnostic confidence erodes the clinical trust the whole reporting system depends on.",
   },
   {
     type: "h2",
