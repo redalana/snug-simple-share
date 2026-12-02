@@ -127,7 +127,7 @@ export const C_ARM_IMAGE_QUALITY_CONTENT: ContentBlock[] = [
       ["Uniform blur across the whole image", "Patient or table movement during acquisition", "Immobilisation and shorter acquisition; coordinate with anaesthesia"],
       ["Blur only when the C-arm is moved", "Mechanical instability or brakes not applied", "Apply brakes; engineer check of brake hold and orbital stiffness"],
       ["Smearing trails behind moving instruments", "Frame averaging / noise reduction set too high", "Reduce temporal filtering for dynamic work; raise pulse rate"],
-      ["Blur with a stationary sharp background", "Instrument or contrast movement — expected", "None; a real dynamic finding, not an artefact"],
+      ["Blur with a stationary sharp background", "Instrument or contrast movement �� expected", "None; a real dynamic finding, not an artefact"],
       ["Loss of sharpness in magnification mode", "Geometric magnification with a large air gap", "Reduce receptor-to-patient distance"],
       ["Sudden overall softness after service", "Focal spot or receptor configuration change", "Compare with baseline phantom; engineer investigation"],
     ],

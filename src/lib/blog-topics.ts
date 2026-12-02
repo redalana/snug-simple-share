@@ -2249,7 +2249,7 @@ export const MEDICAL_TOPICS: Record<string, MedicalTopic> = {
     faq: [
       {
         q: "Is more imaging always better?",
-        a: "No �� appropriateness matters more than volume. Unnecessary imaging exposes patients to risk without benefit.",
+        a: "No — appropriateness matters more than volume. Unnecessary imaging exposes patients to risk without benefit.",
       },
       {
         q: "How do hospitals prevent over-imaging?",
@@ -3582,7 +3582,7 @@ const CATEGORY_DEFAULTS: Record<string, CategoryDefaults> = {
         url: "https://www.acr.org/Clinical-Resources/ACR-Appropriateness-Criteria",
       },
       { label: "ESR — European Society of Radiology", url: "https://www.myesr.org/" },
-      { label: "RSNA — RadiologyInfo patient resources", url: "https://www.radiologyinfo.org/" },
+      { label: "RSNA �� RadiologyInfo patient resources", url: "https://www.radiologyinfo.org/" },
     ],
   },
   "Hospital Planning": {

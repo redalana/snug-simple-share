@@ -239,7 +239,7 @@ export const PHILIPS_FD10_VS_FD20_CONTENT: ContentBlock[] = [
       {
         title: "Equipment standards",
         items: [
-          { label: "International Electrotechnical Commission — IEC 60601 series for interventional X-ray equipment", url: "https://www.iec.ch/" },
+          { label: "International Electrotechnical Commission ��� IEC 60601 series for interventional X-ray equipment", url: "https://www.iec.ch/" },
           { label: "American Association of Physicists in Medicine — interventional fluoroscopy quality control", url: "https://www.aapm.org/" },
         ],
       },
