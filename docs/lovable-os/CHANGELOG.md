@@ -41,7 +41,7 @@ Original LOVABLE OS ENTERPRISE constitution (Next.js-flavored). Superseded by v2
 ## Entry Template
 
 ```
-## vX.Y.Z �� YYYY-MM-DD
+## vX.Y.Z — YYYY-MM-DD
 
 ### Added
 - <new rule / section>

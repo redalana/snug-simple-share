@@ -58,7 +58,7 @@ export const PROSTATE_MRI_MULTIPARAMETRIC_GUIDE_CONTENT: ContentBlock[] = [
   {
     type: "takeaways",
     items: [
-      "mpMRI is now a gatekeeper before biopsy, not an adjunct after it — a negative, technically adequate scan can defer biopsy in appropriately selected men.",
+      "mpMRI is now a gatekeeper before biopsy, not an adjunct after it �� a negative, technically adequate scan can defer biopsy in appropriately selected men.",
       "PI-RADS v2.1 compliance is a technical specification, not just a reporting template: DWI quality with a genuine or computed high b-value is the single most decisive sequence.",
       "The biparametric-versus-multiparametric debate is a trade-off between contrast cost/time savings and diagnostic robustness in equivocal (PI-RADS 3) lesions and the transition zone.",
       "PI-QUAL scoring gives services an auditable way to prove image quality is adequate before clinicians act on the report.",

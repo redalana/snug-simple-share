@@ -96,7 +96,7 @@ export const PET_CT_ONCOLOGY_STAGING_CONTENT: ContentBlock[] = [
     items: [
       "Coverage — the standard oncology survey runs skull base to mid-thigh; melanoma, sarcoma and some lymphomas need true whole-body coverage including the extremities.",
       "Arm position — arms up reduces truncation and beam-hardening artefact for torso imaging, but head and neck studies are acquired arms down.",
-      "Uptake time — a fixed interval between injection and acquisition start, applied consistently, because FDG in tumour continues to accumulate over time.",
+      "Uptake time �� a fixed interval between injection and acquisition start, applied consistently, because FDG in tumour continues to accumulate over time.",
       "Bed time or count statistics — matched to patient habitus so image noise stays comparable rather than degrading in larger patients.",
       "CT component — a low-dose CT for attenuation correction and localisation, or a diagnostic-quality contrast-enhanced CT when the same study must also serve as the anatomical examination.",
       "Reconstruction — one clinical reconstruction fixed for quantification, with any additional high-resolution or point-spread-function reconstruction used for reading rather than for reported SUV.",
