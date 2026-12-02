@@ -3,7 +3,7 @@
  *
  * Every content type on the site is projected into a single `ContentItem`
  * shape so that relationships, queries and search can be computed uniformly.
- * Source records are NEVER mutated ��� adapters in `./adapters.ts` read the
+ * Source records are NEVER mutated — adapters in `./adapters.ts` read the
  * existing single sources of truth (src/lib/products.ts, src/lib/blog.ts,
  * src/lib/brands-data.ts, src/lib/content/services.ts) and project them.
  */
