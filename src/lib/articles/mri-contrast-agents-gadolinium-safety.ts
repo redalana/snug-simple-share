@@ -404,7 +404,7 @@ export const MRI_CONTRAST_AGENTS_GADOLINIUM_SAFETY_CONTENT: ContentBlock[] = [
     id: "extravasation",
     number: 11,
     text: "Extravasation: Prevention and Response",
-    body: "Extravasation — leakage of contrast into the surrounding soft tissue rather than the vein — is the most frequently encountered contrast-related adverse event in day-to-day practice, though the great majority resolve without lasting harm.",
+    body: "Extravasation �� leakage of contrast into the surrounding soft tissue rather than the vein — is the most frequently encountered contrast-related adverse event in day-to-day practice, though the great majority resolve without lasting harm.",
   },
   {
     type: "p",

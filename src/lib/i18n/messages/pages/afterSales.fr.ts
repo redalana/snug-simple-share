@@ -65,7 +65,7 @@ export const afterSalesFr: typeof afterSalesEn = {
       { t: "Arrivée sur site", d: "Envoi rapide depuis le centre régional le plus proche.", detail: "Heure d'arrivée prévue communiquée à votre équipe biomédicale." },
       { t: "Réparation de précision", d: "Pièces d'origine fabricant, procédures d'usine, aucun raccourci.", detail: "Chaque intervention est consignée pour une traçabilité complète d'audit et de conformité." },
       { t: "Étalonnage et contrôle qualité", d: "Contrôle qualité complet selon les spécifications du fabricant.", detail: "Qualité d'image, dose et contrôles mécaniques ramenés aux spécifications." },
-      { t: "Système remis en service", d: "Remise, validation et suivi.", detail: "Rapport d'intervention sign�� et appel de suivi." },
+      { t: "Système remis en service", d: "Remise, validation et suivi.", detail: "Rapport d'intervention signé et appel de suivi." },
     ],
   },
   gallery: {
