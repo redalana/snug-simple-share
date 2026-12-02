@@ -6,7 +6,7 @@ import { Footer } from "@/components/site/Footer";
 import { useT } from "@/lib/i18n";
 
 // 404 metadata (unique title/description + robots noindex) is server-rendered
-// by the catch-all route in src/routes/$.tsx �� see that file.
+// by the catch-all route in src/routes/$.tsx — see that file.
 export function NotFoundPage() {
   const navigate = useNavigate();
   const t = useT();

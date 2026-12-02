@@ -712,7 +712,7 @@ export const es: Messages = {
     phone: "Teléfono",
     email: "Correo electrónico",
     hours: "Horario de atención",
-    hoursValue: "De sábado a jueves, de 9:00 a 17:00",
+    hoursValue: "De s��bado a jueves, de 9:00 a 17:00",
     directions: "Cómo llegar",
     openMaps: "Abrir en Google Maps",
     stats: ["Países atendidos", "Proyectos sanitarios", "Soporte técnico", "Ingeniería al servicio de la salud"],
