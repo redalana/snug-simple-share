@@ -582,7 +582,7 @@ export const REFURBISHED_MRI_SCANNERS_GUIDE_CONTENT: ContentBlock[] = [
       {
         title: "Regulatory authorities",
         items: [
-          { label: "U.S. Food and Drug Administration (FDA) — guidance on refurbished and remanufactured medical devices" },
+          { label: "U.S. Food and Drug Administration (FDA) ��� guidance on refurbished and remanufactured medical devices" },
           { label: "UK Medicines and Healthcare products Regulatory Agency (MHRA) — guidance on used and refurbished medical equipment" },
         ],
       },

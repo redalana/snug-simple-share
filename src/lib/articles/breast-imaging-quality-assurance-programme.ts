@@ -49,7 +49,7 @@ export const BREAST_QA_CONTENT: ContentBlock[] = [
       "Deterioration is gradual and does not present as visible image failure.",
       "Screening programmes are population interventions with formal quality standards and accreditation.",
       "Positioning quality is as influential as equipment performance and requires separate audit.",
-      "Outcome indicators — recall, detection, interval cancers — are the only true measure of programme quality.",
+      "Outcome indicators — recall, detection, interval cancers �� are the only true measure of programme quality.",
     ],
   },
   {
