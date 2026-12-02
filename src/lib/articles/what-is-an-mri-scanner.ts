@@ -723,7 +723,7 @@ export const MRI_SCANNER_CONTENT: ContentBlock[] = [
         "The dominant recurring line; budget annually as a share of system value",
       ],
       [
-        "Recurring ��� cryogen",
+        "Recurring — cryogen",
         "Helium top-ups",
         "Near-zero on modern sealed low-helium magnets; a real cost on older systems",
       ],
