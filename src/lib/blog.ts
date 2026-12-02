@@ -2320,7 +2320,7 @@ const RAW: Array<
     category: "PET/CT Scanners",
     coverImage: solPetct,
     excerpt:
-      "Metabolic imaging that changes management in 3–4 of every 10 oncology patients scanned ��� and how to build a program around it.",
+      "Metabolic imaging that changes management in 3–4 of every 10 oncology patients scanned — and how to build a program around it.",
     author: { name: "Dr. Amir Khaled", role: "Head of Clinical Solutions" },
     publishedDate: "Jul 6, 2026",
     readingTime: "10 min read",
