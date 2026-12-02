@@ -22,7 +22,7 @@
 
 ## Mode Matrix
 
-See [01 ��� Decision Engine](./01-decision-engine.md#mode-matrix) for the full table.
+See [01 — Decision Engine](./01-decision-engine.md#mode-matrix) for the full table.
 
 ## Abbreviations
 
