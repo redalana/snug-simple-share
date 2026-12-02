@@ -307,7 +307,7 @@ export const XRAY_ROOM_PLANNING_CONTENT: ContentBlock[] = [
       "Verify ceiling structure in writing before ordering a ceiling-suspended tube support.",
       "Size the room from imaging geometry and trolley circulation, not from the equipment footprint.",
       "Electrical supply capacity and medical-location earthing are commissioning pass/fail items.",
-      "Shielded rooms attenuate wireless signals — design in-room coverage for wireless detectors deliberately.",
+      "Shielded rooms attenuate wireless signals �� design in-room coverage for wireless detectors deliberately.",
       "The control position must offer real protection and a genuine view of the patient.",
       "Acceptance requires a radiation survey, generator and AEC testing, detector performance verification, integration testing and physics sign-off.",
     ],
