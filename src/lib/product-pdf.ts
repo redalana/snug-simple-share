@@ -524,7 +524,7 @@ async function drawOverview(doc: Doc, p: Product, qr: string | null, logo: strin
   doc.setFont("helvetica", "normal");
   doc.setFontSize(7.4);
   doc.setTextColor(198, 204, 214);
-  const telLabel = `Tel ${CONTACT.landline}   ·   WhatsApp `;
+  const telLabel = `Tel ${CONTACT.landline}   ��   WhatsApp `;
   doc.text(telLabel, M + 16, cy + 38);
   linkText(doc, CONTACT.whatsapp, M + 16 + doc.getTextWidth(telLabel), cy + 38, LINKS.whatsapp);
   linkText(doc, CONTACT.email, M + 16, cy + 51, LINKS.email);

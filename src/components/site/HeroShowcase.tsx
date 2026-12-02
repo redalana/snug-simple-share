@@ -64,7 +64,7 @@ export function HeroShowcase() {
         <motion.img
           key={active}
           src={slide.image}
-          alt={`${slide.name} �� ${slide.category}`}
+          alt={`${slide.name} — ${slide.category}`}
           width={1536}
           height={1024}
           loading={active === 0 ? "eager" : "lazy"}
