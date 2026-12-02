@@ -326,7 +326,7 @@ function AssessmentItem({ item }: { item: Item }) {
               />
               <NoteRow
                 icon={AlertTriangle}
-                label="Common risk —"
+                label="Common risk ���"
                 text={item.risk}
                 tone="risk"
                 delay={0.17}
