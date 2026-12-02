@@ -649,7 +649,7 @@ export const fr: Messages = {
     messagePh: "Décrivez votre projet, les équipements souhaités, les exigences d'installation, le pays de destination et toute information complémentaire.",
     preferred: "Moyen de contact préféré",
     consentA: "J'accepte qu'AbuFarha Medical conserve mes coordonnées et me contacte au sujet de cette demande, comme décrit dans la",
-    privacy: "Politique de confidentialit��",
+    privacy: "Politique de confidentialité",
     secure: "Vos informations sont transmises de manière sécurisée",
     respond: "Nous répondons généralement sous 24 heures",
     sent: "Demande envoyée",
