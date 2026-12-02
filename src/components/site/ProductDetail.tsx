@@ -248,7 +248,7 @@ export function ProductDetail({ product, slug }: { product: Product; slug: strin
     `Hello AbuFarha,\n\nI am interested in:\n${product.name}\n\nCategory:\n${product.category}\n\nProduct Link:\n${pageUrl}\n\nPlease send quotation and availability.`,
   )}`;
 
-  // Derived hero badges — subtle, semantic.
+  // Derived hero badges ��� subtle, semantic.
   const badges: { label: string; tone: "primary" | "emerald" | "slate" | "amber" }[] = [];
   if (product.sold) badges.push({ label: "Sold", tone: "slate" });
   else badges.push({ label: "In Stock", tone: "emerald" });
