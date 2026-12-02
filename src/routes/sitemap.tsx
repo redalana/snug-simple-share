@@ -181,7 +181,7 @@ function SitemapRoute() {
                     Sitemap
                   </h1>
                   <p className="mt-8 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-[calc(17*var(--desktop-px-unit))]">
-                    Navigate the entire AbuFarha Medical Supplies website �� products, services,
+                    Navigate the entire AbuFarha Medical Supplies website — products, services,
                     company information and support — from one clear index.
                   </p>
                 </div>
