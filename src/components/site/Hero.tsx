@@ -239,7 +239,7 @@ export function Hero() {
           ))}
         </dl>
 
-        {/* ���─ Named navigation ── */}
+        {/* ── Named navigation ── */}
         <div className="col-span-full lg:col-span-full">
           <ul className="flex flex-wrap items-center gap-x-6 gap-y-3 border-t border-white/12 pt-5 lg:mt-6">
             {SLIDES.map((s, i) => (
