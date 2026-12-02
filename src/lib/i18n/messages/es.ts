@@ -368,7 +368,7 @@ export const es: Messages = {
       eyebrow: "Por qué AbuFarha",
       title: "Ingeniería que da confianza.",
       titleB: "Excelencia clínica.",
-      body: "Hospitales de África y Oriente Medio confían en nosotros para suministrar, instalar y poner en marcha sistemas médicos avanzados — y después formar a sus equipos y dar soporte a la tecnología durante todo su ciclo de vida.",
+      body: "Hospitales de África y Oriente Medio conf��an en nosotros para suministrar, instalar y poner en marcha sistemas médicos avanzados — y después formar a sus equipos y dar soporte a la tecnología durante todo su ciclo de vida.",
       engineer: "Hablar con un ingeniero",
       services: "Ver servicios",
       trust: ["Equipos OEM originales", "Ingenieros formados en fábrica", "Instalación y puesta en marcha", "Formación en aplicaciones clínicas", "Suministro de repuestos originales", "Soporte técnico a largo plazo"],
