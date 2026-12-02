@@ -2524,7 +2524,7 @@ export const MEDICAL_TOPICS: Record<string, MedicalTopic> = {
       "PACS and structured reporting",
     ],
     clinicalTip:
-      "Measure baseline turnaround for critical findings before deploying triage AI — you cannot prove impact without a pre-intervention baseline.",
+      "Measure baseline turnaround for critical findings before deploying triage AI �� you cannot prove impact without a pre-intervention baseline.",
     importantNote:
       "Only deploy AI tools with valid regulatory clearance and clear performance data on populations similar to your own — off-label AI is a patient safety and legal risk.",
   },
