@@ -311,7 +311,7 @@ export const MRI_HELIUM_AND_CRYOGEN_MANAGEMENT_CONTENT: ContentBlock[] = [
   {
     type: "ul",
     items: [
-      "Loss of cooling �� cold head failure, chiller fault, sustained power outage, or a helium level that falls too low to keep the winding immersed",
+      "Loss of cooling — cold head failure, chiller fault, sustained power outage, or a helium level that falls too low to keep the winding immersed",
       "Mechanical disturbance — a sudden shift or wire movement inside the winding under the enormous forces of a ramped magnet, sometimes triggered by transport vibration or seismic activity",
       "Deliberate emergency quench — activated by staff pulling the magnet's emergency quench button to free a person pinned by a ferromagnetic projectile, or in response to fire in the magnet room",
       "External electrical or magnetic disturbance in rare cases, and manufacturing or ageing defects in the winding or joints over a very long service life",
