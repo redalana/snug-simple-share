@@ -258,7 +258,7 @@ export const fr: Messages = {
         {
           nav: "Cathétérisme",
           eyebrow: "Cardiologie interventionnelle",
-          title: ["Des salles de cathétérisme", "conçues pour la minute décisive."],
+          title: ["Des salles de cathétérisme", "con��ues pour la minute décisive."],
           accent: "Mises en service, pas seulement livrées.",
           body: "Systèmes d'angiographie, murs d'écrans, intégration hémodynamique, radioprotection et mise en service complète — des salles interventionnelles prêtes pour le premier cas dès le premier jour.",
           cta: "Découvrir les systèmes de cathétérisme",
