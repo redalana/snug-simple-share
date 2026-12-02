@@ -72,7 +72,7 @@ Added to the universal gate based on the task's [mode](./01-decision-engine.md#m
 
 ## The Two Rejection Rules
 
-1. If any box above is unchecked, the task is not done — continue working.
+1. If any box above is unchecked, the task is not done ��� continue working.
 2. If a shipped task later reveals a missed box, treat it as a P0 regression and open a fix task.
 
 ---
