@@ -5,7 +5,7 @@ Never write code first. Think first, always.
 ## Pre-Code Workflow
 
 ```
-Understand → Inspect → Plan �� Predict → Validate → Implement → Review → QA → Release
+Understand → Inspect → Plan → Predict → Validate → Implement → Review → QA → Release
 ```
 
 Never skip a step.

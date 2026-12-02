@@ -138,7 +138,7 @@ export function Hero() {
         touchX.current = null;
       }}
     >
-      {/* ── Immersive photography: full-bleed, no card, no frame ── */}
+      {/* ── Immersive photography: full-bleed, no card, no frame ─�� */}
       <div aria-hidden className="absolute inset-0 -z-10">
         {SLIDES.map((s, i) => (
           <div
