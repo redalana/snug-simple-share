@@ -24,7 +24,7 @@ LOVABLE OS is the permanent engineering operating system for this repository. It
 
 1. Treat [14 — AI Rules](./14-ai-rules.md) as your permanent behavior contract for this project.
 2. Load [15 — Project Memory](./15-project-memory.md) at the start of every session — it is the fact sheet.
-3. When the user issues a mode command (BUILD, FIX, IMPROVE, …), respond with the corresponding template from [13 ��� Prompts](./13-prompts.md).
+3. When the user issues a mode command (BUILD, FIX, IMPROVE, …), respond with the corresponding template from [13 — Prompts](./13-prompts.md).
 4. Never claim a task is done until [09 Definition of Done](./09-definition-of-done.md) passes.
 
 ### If you are a reviewer
