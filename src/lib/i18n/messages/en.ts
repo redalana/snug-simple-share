@@ -644,7 +644,7 @@ export const en = {
       contact: { title: "Message received", body: "Thank you for reaching out to AbuFarha Medical Supplies.", eta: "Within 24 business hours" },
       quote: { title: "Quotation request received", body: "Our specialists are preparing a tailored proposal for your requirements.", eta: "Within 24 business hours" },
       demo: { title: "Demo request received", body: "A product specialist will coordinate the demo with your team.", eta: "Within 1–2 business days" },
-      newsletter: { title: "You're subscribed", body: "You'll receive AbuFarha clinical insights and product updates.", eta: "Next edition — monthly" },
+      newsletter: { title: "You're subscribed", body: "You'll receive AbuFarha clinical insights and product updates.", eta: "Next edition ��� monthly" },
     },
   },
   aboutPage: aboutEn,

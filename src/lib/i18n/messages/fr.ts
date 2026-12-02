@@ -447,7 +447,7 @@ export const fr: Messages = {
           highlights: ["Récupération fonctionnelle", "Évaluation de la mobilité", "Suivi des soins", "Récupération neurologique à long terme", "Équipement des salles de thérapie", "Technologies de kinésithérapie", "Formation des thérapeutes"],
           note: "Nos ingénieurs entretiennent les équipements de rééducation dans le cadre des mêmes contrats de maintenance que les systèmes d'imagerie et d'intervention — un seul partenaire sur tout le parcours.",
           cta: "Découvrir la rééducation",
-          alt: "Kinésithérapeute aidant un patient à la rééducation de la marche entre des barres parallèles dans une salle de rééducation post-AVC",
+          alt: "Kinésithérapeute aidant un patient �� la rééducation de la marche entre des barres parallèles dans une salle de rééducation post-AVC",
         },
       },
     },

@@ -43,7 +43,7 @@ export const ESWL_MAINTENANCE_ELECTRODE_CONTENT: ContentBlock[] = [
   },
   {
     type: "p",
-    text: "Diagnostic imaging equipment tends to fail in a binary way: it works, or a clearly identifiable fault stops it working. A lithotripsy generation source instead ages progressively ��� output characteristics shift gradually as an electrode gap widens with use, or as a piezoelectric element array approaches the upper end of its rated impulse life — and that progressive change can be invisible to clinical staff until fragmentation performance is already noticeably affected. Preventive maintenance exists to catch that drift through scheduled objective checks, rather than relying on clinical impression, which is an unreliable early-warning signal for gradual output change.",
+    text: "Diagnostic imaging equipment tends to fail in a binary way: it works, or a clearly identifiable fault stops it working. A lithotripsy generation source instead ages progressively — output characteristics shift gradually as an electrode gap widens with use, or as a piezoelectric element array approaches the upper end of its rated impulse life — and that progressive change can be invisible to clinical staff until fragmentation performance is already noticeably affected. Preventive maintenance exists to catch that drift through scheduled objective checks, rather than relying on clinical impression, which is an unreliable early-warning signal for gradual output change.",
   },
   {
     type: "knowledgeBox",
