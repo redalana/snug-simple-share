@@ -97,7 +97,7 @@ export const afterSalesFr: typeof afterSalesEn = {
     ],
   },
   parts: {
-    imgAlt: "Entrepôt régional de pièces détach��es AbuFarha",
+    imgAlt: "Entrepôt régional de pièces détachées AbuFarha",
     stats: [
       { k: "OEM", v: "Pièces d'origine" },
       { k: "Régional", v: "Centres d'expédition" },
