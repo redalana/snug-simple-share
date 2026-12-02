@@ -136,7 +136,7 @@ export const MRI_SEQUENCES_EXPLAINED_CONTENT: ContentBlock[] = [
   },
   {
     type: "p",
-    text: "Because there is no refocusing pulse to correct static field errors, gradient echo images decay according to T2* rather than true T2 ��� a faster, less forgiving decay that includes both molecular (T2) dephasing and magnetic field inhomogeneity effects. This apparent disadvantage becomes a diagnostic strength for tissues that alter the local magnetic field, particularly blood breakdown products, calcification and metal, which is why gradient echo and its susceptibility-weighted derivative are the sequences of choice for detecting microhaemorrhage.",
+    text: "Because there is no refocusing pulse to correct static field errors, gradient echo images decay according to T2* rather than true T2 — a faster, less forgiving decay that includes both molecular (T2) dephasing and magnetic field inhomogeneity effects. This apparent disadvantage becomes a diagnostic strength for tissues that alter the local magnetic field, particularly blood breakdown products, calcification and metal, which is why gradient echo and its susceptibility-weighted derivative are the sequences of choice for detecting microhaemorrhage.",
   },
   { type: "h3", text: "Spoiled Gradient Echo" },
   {
