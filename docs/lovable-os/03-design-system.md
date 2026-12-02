@@ -1,4 +1,4 @@
-# 03 ��� Design System
+# 03 — Design System
 
 The **only** place where visual tokens are defined. Every other section references this one.
 
