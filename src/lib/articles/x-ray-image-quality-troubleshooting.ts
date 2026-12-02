@@ -23,7 +23,7 @@ export const XRAY_IMAGE_QUALITY_CONTENT: ContentBlock[] = [
     paragraphs: [
       "Digital radiography rarely fails outright. It degrades — a little more noise, a slightly flatter image, a faint line that was not there last month — and because the processing software is designed to produce an acceptable-looking image from a wide range of exposures, degradation can continue for a long time without anyone raising a fault.",
       "That forgiveness is why radiography troubleshooting must be systematic. The visible appearance of an image does not identify its cause: an underexposed image and a failing detector can look similar, and an overexposed image often looks excellent.",
-      "This guide provides a diagnostic method, then works through the fault families a department actually encounters — noise, contrast and exposure, detector and grid artefacts, geometry and positioning, and processing and display — with clear criteria for when to escalate.",
+      "This guide provides a diagnostic method, then works through the fault families a department actually encounters �� noise, contrast and exposure, detector and grid artefacts, geometry and positioning, and processing and display — with clear criteria for when to escalate.",
     ],
   },
   {
