@@ -44,7 +44,7 @@ export const servicesFr: typeof servicesEn = {
         eyebrow: "Support technique",
         line1: "Support technique 24 h/24",
         line2: "et intervention sur site.",
-        desc: "Un service d'assistance dédié, le diagnostic à distance et une intervention prioritaire sur site — pour réduire au minimum les arrêts de chaque syst��me critique de votre service.",
+        desc: "Un service d'assistance dédié, le diagnostic à distance et une intervention prioritaire sur site — pour réduire au minimum les arrêts de chaque système critique de votre service.",
         cta: "Contacter le support",
         highlights: ["Assistance 24 h/24", "Diagnostic à distance", "Intervention sur site", "Maintenance corrective"],
       },
