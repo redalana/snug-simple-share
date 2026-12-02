@@ -40,7 +40,7 @@ Each rule was traced to exactly one canonical owner. Downstream files reference 
 | Radius scale (8/12/16/24) | [03 § Radius Scale](./03-design-system.md#radius-scale) | 04 |
 | Typography scale | [03 § Typography Scale](./03-design-system.md#typography-scale) | 07, 08 |
 | Color / accent policy | [03 § Color System](./03-design-system.md#color-system) | 06, 14, 15 |
-| Imagery rules | [03 § Imagery Rules](./03-design-system.md#imagery-rules) | 11 (exception) |
+| Imagery rules | [03 �� Imagery Rules](./03-design-system.md#imagery-rules) | 11 (exception) |
 | Hero contract | [04 § Hero](./04-component-library.md#hero) | 07 |
 | Mobile header (Logo/Search/Menu) | [04 § Header](./04-component-library.md#header--navigation) | 07 (verification), 15 (history) |
 | Tap targets ≥ 48×48 | [04 § Header + Buttons](./04-component-library.md#header--navigation) | 07 |

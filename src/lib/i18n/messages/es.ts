@@ -164,7 +164,7 @@ export const es: Messages = {
   floating: {
     team: "Nuestro equipo",
     teamShort: "Equipo",
-    newsletter: "Boletín",
+    newsletter: "Bolet��n",
     newsletterShort: "Boletín",
     waRegion: "Contacto por WhatsApp",
     waAria: "Chatear con AbuFarha Medical Supplies por WhatsApp",
@@ -393,7 +393,7 @@ export const es: Messages = {
       ],
       helpAlt: "Ingeniero de campo de AbuFarha disponible para asesorar en la elección del sistema",
       helpTitle: "¿Necesita ayuda para elegir el sistema médico adecuado?",
-      helpBody: "Nuestros ingenieros biomédicos y de aplicaciones le ayudan a identificar la tecnología más adecuada para su hospital o centro de diagnóstico — según la carga clínica, las condiciones del sitio, los requisitos de instalación y el presupuesto.",
+      helpBody: "Nuestros ingenieros biomédicos y de aplicaciones le ayudan a identificar la tecnolog��a más adecuada para su hospital o centro de diagnóstico — según la carga clínica, las condiciones del sitio, los requisitos de instalación y el presupuesto.",
       consult: "Solicitar consulta",
       team: "Contactar con nuestro equipo",
     },
