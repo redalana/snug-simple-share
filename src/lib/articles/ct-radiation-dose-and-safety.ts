@@ -393,7 +393,7 @@ export const CT_RADIATION_DOSE_AND_SAFETY_CONTENT: ContentBlock[] = [
   },
   {
     type: "p",
-    text: "A functioning quality governance cycle links several elements already discussed in this article into one loop: dose monitoring data flags outliers, the quarterly protocol review interprets them, incident reporting captures unintended exposures, and periodic equipment performance testing under IEC and national standards confirms the scanner itself is performing within specification. Facilities that treat these as separate, uncoordinated activities ��� a physics test here, a software dashboard there, an incident form filed away unreviewed — consistently underperform facilities that assign a single accountable radiation safety function to close the loop between them.",
+    text: "A functioning quality governance cycle links several elements already discussed in this article into one loop: dose monitoring data flags outliers, the quarterly protocol review interprets them, incident reporting captures unintended exposures, and periodic equipment performance testing under IEC and national standards confirms the scanner itself is performing within specification. Facilities that treat these as separate, uncoordinated activities — a physics test here, a software dashboard there, an incident form filed away unreviewed — consistently underperform facilities that assign a single accountable radiation safety function to close the loop between them.",
   },
   {
     type: "knowledgeBox",

@@ -72,7 +72,7 @@ export const afterSalesEs: typeof afterSalesEn = {
     eyebrow: "Equipos que atendemos",
     title1: "Todas las modalidades.",
     title2: "Todas las grandes marcas.",
-    lead: "Siemens, Philips, GE Healthcare, Canon, Hologic y más — nuestros ingenieros están formados en toda la gama de sistemas diagn��sticos e intervencionistas que suministramos.",
+    lead: "Siemens, Philips, GE Healthcare, Canon, Hologic y más — nuestros ingenieros están formados en toda la gama de sistemas diagnósticos e intervencionistas que suministramos.",
     view: (name: string) => `Ver ${name} en nuestro catálogo`,
     names: ["Sistemas de RM", "Tomógrafos (TC)", "Salas de hemodinámica", "PET / TC", "Ecografía", "Sistemas de rayos X", "Mamografía", "Arcos en C"],
   },

@@ -664,7 +664,7 @@ export const MRI_MAGNET_TYPES_EXPLAINED_CONTENT: ContentBlock[] = [
     id: "conclusion",
     number: 18,
     text: "Conclusion",
-    body: "Superconducting, permanent and resistive magnets are three genuinely different technologies, each matched to a different clinical ambition, building constraint and cost model ��� and choosing correctly means starting from the clinical programme, not the magnet.",
+    body: "Superconducting, permanent and resistive magnets are three genuinely different technologies, each matched to a different clinical ambition, building constraint and cost model — and choosing correctly means starting from the clinical programme, not the magnet.",
   },
   {
     type: "p",
