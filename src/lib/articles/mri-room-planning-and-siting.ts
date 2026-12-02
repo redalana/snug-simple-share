@@ -599,7 +599,7 @@ export const MRI_ROOM_PLANNING_AND_SITING_CONTENT: ContentBlock[] = [
   },
   {
     type: "p",
-    text: "None of the requirements covered here ��� fringe field management, shielding integrity, structural loading, delivery logistics, quench venting, environmental control, power quality, layout and commissioning — is optional or negotiable after the fact. Each is testable, each has a documented specification, and each is far cheaper to get right at design stage than to remediate after handover. Hospitals that treat siting as an engineering discipline in its own right, resourced and sequenced properly alongside the equipment purchase, are the ones that open on schedule with a scanner performing to its full specification from day one.",
+    text: "None of the requirements covered here — fringe field management, shielding integrity, structural loading, delivery logistics, quench venting, environmental control, power quality, layout and commissioning — is optional or negotiable after the fact. Each is testable, each has a documented specification, and each is far cheaper to get right at design stage than to remediate after handover. Hospitals that treat siting as an engineering discipline in its own right, resourced and sequenced properly alongside the equipment purchase, are the ones that open on schedule with a scanner performing to its full specification from day one.",
   },
   {
     type: "articleCta",
