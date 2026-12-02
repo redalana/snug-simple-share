@@ -156,7 +156,7 @@ export const es: Messages = {
       "No se encontró esta página. Busque en el catálogo de equipos de AbuFarha Medical o vuelva al inicio.",
   },
   error: {
-    title: "Esta página no se pudo cargar",
+    title: "Esta p��gina no se pudo cargar",
     body: "Se produjo un error de nuestra parte. Puede actualizar la página o volver al inicio.",
     retry: "Reintentar",
     home: "Volver al inicio",

@@ -384,7 +384,7 @@ export const MRI_CONTRAST_AGENTS_GADOLINIUM_SAFETY_CONTENT: ContentBlock[] = [
   },
   {
     type: "tableInsight",
-    expertCommentary: "Severe reactions to GBCAs are rare, generally cited in the literature at a fraction of the rate seen with iodinated CT contrast, but their rarity is precisely why staff drills matter ��� infrequent events are the ones teams are least practised at managing under pressure.",
+    expertCommentary: "Severe reactions to GBCAs are rare, generally cited in the literature at a fraction of the rate seen with iodinated CT contrast, but their rarity is precisely why staff drills matter — infrequent events are the ones teams are least practised at managing under pressure.",
     clinicalInterpretation: "Prior contrast reaction and a history of asthma or significant atopy are the most consistently identified risk factors; a documented history of a prior reaction should prompt a risk-benefit discussion and consideration of premedication or an alternative agent where clinically appropriate.",
     hospitalRecommendation: "Every MRI contrast injection room must stock a resuscitation trolley with epinephrine and airway equipment, and staff must complete a documented reaction-drill at a fixed interval, independent of how rarely a real event occurs.",
   },
