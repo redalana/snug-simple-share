@@ -225,7 +225,7 @@ export const US_PROBE_CARE_CONTENT: ContentBlock[] = [
       },
       {
         q: "Should probes be included in the service contract?",
-        a: "For most departments, yes — probe events dominate ultrasound maintenance spend. Confirm whether accidental damage is covered and whether loan probes are provided during repair.",
+        a: "For most departments, yes ��� probe events dominate ultrasound maintenance spend. Confirm whether accidental damage is covered and whether loan probes are provided during repair.",
       },
     ],
   },
