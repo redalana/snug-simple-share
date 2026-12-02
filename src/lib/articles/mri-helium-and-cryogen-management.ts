@@ -340,7 +340,7 @@ export const MRI_HELIUM_AND_CRYOGEN_MANAGEMENT_CONTENT: ContentBlock[] = [
     type: "ul",
     items: [
       "Immediate loss of the magnetic field and all diagnostic capability, with the room typically unusable for the duration of recovery",
-      "A full helium refill is required for any magnet that has fully quenched — a specialist logistics operation involving cryogenic delivery trucks and a trained team, not a routine part order",
+      "A full helium refill is required for any magnet that has fully quenched �� a specialist logistics operation involving cryogenic delivery trucks and a trained team, not a routine part order",
       "The magnet must be re-ramped to full field current in a controlled, monitored procedure, then re-shimmed to restore field homogeneity before image quality is acceptable again",
       "Depending on the cause, the quench pipe, cold head, chiller or compressor may also need inspection or repair before the system can be certified safe to re-ramp",
       "Patient appointments must be rescheduled, referral pathways redirected to alternative capacity, and staff time absorbed in managing the disruption",

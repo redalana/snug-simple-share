@@ -236,7 +236,7 @@ export const CARDIAC_MRI_CLINICAL_GUIDE_CONTENT: ContentBlock[] = [
     id: "lge",
     number: 5,
     text: "Late Gadolinium Enhancement",
-    body: "Late gadolinium enhancement identifies areas of myocardium with expanded extracellular space — scar, necrosis or infiltration — as regions of abnormal gadolinium retention roughly ten to twenty minutes after contrast injection.",
+    body: "Late gadolinium enhancement identifies areas of myocardium with expanded extracellular space ��� scar, necrosis or infiltration — as regions of abnormal gadolinium retention roughly ten to twenty minutes after contrast injection.",
   },
   {
     type: "p",
