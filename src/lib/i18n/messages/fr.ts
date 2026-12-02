@@ -418,7 +418,7 @@ export const fr: Messages = {
           title: "Neuro-imagerie",
           description: "Le scanner sans injection, l'angioscanner et le scanner de perfusion, associés aux séquences IRM de diffusion, permettent de distinguer l'AVC ischémique de l'AVC hémorragique et de caractériser le tissu cérébral atteint avant traitement. Planification des salles, blindage, alimentation et refroidissement, tests de réception et optimisation des protocoles sont livrés comme un ensemble d'ingénierie unique, pour une qualité d'image reproductible dès le premier patient.",
           highlights: ["Imagerie cérébrale haute résolution", "Scanner de perfusion", "IRM de diffusion", "Visualisation neurovasculaire", "Optimisation des protocoles", "Tests de réception et contrôle qualité", "Formation des manipulateurs"],
-          note: "Les spécialistes d'application restent impliqués après la remise, en affinant séquences et protocoles de dose avec votre équipe de radiologie.",
+          note: "Les spécialistes d'application restent impliqués après la remise, en affinant séquences et protocoles de dose avec votre ��quipe de radiologie.",
           cta: "Découvrir la neuro-imagerie",
           alt: "Système IRM installé dans un service d'imagerie hospitalier pour les examens neurologiques",
         },

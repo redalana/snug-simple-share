@@ -12,7 +12,7 @@
  *   §53 Duplicate Prevention           → validateCandidate()
  *   §54 Semantic Duplicate Detection   → findSemanticDuplicates()
  *   §55 Keyword Cannibalization        → validateCandidate()
- *   §24 Search Intent Distribution     → intentDistribution()
+ *   ��24 Search Intent Distribution     → intentDistribution()
  */
 
 import { ARTICLES, ARTICLE_SLUG_ALIASES } from "@/lib/blog";

@@ -95,7 +95,7 @@ export const aboutEs: typeof aboutEn = {
     eyebrow: "Centros sanitarios a los que damos soporte",
     title: "Diseñado para cada entorno clínico.",
     items: {
-      "0": { title: "Hospitales generales", desc: "Equipamiento integral para hospitales públicos y privados —imagen, sala de hemodinámica, UCI, quirófano, esterilizaci��n y consultas externas— entregado como un único proyecto con un solo responsable." },
+      "0": { title: "Hospitales generales", desc: "Equipamiento integral para hospitales públicos y privados —imagen, sala de hemodinámica, UCI, quirófano, esterilización y consultas externas— entregado como un único proyecto con un solo responsable." },
       "1": { title: "Hospitales especializados", desc: "Hospitales cardiológicos, ortopédicos, oncológicos, de salud de la mujer y oftalmológicos equipados según sus protocolos y flujos clínicos específicos." },
       "2": { title: "Centros cardiológicos", desc: "Sala de hemodinámica, ecocardiografía, ECG e imagen cardiovascular, instalados, puestos en marcha y respaldados clínicamente por ingenieros formados en cardiología." },
       "3": { title: "Centros de diagnóstico por imagen", desc: "Sistemas de resonancia magnética, TC, ecografía, mamografía y rayos X puestos en marcha para un alto volumen diario y una calidad de imagen constante." },
