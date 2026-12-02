@@ -4,7 +4,7 @@ import { SITE_URL } from "@/lib/seo";
 import logoAsset from "@/assets/abufarha-logo.png";
 
 /* ==========================================================================
-   AbuFarha Medical �� Product Brochure Generator
+   AbuFarha Medical — Product Brochure Generator
    --------------------------------------------------------------------------
    Generates a dedicated, print-ready two-page A4 product brochure entirely
    from product data. Nothing is exported from the HTML page.

@@ -13,7 +13,7 @@ export const turnkeyFr: typeof turnkeyEn = {
     line3: "Prêts à servir.",
     desc: "De la planification et l'ingénierie à l'installation et la formation, nous livrons des services médicaux entièrement intégrés, performants aujourd'hui et pour les années à venir.",
     start: "Lancer votre projet",
-    watch: "Découvrir le processus",
+    watch: "D��couvrir le processus",
     imageAlt: "Service clinique",
     stats: [
       { value: "30+", label: "Projets majeurs" },

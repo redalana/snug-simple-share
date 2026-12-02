@@ -204,7 +204,7 @@ const CATEGORIES: Category[] = [
       "Reduced patient recovery time",
     ],
     meta: [
-      { label: "Applications", value: "Kidney Stones ��� Ureteral Stones" },
+      { label: "Applications", value: "Kidney Stones • Ureteral Stones" },
       { label: "Typical Facilities", value: "Urology Centers • Hospitals" },
       { label: "Service", value: "Installation • Training • Support" },
     ],

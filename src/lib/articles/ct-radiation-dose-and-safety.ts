@@ -180,7 +180,7 @@ export const CT_RADIATION_DOSE_AND_SAFETY_CONTENT: ContentBlock[] = [
   },
   {
     type: "p",
-    text: "Deep-learning reconstruction, the current generation of dose-reduction technology from most major manufacturers, uses trained neural network models to suppress noise and preserve or enhance spatial resolution beyond what conventional iterative methods achieve, and several published evaluations report further dose reduction potential relative to earlier iterative algorithms at matched diagnostic image quality. As with iterative reconstruction, the specific dose-reduction magnitude and image texture characteristics vary by manufacturer and model generation, and clinical validation on local patient populations and case mix — not vendor marketing figures alone — should guide adoption and protocol-strength settings.",
+    text: "Deep-learning reconstruction, the current generation of dose-reduction technology from most major manufacturers, uses trained neural network models to suppress noise and preserve or enhance spatial resolution beyond what conventional iterative methods achieve, and several published evaluations report further dose reduction potential relative to earlier iterative algorithms at matched diagnostic image quality. As with iterative reconstruction, the specific dose-reduction magnitude and image texture characteristics vary by manufacturer and model generation, and clinical validation on local patient populations and case mix — not vendor marketing figures alone �� should guide adoption and protocol-strength settings.",
   },
   {
     type: "comparison",
