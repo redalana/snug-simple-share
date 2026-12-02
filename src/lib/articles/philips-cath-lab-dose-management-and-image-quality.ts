@@ -226,7 +226,7 @@ export const PHILIPS_DOSE_QUALITY_CONTENT: ContentBlock[] = [
       {
         title: "Radiation protection",
         items: [
-          { label: "International Atomic Energy Agency ��� radiation protection of patients in interventional procedures", url: "https://www.iaea.org/" },
+          { label: "International Atomic Energy Agency — radiation protection of patients in interventional procedures", url: "https://www.iaea.org/" },
           { label: "International Commission on Radiological Protection — interventional procedure guidance", url: "https://www.icrp.org/" },
         ],
       },
