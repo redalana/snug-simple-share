@@ -339,7 +339,7 @@ export const BRAIN_MRI_WHAT_IT_DETECTS_CONTENT: ContentBlock[] = [
     id: "epilepsy",
     number: 10,
     text: "Epilepsy Protocols",
-    body: "Epilepsy imaging is a targeted search for a structural cause — most often mesial temporal sclerosis or a subtle cortical malformation — that a routine brain protocol will frequently miss.",
+    body: "Epilepsy imaging is a targeted search for a structural cause ��� most often mesial temporal sclerosis or a subtle cortical malformation — that a routine brain protocol will frequently miss.",
   },
   {
     type: "p",
