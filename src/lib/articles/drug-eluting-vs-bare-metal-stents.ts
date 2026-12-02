@@ -123,7 +123,7 @@ export const DES_VS_BMS_CONTENT: ContentBlock[] = [
     items: [
       "Bare metal stents, where retained, typically require a smaller stocked size range and lower volume than the DES formulary, reflecting their more limited and specific use case.",
       "Storage and shelf-life considerations differ between the two device classes because a DES coating can carry specific handling requirements that a bare metal device does not.",
-      "Traceability requirements �� lot and serial number recording — apply equally to both device classes and should be managed through the same system.",
+      "Traceability requirements — lot and serial number recording — apply equally to both device classes and should be managed through the same system.",
       "Staff training should explicitly cover the clinical circumstances distinguishing the two device classes, not only handling technique, so that operators and nursing staff understand why a particular device was selected for a given case.",
     ],
   },

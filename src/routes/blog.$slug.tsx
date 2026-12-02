@@ -19,7 +19,7 @@ export const Route = createFileRoute("/blog/$slug")({
     if (!article) {
       return {
         meta: [
-          { title: "Article not found ��� AbuFarha Medical" },
+          { title: "Article not found — AbuFarha Medical" },
           { name: "robots", content: "noindex, follow" },
         ],
       };
