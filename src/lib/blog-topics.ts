@@ -3582,7 +3582,7 @@ const CATEGORY_DEFAULTS: Record<string, CategoryDefaults> = {
         url: "https://www.acr.org/Clinical-Resources/ACR-Appropriateness-Criteria",
       },
       { label: "ESR — European Society of Radiology", url: "https://www.myesr.org/" },
-      { label: "RSNA �� RadiologyInfo patient resources", url: "https://www.radiologyinfo.org/" },
+      { label: "RSNA — RadiologyInfo patient resources", url: "https://www.radiologyinfo.org/" },
     ],
   },
   "Hospital Planning": {
